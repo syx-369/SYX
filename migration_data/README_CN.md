@@ -1,5 +1,7 @@
 # 在另一台电脑复现实验
 
+从 GitHub 克隆时先安装 Git LFS，并执行 `git lfs install`、`git lfs pull`。本目录的 95 个分片会由 `bash restore.sh` 自动合并。请保留整个目录。恢复过程会额外生成合并归档和工作区，建议为迁移目录及恢复结果预留至少 45 GB 空间。
+
 ## 1. 准备系统
 
 推荐使用 Ubuntu 20.04 x86_64、ROS Noetic、Gazebo 11 和可用的图形桌面，预留至少 30 GB 空间。迁移目录内的 PTV3 环境只适合兼容的 Linux 主机。它不包含操作系统和 ROS 安装。建议将文件复制到 Linux 文件系统上的英文路径，避免空格。
@@ -24,7 +26,7 @@ bash reproduce/build.sh
 bash reproduce/check.sh --require-bags
 ```
 
-若使用 Git 克隆的代码，在 SYX 内执行构建脚本。单独恢复多媒体时在 SYX 的父目录执行 `cat SYX-media.tar.part-* | tar -xf -`，仅用于未放置回放数据的新副本。策略环境可解到 SYX/.ptv3 并执行 `.ptv3/bin/python .ptv3/bin/conda-unpack`，或通过 SYX_PPO_PYTHON 指定兼容解释器。策略加载本项目可信的本地权重。不要加载来源不明的模型文件。
+若使用 Git 克隆的代码，在 SYX 内执行构建脚本。单独恢复多媒体时在 SYX 的父目录执行 `cat SYX-media.tar.part-00 SYX-media.tar.part-01 | tar -xf -`，仅用于未放置回放数据的新副本。策略环境可解到 SYX/.ptv3 并执行 `.ptv3/bin/python .ptv3/bin/conda-unpack`，或通过 SYX_PPO_PYTHON 指定兼容解释器。策略加载本项目可信的本地权重。不要加载来源不明的模型文件。
 
 ## 3. 复看和重跑
 
