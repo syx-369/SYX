@@ -1,0 +1,7 @@
+scenes=[1, 2, 3, 4] assets=55 missing=0 output=/tmp/tmp.tLBHkex53k
+cloud1 navigation 232.4 s
+cloud1 sensors 231.8 s
+cloud2 navigation 81.6 s
+cloud2 sensors 80.4 s
+Recorded and inferred node IDs: [(5, 5), (113, 113), (220, 220), (546, 546), (682, 682), (684, 684), (1511, 1511)]
+Frozen policy OK, PyTorch 2.1.0

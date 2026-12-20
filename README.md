@@ -14,3 +14,9 @@
 保留四个项目的相对位置，在 Linux 下使用 Git 或提供的 tar 归档保留符号链接。另附 terrain_sim_ws/ros_overlay、历史冻结记录、模型权重和各轮实验结果。
 
 原始回放与视频在单独的多媒体包中，PTV3 环境单独提供。系统依赖与复现步骤见上方说明。
+
+## 跨电脑完整迁移
+
+完整迁移档案保存在 `migration_data/`，大文件通过 Git LFS 保存。新电脑安装 Git LFS 后执行 `git lfs install`，克隆本仓库并执行 `git lfs pull`。按 `migration_data/README_CN.md` 准备系统依赖后，在该目录执行 `bash restore.sh`。脚本会合并环境分片、校验原始归档并在该目录内恢复一个独立的 SYX 工作区。
+
+迁移包包含场景、机器人模型、97 份权重、历史实验记录、视频、ROS bag 和可迁移的 Python 环境。ROS 与操作系统依赖需要按说明安装。
