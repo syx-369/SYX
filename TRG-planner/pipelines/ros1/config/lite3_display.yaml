@@ -1,0 +1,18 @@
+# Fixed standing pose in the upstream Lite3 joint convention, in radians.
+# This is a visual pose, not a walking policy.
+standing_joints:
+  FL_HipX_joint: 0.0
+  FL_HipY_joint: -0.8
+  FL_Knee_joint: 1.6
+  FR_HipX_joint: 0.0
+  FR_HipY_joint: -0.8
+  FR_Knee_joint: 1.6
+  HL_HipX_joint: 0.0
+  HL_HipY_joint: -0.8
+  HL_Knee_joint: 1.6
+  HR_HipX_joint: 0.0
+  HR_HipY_joint: -0.8
+  HR_Knee_joint: 1.6
+ground_clearance: 0.01
+terrain_radius: 0.4
+align_to_terrain: true

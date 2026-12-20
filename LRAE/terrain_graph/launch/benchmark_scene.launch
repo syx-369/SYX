@@ -1,0 +1,50 @@
+<launch>
+  <!--
+    Scene 1 至 Scene 4 的无界面 benchmark 启动器。world、出生点、传感器与上游
+    simulation_scene*.launch 完全相同，只关闭 gzclient/RViz 以固定资源开销。
+  -->
+  <arg name="scene_id"/>
+  <arg name="spawn_x"/>
+  <arg name="spawn_y"/>
+  <arg name="spawn_z"/>
+  <!-- 正式 benchmark 保持默认无界面；人工演示可显式开启。 -->
+  <arg name="gui" default="false"/>
+  <arg name="headless" default="true"/>
+  <arg name="extra_gazebo_args" default=""/>
+
+  <include file="$(find fitplane)/launch/launch/world.launch">
+    <arg name="world_name" value="scene_$(arg scene_id)"/>
+    <arg name="gui" value="$(arg gui)"/>
+    <arg name="headless" value="$(arg headless)"/>
+    <arg name="extra_gazebo_args" value="$(arg extra_gazebo_args)"/>
+  </include>
+
+  <include file="$(find scout_gazebo_sim)/launch/spawn_scout_v2.launch">
+    <arg name="x" value="$(arg spawn_x)"/>
+    <arg name="y" value="$(arg spawn_y)"/>
+    <arg name="z" value="$(arg spawn_z)"/>
+  </include>
+
+  <node name="slam_sim_output" pkg="sensor_conversion"
+        type="slam_sim_output_node" output="log" required="true">
+    <remap from="/odometry_init" to="/laser_odom_init"/>
+    <remap from="/registered_scan" to="/registered_point_cloud"/>
+    <remap from="/odometry" to="base_pose_ground_truth"/>
+    <remap from="/point_cloud" to="velodyne_points"/>
+    <param name="frame_id" value="map"/>
+    <param name="child_frame_id" value="sensor"/>
+    <param name="down_voxel_size" value="0.1"/>
+    <param name="use_sim_time" value="true"/>
+  </node>
+
+  <node pkg="tf" type="static_transform_publisher" name="map_to_world"
+        args="0 0 0 0 0 0 /world /map 100"/>
+  <node pkg="tf" type="static_transform_publisher" name="sensor_baselink"
+        args="0 0 -0.3 0 0 0 /sensor /base_link 100"/>
+
+  <node pkg="fitplane" type="Traversibility_mapping"
+        name="Traversibility_mapping" output="screen" required="true">
+    <param name="PointCloud_Map_topic" value="/registered_point_cloud"/>
+    <param name="Grid_Map_topic" value="/grid_map"/>
+  </node>
+</launch>

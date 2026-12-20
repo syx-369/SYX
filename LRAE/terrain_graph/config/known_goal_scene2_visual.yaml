@@ -1,0 +1,13 @@
+# Scene 2 可视化试跑任务；目标位于历史场景二已走通的区域附近，非正式评估协议。
+task_id: scene2_visual_goal_pilot
+scene_id: 2
+spawn_world_xyz: [-27.0, -27.0, 0.3]
+goal_world_xy: [-13.0, -23.0]
+goal_radius_m: 1.5
+goal_dwell_sim_s: 2.0
+max_sim_time_s: 500.0
+max_subgoal_decisions: 80
+map_prior: none
+goal_coordinate_available_to_policy: true
+world_collision_geometry_available_to_policy: false
+status: PROVISIONAL_VISUAL_ONLY

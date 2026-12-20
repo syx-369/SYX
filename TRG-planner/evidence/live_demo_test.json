@@ -1,0 +1,33 @@
+{
+  "success": true,
+  "checks": [
+    "Repeated real TRG path outputs",
+    "Robot pose moves while new paths arrive",
+    "Automatic route reaches its goal",
+    "RViz goal takes over and triggers a new plan",
+    "Pause service stops motion",
+    "Paused position remains fixed",
+    "Manual target reached after resume",
+    "Finite continuous poses, maximum update step below 0.25 m"
+  ],
+  "elapsed_s": 32.283592524938285,
+  "final_status": {
+    "mode": "INTERACTIVE",
+    "position": [
+      16.991041060625264,
+      15.035597216895555,
+      0.44886537118729414
+    ],
+    "goal": null,
+    "paths_received": 15,
+    "goals_reached": 2,
+    "distance_traveled_m": 55.50958978617564,
+    "last_planning_ms": 0.06521400064229965,
+    "message": "Goal reached",
+    "monotonic_time": 1063443.314610655
+  },
+  "status_samples": 137,
+  "odometry_samples": 609,
+  "max_pose_step_m": 0.21168535880939235,
+  "scope": "kinematic tracking and live replanning on static official map; no dynamics or dynamic-obstacle validation"
+}

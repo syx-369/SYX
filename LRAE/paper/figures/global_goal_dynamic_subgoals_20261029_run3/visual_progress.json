@@ -1,0 +1,7 @@
+{
+  "latest_snapshot": "paper/figures/global_goal_dynamic_subgoals_20261029_run3/snapshots/frame_0032",
+  "decisions": 6,
+  "goal_distance_m": 1.2387954485743011,
+  "elapsed_sim_s": 188.34100000000012,
+  "finished": true
+}

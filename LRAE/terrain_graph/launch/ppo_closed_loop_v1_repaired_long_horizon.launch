@@ -1,0 +1,56 @@
+<launch>
+  <!-- 冻结对照：v1 网络不变；共享 v2.2 修复后的图、A*、执行与长时协议。 -->
+  <arg name="policy_mode" default="terrain_graph_drl"/>
+  <arg name="training" default="false"/>
+  <arg name="deterministic" default="true"/>
+  <arg name="seed" default="4777"/>
+  <arg name="episode_index" default="0"/>
+  <arg name="checkpoint_path"/>
+  <arg name="output_dir"/>
+  <arg name="max_episode_steps" default="100"/>
+  <arg name="max_episode_sim_time" default="850"/>
+  <arg name="success_known_area_gain" default="150"/>
+  <arg name="initial_observation_settle_sim_s" default="2.0"/>
+  <arg name="candidate_wait_timeout_sim_s" default="20.0"/>
+  <arg name="enable_execution" default="false"/>
+  <arg name="rviz" default="false"/>
+  <arg name="mask_failed_entry_edges" default="true"/>
+  <arg name="mask_stalled_entry_edges" default="false"/>
+  <arg name="record_trajectory_risk" default="false"/>
+  <rosparam command="load" file="$(find terrain_graph)/config/terrain_graph_ppo_v1.yaml" ns="terrain_graph_drl_policy"/>
+  <include file="$(find terrain_graph)/launch/drl_closed_loop.launch">
+    <arg name="policy_script" value="ppo_policy_node.py"/>
+    <arg name="policy_mode" value="$(arg policy_mode)"/>
+    <arg name="training" value="$(arg training)"/>
+    <arg name="deterministic" value="$(arg deterministic)"/>
+    <arg name="seed" value="$(arg seed)"/>
+    <arg name="episode_index" value="$(arg episode_index)"/>
+    <arg name="checkpoint_path" value="$(arg checkpoint_path)"/>
+    <arg name="output_dir" value="$(arg output_dir)"/>
+    <arg name="max_episode_steps" value="$(arg max_episode_steps)"/>
+    <arg name="max_episode_sim_time" value="$(arg max_episode_sim_time)"/>
+    <arg name="success_known_area_gain" value="$(arg success_known_area_gain)"/>
+    <arg name="initial_observation_settle_sim_s" value="$(arg initial_observation_settle_sim_s)"/>
+    <arg name="candidate_wait_timeout_sim_s" value="$(arg candidate_wait_timeout_sim_s)"/>
+    <arg name="enable_execution" value="$(arg enable_execution)"/>
+    <arg name="rviz" value="$(arg rviz)"/>
+    <arg name="use_global_frontier_memory" value="true"/>
+    <arg name="revisit_exclusion_radius" value="1.5"/>
+    <arg name="trajectory_sample_spacing" value="0.5"/>
+    <arg name="coverage_map_topic" value="/terrain_graph/global_known_map"/>
+    <arg name="progress_timeout" value="30.0"/>
+    <arg name="progress_min_distance" value="0.75"/>
+    <arg name="progress_grace_time" value="10.0"/>
+    <arg name="mask_failed_entry_edges" value="$(arg mask_failed_entry_edges)"/>
+    <arg name="mask_stalled_entry_edges" value="$(arg mask_stalled_entry_edges)"/>
+    <arg name="record_trajectory_risk" value="$(arg record_trajectory_risk)"/>
+    <arg name="observation_path_planner" value="terrain_astar"/>
+    <arg name="execution_path_planner" value="terrain_astar"/>
+    <arg name="terrain_mean_weight" value="2.0"/>
+    <arg name="terrain_max_weight" value="1.0"/>
+    <arg name="unknown_weight" value="0.5"/>
+    <arg name="risk_constraint_max_edge_risk" value="0.65"/>
+    <arg name="risk_constraint_max_unknown_ratio" value="0.5"/>
+    <arg name="reward_w_terrain" value="1.0"/>
+  </include>
+</launch>

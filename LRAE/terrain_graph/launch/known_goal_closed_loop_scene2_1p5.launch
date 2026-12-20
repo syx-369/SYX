@@ -1,0 +1,81 @@
+<launch>
+  <!-- 已知 world 终点、在线未知地图导航；不加载探索 PPO checkpoint。 -->
+  <arg name="output_dir"/>
+  <arg name="policy_script" default="known_goal_policy_node.py"/>
+  <arg name="checkpoint_path" default=""/>
+  <arg name="training" default="false"/>
+  <arg name="map_fusion" default="cross"/>
+  <arg name="reward_travel_per_m" default="0.05"/>
+  <arg name="seed" default="4777"/>
+  <arg name="goal_world_x" default="12.0"/>
+  <arg name="goal_world_y" default="12.0"/>
+  <arg name="spawn_world_x" default="-14.0"/>
+  <arg name="spawn_world_y" default="-14.0"/>
+  <arg name="goal_radius_m" default="1.5"/>
+  <arg name="goal_dwell_sim_s" default="2.0"/>
+  <arg name="max_subgoal_decisions" default="100"/>
+  <arg name="max_sim_time_s" default="850.0"/>
+  <arg name="initial_settle_sim_s" default="2.0"/>
+  <arg name="no_candidate_timeout_sim_s" default="20.0"/>
+  <arg name="goal_dwell_hold_sim_s" default="0.0"/>
+  <param name="/terrain_graph_drl_policy/goal_dwell_hold_sim_s" value="$(arg goal_dwell_hold_sim_s)"/>
+  <arg name="rviz" default="false"/>
+
+  <include file="$(find terrain_graph)/launch/drl_closed_loop_scene2_1p5.launch">
+    <arg name="policy_script" value="$(arg policy_script)"/>
+    <arg name="policy_mode" value="random"/>
+    <arg name="training" value="$(arg training)"/>
+    <arg name="checkpoint_path" value="$(arg checkpoint_path)"/>
+    <arg name="seed" value="$(arg seed)"/>
+    <arg name="output_dir" value="$(arg output_dir)"/>
+    <arg name="enable_execution" value="true"/>
+    <arg name="rviz" value="$(arg rviz)"/>
+    <arg name="max_episode_steps" value="$(arg max_subgoal_decisions)"/>
+    <arg name="max_episode_sim_time" value="$(arg max_sim_time_s)"/>
+    <arg name="initial_observation_settle_sim_s"
+         value="$(arg initial_settle_sim_s)"/>
+    <arg name="candidate_wait_timeout_sim_s"
+         value="$(arg no_candidate_timeout_sim_s)"/>
+    <arg name="execution_path_planner" value="terrain_astar"/>
+    <arg name="observation_path_planner" value="terrain_astar"/>
+    <arg name="use_global_frontier_memory" value="true"/>
+    <arg name="revisit_exclusion_radius" value="1.5"/>
+    <arg name="trajectory_sample_spacing" value="0.5"/>
+    <arg name="coverage_map_topic" value="/terrain_graph/global_known_map"/>
+    <arg name="progress_timeout" value="30.0"/>
+    <arg name="progress_min_distance" value="0.75"/>
+    <arg name="progress_grace_time" value="10.0"/>
+  </include>
+
+  <!-- Policy 只使用已知出生位姿与 SLAM 里程计校准终点，不订阅真值位姿。 -->
+  <param name="/terrain_graph_drl_policy/goal_world_x"
+         value="$(arg goal_world_x)"/>
+  <param name="/terrain_graph_drl_policy/goal_world_y"
+         value="$(arg goal_world_y)"/>
+  <param name="/terrain_graph_drl_policy/spawn_world_x"
+         value="$(arg spawn_world_x)"/>
+  <param name="/terrain_graph_drl_policy/spawn_world_y"
+         value="$(arg spawn_world_y)"/>
+  <param name="/terrain_graph_drl_policy/goal_radius_m"
+         value="$(arg goal_radius_m)"/>
+  <param name="/terrain_graph_drl_policy/max_subgoal_decisions"
+         value="$(arg max_subgoal_decisions)"/>
+  <param name="/terrain_graph_drl_policy/max_sim_time_s"
+         value="$(arg max_sim_time_s)"/>
+  <param name="/terrain_graph_drl_policy/map_fusion"
+         value="$(arg map_fusion)"/>
+  <param name="/terrain_graph_drl_policy/initial_settle_sim_s"
+         value="$(arg initial_settle_sim_s)"/>
+  <param name="/terrain_graph_drl_policy/reward_travel_per_m" value="$(arg reward_travel_per_m)"/>
+  <param name="/terrain_graph_drl_policy/no_candidate_timeout_sim_s"
+         value="$(arg no_candidate_timeout_sim_s)"/>
+
+  <node pkg="terrain_graph" type="known_goal_monitor_node.py"
+        name="known_goal_monitor" output="screen" required="true">
+    <param name="output_dir" value="$(arg output_dir)"/>
+    <param name="goal_world_x" value="$(arg goal_world_x)"/>
+    <param name="goal_world_y" value="$(arg goal_world_y)"/>
+    <param name="goal_radius_m" value="$(arg goal_radius_m)"/>
+    <param name="goal_dwell_sim_s" value="$(arg goal_dwell_sim_s)"/>
+  </node>
+</launch>

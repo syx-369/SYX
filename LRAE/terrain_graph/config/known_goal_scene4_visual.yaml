@@ -1,0 +1,13 @@
+# Scene 4 可视化试跑任务；终点取历史可执行轨迹附近，非正式评估协议。
+task_id: scene4_visual_goal_pilot
+scene_id: 4
+spawn_world_xyz: [0.0, 0.0, 0.5]
+goal_world_xy: [14.0, 4.0]
+goal_radius_m: 1.5
+goal_dwell_sim_s: 2.0
+max_sim_time_s: 500.0
+max_subgoal_decisions: 80
+map_prior: none
+goal_coordinate_available_to_policy: true
+world_collision_geometry_available_to_policy: false
+status: PROVISIONAL_VISUAL_ONLY

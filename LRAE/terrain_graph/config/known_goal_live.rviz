@@ -1,0 +1,132 @@
+Panels:
+  - Class: rviz/Displays
+    Name: Displays
+  - Class: rviz/Views
+    Name: Views
+Visualization Manager:
+  Class: ""
+  Global Options:
+    Fixed Frame: map
+    Background Color: 48; 48; 48
+  Displays:
+    - Class: rviz/Grid
+      Name: 米制网格
+      Enabled: true
+      Cell Size: 1
+      Plane Cell Count: 60
+    - Class: rviz/Map
+      Name: 在线地形风险图
+      Enabled: true
+      Topic: /plane_OccMap
+      Alpha: 0.65
+      Color Scheme: costmap
+      Draw Behind: true
+    - Class: rviz/PointCloud2
+      Name: 已观测三维点云（Z 高度着色，含障碍物）
+      Enabled: true
+      Topic: /registered_point_cloud
+      Queue Size: 1
+      Style: Points
+      Size (Pixels): 3
+      Size (m): 0.06
+      Color Transformer: AxisColor
+      Axis: Z
+      Use Fixed Frame: true
+      Use rainbow: true
+      Invert Rainbow: false
+      Autocompute Value Bounds: true
+      Alpha: 1
+      Decay Time: 0
+    - Class: rviz/MarkerArray
+      Name: 安全可执行图边
+      Enabled: true
+      Marker Topic: /terrain_graph/execution_edges
+      Queue Size: 2
+    - Class: rviz/MarkerArray
+      Name: 信息图节点
+      Enabled: true
+      Marker Topic: /terrain_graph/informative_nodes
+      Queue Size: 2
+    - Class: rviz/MarkerArray
+      Name: Frontier
+      Enabled: true
+      Marker Topic: /terrain_graph/frontiers
+      Queue Size: 2
+    - Class: rviz/MarkerArray
+      Name: 已访问节点
+      Enabled: true
+      Marker Topic: /terrain_graph/visited_nodes
+      Queue Size: 2
+    - Class: rviz/Marker
+      Name: 当前机器人图位置
+      Enabled: true
+      Marker Topic: /terrain_graph/robot_position
+      Queue Size: 2
+    - Class: rviz/Marker
+      Name: PPO 当前子目标
+      Enabled: true
+      Marker Topic: /terrain_graph/greedy_target_marker
+      Queue Size: 2
+    - Class: rviz/Marker
+      Name: 图上执行路径
+      Enabled: true
+      Marker Topic: /terrain_graph/greedy_path
+      Queue Size: 2
+    - Class: rviz/Marker
+      Name: 局部规划目标
+      Enabled: true
+      Marker Topic: /terrain_graph/planner_goal_marker
+      Queue Size: 2
+    - Class: rviz/Path
+      Name: 局部规划路径
+      Enabled: true
+      Topic: /path
+      Queue Size: 5
+      Line Style: Lines
+      Line Width: 0.08
+      Color: 255; 255; 0
+    - Class: rviz/MarkerArray
+      Name: 最终目标及1.5米到达圈
+      Enabled: true
+      Marker Topic: /terrain_graph/known_goal_markers
+      Queue Size: 2
+  Tools:
+    - Class: rviz/MoveCamera
+    - Class: rviz/Interact
+    - Class: rviz/Select
+  Views:
+    Current:
+      Class: rviz/Orbit
+      Name: 地形斜视
+      Distance: 90
+      Focal Point:
+        X: 13
+        Y: 13
+        Z: 0.6
+      Pitch: 1.15
+      Yaw: 0.75
+      Field of View: 0.785398
+      Near Clip Distance: 0.01
+      Target Frame: <Fixed Frame>
+    Saved:
+      - Class: rviz/TopDownOrtho
+        Name: 全场俯视（复位）
+        Angle: 0
+        Scale: 10
+        X: 13
+        Y: 13
+      - Class: rviz/Orbit
+        Name: 地形斜视
+        Distance: 90
+        Focal Point:
+          X: 13
+          Y: 13
+          Z: 0.6
+        Pitch: 1.15
+        Yaw: 0.75
+        Field of View: 0.785398
+        Near Clip Distance: 0.01
+        Target Frame: <Fixed Frame>
+Window Geometry:
+  Width: 1200
+  Height: 740

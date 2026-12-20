@@ -1,0 +1,46 @@
+# PPO-v2 独立配置。v1 的 YAML、checkpoint 与 artifacts 均不修改。
+network:
+  path_hidden_dim: 32
+
+# 可随时改回 distance_dijkstra；risk_constrained 是更严格的备选门禁。
+path_planning:
+  planner: terrain_astar
+  terrain_mean_weight: 2.0
+  terrain_max_weight: 1.0
+  unknown_weight: 0.5
+  risk_constraint_max_edge_risk: 0.65
+  risk_constraint_max_unknown_ratio: 0.5
+
+ppo:
+  learning_rate: 0.0003
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_coef: 0.2
+  entropy_coef: 0.01
+  value_coef: 0.5
+  max_grad_norm: 1.0
+  ppo_epochs: 4
+  minibatch_size: 8
+  rollout_size: 64
+  minimum_decisions: 32
+  seed: 4777
+  path_distance_scale: 40.0
+  path_integrated_risk_scale: 40.0
+  use_terrain_features: true
+
+v2:
+  # 只用于全新 v2 初始化；v2 checkpoint 存在时不会重复导入。
+  v1_backbone_checkpoint: /home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v1_longtrain/scene1_seed4777_long/checkpoints/final.pt
+
+episode:
+  max_steps: 16
+  max_sim_time_s: 300.0
+  success_known_area_gain_m2: 150.0
+
+qualification:
+  target_transitions: 400
+  minimum_transitions: 300
+  maximum_transitions: 500
+  max_episodes: 50
+  evaluation_episodes: 5
+  random_episodes: 5

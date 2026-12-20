@@ -1,0 +1,49 @@
+Panels:
+  - Class: rviz/Displays
+    Name: Displays
+  - Class: rviz/Views
+    Name: Views
+Visualization Manager:
+  Class: ""
+  Global Options:
+    Fixed Frame: map
+    Background Color: 225; 228; 232
+    Frame Rate: 15
+  Displays:
+    - Class: rviz/PointCloud2
+      Name: 地形通行代价（蓝→青→绿→黄→红连续渐变）
+      Enabled: true
+      Topic: /terrain_graph/terrain_costmap_gradient
+      Queue Size: 1
+      Alpha: 1
+      Style: Flat Squares
+      Size (m): 0.3
+      Size (Pixels): 3
+      Position Transformer: XYZ
+      Color Transformer: RGB8
+      Decay Time: 0
+    - Class: rviz/Marker
+      Name: 机器人位置
+      Enabled: true
+      Marker Topic: /terrain_graph/robot_position
+      Queue Size: 1
+    - Class: rviz/Marker
+      Name: 当前子目标
+      Enabled: true
+      Marker Topic: /terrain_graph/greedy_target_marker
+      Queue Size: 1
+  Tools:
+    - Class: rviz/MoveCamera
+    - Class: rviz/Interact
+    - Class: rviz/Select
+  Views:
+    Current:
+      Class: rviz/TopDownOrtho
+      Name: 地形代价俯视
+      Angle: 0
+      Scale: 28
+      X: 12
+      Y: 9
+Window Geometry:
+  Width: 1250
+  Height: 850

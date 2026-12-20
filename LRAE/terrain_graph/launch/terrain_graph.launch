@@ -1,0 +1,37 @@
+<launch>
+  <arg name="graph_mode" default="$(optenv LRAE_GRAPH_MODE grid)"/>
+  <arg name="sampling_seed" default="7501"/>
+  <arg name="min_spacing" default="0.55"/>
+  <arg name="max_spacing" default="1.25"/>
+  <arg name="sample_radius" default="2.4"/>
+  <arg name="expansion_trials" default="14"/>
+  <arg name="target_degree" default="10"/>
+  <arg name="node_resolution" default="2.0"/>
+  <arg name="edge_radius" default="4.5"/>
+  <arg name="neighborhood_radius" default="0.9"/>
+  <arg name="sample_step" default="0.15"/>
+  <arg name="update_rate" default="1.0"/>
+  <arg name="max_execution_unknown_ratio" default="0.3"/>
+  <arg name="metrics_csv" default="$(find terrain_graph)/artifacts/runtime_metrics.csv"/>
+
+  <node pkg="terrain_graph" type="terrain_graph_node.py" name="terrain_graph" output="screen">
+    <param name="graph_mode" value="$(arg graph_mode)"/>
+    <param name="sampling_seed" value="$(arg sampling_seed)"/>
+    <param name="min_spacing" value="$(arg min_spacing)"/>
+    <param name="max_spacing" value="$(arg max_spacing)"/>
+    <param name="sample_radius" value="$(arg sample_radius)"/>
+    <param name="expansion_trials" value="$(arg expansion_trials)"/>
+    <param name="target_degree" value="$(arg target_degree)"/>
+    <param name="node_resolution" value="$(arg node_resolution)"/>
+    <param name="edge_radius" value="$(arg edge_radius)"/>
+    <param name="neighborhood_radius" value="$(arg neighborhood_radius)"/>
+    <param name="sample_step" value="$(arg sample_step)"/>
+    <param name="update_rate" value="$(arg update_rate)"/>
+    <param name="max_execution_unknown_ratio" value="$(arg max_execution_unknown_ratio)"/>
+    <param name="metrics_csv" value="$(arg metrics_csv)"/>
+    <remap from="graph" to="/terrain_graph/graph"/>
+    <remap from="nodes" to="/terrain_graph/nodes"/>
+    <remap from="edges" to="/terrain_graph/edges"/>
+    <remap from="metrics" to="/terrain_graph/metrics"/>
+  </node>
+</launch>

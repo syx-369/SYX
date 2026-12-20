@@ -1,0 +1,144 @@
+<launch>
+  <arg name="policy_mode" default="terrain_graph_drl"/>
+  <arg name="policy_script" default="drl_policy_node.py"/>
+  <arg name="training" default="false"/>
+  <arg name="deterministic" default="true"/>
+  <arg name="seed" default="4777"/>
+  <arg name="episode_index" default="0"/>
+  <arg name="checkpoint_path"
+       default="$(find terrain_graph)/artifacts/drl_v0/checkpoint.pt"/>
+  <arg name="output_dir"
+       default="$(find terrain_graph)/artifacts/drl_v0/current"/>
+  <arg name="enable_execution" default="false"/>
+  <arg name="rviz" default="false"/>
+  <arg name="rviz_config"
+       default="$(find terrain_graph)/config/greedy_closed_loop.rviz"/>
+  <arg name="config_file"
+       default="$(find terrain_graph)/config/terrain_graph_drl_v0.yaml"/>
+  <arg name="max_episode_steps" default="8"/>
+  <arg name="max_episode_sim_time" default="180.0"/>
+  <arg name="success_known_area_gain" default="150.0"/>
+  <arg name="initial_observation_settle_sim_s" default="0.0"/>
+  <arg name="candidate_wait_timeout_sim_s" default="5.0"/>
+  <arg name="execution_path_planner" default="distance_dijkstra"/>
+  <arg name="observation_path_planner" default="distance_dijkstra"/>
+  <arg name="terrain_mean_weight" default="2.0"/>
+  <arg name="terrain_max_weight" default="1.0"/>
+  <arg name="unknown_weight" default="0.5"/>
+  <arg name="risk_constraint_max_edge_risk" default="0.65"/>
+  <arg name="risk_constraint_max_unknown_ratio" default="0.5"/>
+  <arg name="reward_w_terrain" default="0.2"/>
+  <arg name="use_global_frontier_memory" default="false"/>
+  <arg name="revisit_exclusion_radius" default="0.0"/>
+  <arg name="trajectory_sample_spacing" default="0.5"/>
+  <arg name="coverage_map_topic" default="/plane_OccMap"/>
+  <arg name="progress_timeout" default="0.0"/>
+  <arg name="progress_min_distance" default="0.5"/>
+  <arg name="progress_grace_time" default="10.0"/>
+  <arg name="mask_failed_entry_edges" default="false"/>
+  <arg name="mask_stalled_entry_edges" default="false"/>
+  <arg name="record_trajectory_risk" default="false"/>
+
+  <!-- 只启动 Graph 前端，不启动 Greedy selector；二者不会争用 target topic。 -->
+  <include file="$(find terrain_graph)/launch/informative_graph.launch">
+    <arg name="rviz" value="false"/>
+    <arg name="use_global_frontier_memory"
+         value="$(arg use_global_frontier_memory)"/>
+    <arg name="revisit_exclusion_radius"
+         value="$(arg revisit_exclusion_radius)"/>
+    <arg name="trajectory_sample_spacing"
+         value="$(arg trajectory_sample_spacing)"/>
+    <arg name="terrain_metrics_csv" value="$(arg output_dir)/terrain_graph_runtime.csv"/>
+    <arg name="informative_metrics_csv" value="$(arg output_dir)/informative_runtime.csv"/>
+  </include>
+
+  <group>
+    <remap from="/state_estimation" to="/laser_odom_init"/>
+    <include file="$(find local_planner)/launch/local_planner.launch">
+      <arg name="maxSpeed" value="0.25"/>
+      <arg name="autonomySpeed" value="0.25"/>
+      <arg name="autonomyMode" value="true"/>
+    </include>
+  </group>
+
+  <!-- 原执行管理器保持不变；DRL 策略复用其既有 GreedyTarget 消息接口。 -->
+  <node pkg="terrain_graph" type="greedy_execution_manager_node.py"
+        name="greedy_execution_manager" output="screen" required="true">
+    <param name="enable_execution" value="$(arg enable_execution)"/>
+    <param name="max_robot_node_distance" value="3.0"/>
+    <param name="max_target_terrain_risk" value="0.8"/>
+    <param name="waypoint_lookahead_distance" value="3.0"/>
+    <param name="goal_tolerance" value="1.5"/>
+    <param name="base_timeout" value="20.0"/>
+    <param name="timeout_per_meter" value="8.0"/>
+    <param name="stale_timeout" value="5.0"/>
+    <param name="planner_grace_time" value="5.0"/>
+    <param name="planner_failure_timeout" value="5.0"/>
+    <param name="graph_revalidation_grace_time" value="2.5"/>
+    <param name="target_reassociation_distance" value="2.1"/>
+    <param name="terminal_hold_time" value="1.0"/>
+    <param name="max_target_failures" value="2"/>
+    <param name="blacklist_duration" value="30.0"/>
+    <param name="max_odom_jump" value="2.0"/>
+    <param name="path_planner" value="$(arg execution_path_planner)"/>
+    <param name="terrain_mean_weight" value="$(arg terrain_mean_weight)"/>
+    <param name="terrain_max_weight" value="$(arg terrain_max_weight)"/>
+    <param name="unknown_weight" value="$(arg unknown_weight)"/>
+    <param name="risk_constraint_max_edge_risk"
+           value="$(arg risk_constraint_max_edge_risk)"/>
+    <param name="risk_constraint_max_unknown_ratio"
+           value="$(arg risk_constraint_max_unknown_ratio)"/>
+    <param name="progress_timeout" value="$(arg progress_timeout)"/>
+    <param name="progress_min_distance"
+           value="$(arg progress_min_distance)"/>
+    <param name="progress_grace_time" value="$(arg progress_grace_time)"/>
+    <param name="goal_cycles_csv" value="$(arg output_dir)/goal_cycles.csv"/>
+    <param name="runtime_csv" value="$(arg output_dir)/runtime.csv"/>
+  </node>
+
+  <node pkg="terrain_graph" type="$(arg policy_script)"
+        name="terrain_graph_drl_policy" output="screen" required="true"
+        launch-prefix="/home/ni/anaconda3/bin/conda run --no-capture-output -n PTV3 python">
+    <rosparam command="load" file="$(arg config_file)"/>
+    <param name="policy_mode" value="$(arg policy_mode)"/>
+    <param name="training" value="$(arg training)"/>
+    <param name="deterministic" value="$(arg deterministic)"/>
+    <param name="seed" value="$(arg seed)"/>
+    <param name="episode_index" value="$(arg episode_index)"/>
+    <param name="checkpoint_path" value="$(arg checkpoint_path)"/>
+    <param name="output_dir" value="$(arg output_dir)"/>
+    <param name="episode/max_steps" value="$(arg max_episode_steps)"/>
+    <param name="episode/max_sim_time_s" value="$(arg max_episode_sim_time)"/>
+    <param name="episode/success_known_area_gain_m2"
+           value="$(arg success_known_area_gain)"/>
+    <param name="runtime/initial_observation_settle_sim_s"
+           value="$(arg initial_observation_settle_sim_s)"/>
+    <param name="runtime/candidate_wait_timeout_sim_s"
+           value="$(arg candidate_wait_timeout_sim_s)"/>
+    <param name="runtime/coverage_map_topic"
+           value="$(arg coverage_map_topic)"/>
+    <param name="runtime/mask_failed_entry_edges"
+           value="$(arg mask_failed_entry_edges)"/>
+    <param name="runtime/mask_stalled_entry_edges"
+           value="$(arg mask_stalled_entry_edges)"/>
+    <param name="runtime/record_trajectory_risk"
+           value="$(arg record_trajectory_risk)"/>
+    <param name="path_planning/planner"
+           value="$(arg observation_path_planner)"/>
+    <param name="path_planning/terrain_mean_weight"
+           value="$(arg terrain_mean_weight)"/>
+    <param name="path_planning/terrain_max_weight"
+           value="$(arg terrain_max_weight)"/>
+    <param name="path_planning/unknown_weight"
+           value="$(arg unknown_weight)"/>
+    <param name="path_planning/risk_constraint_max_edge_risk"
+           value="$(arg risk_constraint_max_edge_risk)"/>
+    <param name="path_planning/risk_constraint_max_unknown_ratio"
+           value="$(arg risk_constraint_max_unknown_ratio)"/>
+    <param name="reward/w_terrain" value="$(arg reward_w_terrain)"/>
+  </node>
+
+  <node if="$(arg rviz)" pkg="rviz" type="rviz"
+        name="drl_closed_loop_rviz"
+        args="-d $(arg rviz_config)"/>
+</launch>

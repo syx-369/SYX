@@ -1,0 +1,39 @@
+<launch>
+  <arg name="policy_mode" default="terrain_graph_drl"/>
+  <arg name="training" default="false"/>
+  <arg name="deterministic" default="true"/>
+  <arg name="seed" default="4777"/>
+  <arg name="episode_index" default="0"/>
+  <arg name="checkpoint_path"/>
+  <arg name="output_dir"/>
+  <arg name="max_episode_steps" default="16"/>
+  <arg name="max_episode_sim_time" default="300"/>
+  <arg name="success_known_area_gain" default="150"/>
+  <arg name="initial_observation_settle_sim_s" default="0.0"/>
+  <arg name="candidate_wait_timeout_sim_s" default="5.0"/>
+  <arg name="enable_execution" default="false"/>
+  <arg name="rviz" default="false"/>
+  <arg name="path_planner" default="distance_dijkstra"/>
+  <rosparam command="load" file="$(find terrain_graph)/config/terrain_graph_ppo_v1.yaml" ns="terrain_graph_drl_policy"/>
+  <include file="$(find terrain_graph)/launch/drl_closed_loop.launch">
+    <arg name="policy_script" value="ppo_policy_node.py"/>
+    <arg name="policy_mode" value="$(arg policy_mode)"/>
+    <arg name="training" value="$(arg training)"/>
+    <arg name="deterministic" value="$(arg deterministic)"/>
+    <arg name="seed" value="$(arg seed)"/>
+    <arg name="episode_index" value="$(arg episode_index)"/>
+    <arg name="checkpoint_path" value="$(arg checkpoint_path)"/>
+    <arg name="output_dir" value="$(arg output_dir)"/>
+    <arg name="max_episode_steps" value="$(arg max_episode_steps)"/>
+    <arg name="max_episode_sim_time" value="$(arg max_episode_sim_time)"/>
+    <arg name="success_known_area_gain" value="$(arg success_known_area_gain)"/>
+    <arg name="initial_observation_settle_sim_s"
+         value="$(arg initial_observation_settle_sim_s)"/>
+    <arg name="candidate_wait_timeout_sim_s"
+         value="$(arg candidate_wait_timeout_sim_s)"/>
+    <arg name="observation_path_planner" value="$(arg path_planner)"/>
+    <arg name="execution_path_planner" value="$(arg path_planner)"/>
+    <arg name="enable_execution" value="$(arg enable_execution)"/>
+    <arg name="rviz" value="$(arg rviz)"/>
+  </include>
+</launch>

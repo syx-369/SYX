@@ -1,0 +1,36 @@
+Panels:
+  - Class: rviz/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Global Options:
+    Fixed Frame: world
+    Background Color: 225; 228; 232
+    Frame Rate: 15
+  Displays:
+    - Class: rviz/PointCloud2
+      Name: 场景二全场通行代价（离线几何计算，蓝低红高）
+      Enabled: true
+      Topic: /paper/full_scene_terrain_costmap
+      Queue Size: 1
+      Alpha: 1
+      Style: Flat Squares
+      Size (m): 0.3
+      Size (Pixels): 3
+      Position Transformer: XYZ
+      Color Transformer: RGB8
+      Decay Time: 0
+  Tools:
+    - Class: rviz/MoveCamera
+    - Class: rviz/Interact
+  Views:
+    Current:
+      Class: rviz/TopDownOrtho
+      Name: 完整60米场景俯视
+      Angle: 0
+      Scale: 11.5
+      X: 0
+      Y: 0
+Window Geometry:
+  Width: 1450
+  Height: 1000

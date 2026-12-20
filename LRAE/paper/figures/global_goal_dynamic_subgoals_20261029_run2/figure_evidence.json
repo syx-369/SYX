@@ -1,0 +1,10 @@
+{
+  "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/paper_goal_subgoal_scene1_20261029_run2",
+  "chosen_snapshot": "paper/figures/global_goal_dynamic_subgoals_20261029_run2/snapshots/frame_0024.json",
+  "chosen_elapsed_sim_s": 148.577,
+  "chosen_decisions": 6,
+  "rendered_from": "本次真实在线观测与决策日志；未使用全场真值地图",
+  "trajectory_source": "independent_gazebo_monitor_visualization_only",
+  "dashed_line": "机器人到全局目标的几何方向，仅用于示意",
+  "subgoal_markers": "实际选中节点，未宣称每个节点均已到达"
+}

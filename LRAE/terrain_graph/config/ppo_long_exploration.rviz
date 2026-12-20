@@ -1,0 +1,126 @@
+Panels:
+  - Class: rviz/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Global Options:
+    Fixed Frame: map
+    Background Color: 32; 32; 32
+  Displays:
+    - Class: rviz/Grid
+      Name: Metric grid
+      Enabled: true
+      Cell Size: 1
+      Plane Cell Count: 80
+    - Class: rviz/PointCloud2
+      Name: Terrain elevation (Z color)
+      Enabled: false
+      Topic: /registered_point_cloud
+      Queue Size: 2
+      Style: Points
+      Size (Pixels): 2
+      Size (m): 0.03
+      Color Transformer: AxisColor
+      Axis: Z
+      Use Fixed Frame: true
+      Use rainbow: true
+      Invert Rainbow: false
+      Autocompute Value Bounds: true
+      Alpha: 0.9
+    - Class: rviz/Map
+      Name: LRAE traversability risk (color)
+      Enabled: true
+      Topic: /plane_OccMap
+      Alpha: 0.45
+      Color Scheme: costmap
+      Draw Behind: true
+    - Class: rviz/Map
+      Name: Global cumulative coverage
+      Enabled: true
+      Topic: /terrain_graph/global_known_map
+      Alpha: 0.35
+      Color Scheme: costmap
+      Draw Behind: true
+    - Class: rviz/PointCloud2
+      Name: Local traversability
+      Enabled: true
+      Topic: /local_traversibility_ponit_cloud
+      Queue Size: 2
+      Style: Points
+      Size (Pixels): 3
+      Size (m): 0.05
+      Color Transformer: Intensity
+      Channel Name: intensity
+      Use Fixed Frame: true
+      Use rainbow: true
+      Invert Rainbow: false
+      Autocompute Intensity Bounds: true
+      Alpha: 0.85
+    - Class: rviz/MarkerArray
+      Name: Execution-safe graph
+      Enabled: false
+      Marker Topic: /terrain_graph/execution_edges
+      Queue Size: 2
+    - Class: rviz/MarkerArray
+      Name: Informative nodes
+      Enabled: true
+      Marker Topic: /terrain_graph/informative_nodes
+      Queue Size: 2
+    - Class: rviz/MarkerArray
+      Name: Frontier cells
+      Enabled: false
+      Marker Topic: /terrain_graph/frontiers
+      Queue Size: 2
+    - Class: rviz/MarkerArray
+      Name: Visited nodes
+      Enabled: true
+      Marker Topic: /terrain_graph/visited_nodes
+      Queue Size: 2
+    - Class: rviz/Marker
+      Name: PPO selected target
+      Enabled: true
+      Marker Topic: /terrain_graph/greedy_target_marker
+      Queue Size: 2
+    - Class: rviz/Marker
+      Name: Current graph node
+      Enabled: true
+      Marker Topic: /terrain_graph/greedy_current_node
+      Queue Size: 2
+    - Class: rviz/Marker
+      Name: Terrain A-star graph path
+      Enabled: true
+      Marker Topic: /terrain_graph/greedy_path
+      Queue Size: 2
+    - Class: rviz/Marker
+      Name: Local planner lookahead goal
+      Enabled: true
+      Marker Topic: /terrain_graph/planner_goal_marker
+      Queue Size: 2
+    - Class: rviz/Path
+      Name: Local planner path
+      Enabled: true
+      Topic: /path
+      Queue Size: 5
+      Line Style: Lines
+      Line Width: 0.08
+      Color: 255; 255; 0
+    - Class: rviz/RobotModel
+      Name: Robot
+      Enabled: true
+      Robot Description: robot_description
+      Visual Enabled: true
+      Collision Enabled: false
+      Alpha: 1
+  Views:
+    Current:
+      Class: rviz/Orbit
+      Distance: 45
+      Pitch: 1.05
+      Yaw: 0.8
+      Focal Point:
+        X: 5
+        Y: 5
+        Z: 0
+Window Geometry:
+  Width: 1500
+  Height: 950

@@ -1,0 +1,74 @@
+Panels: []
+Visualization Manager:
+  Class: ""
+  Global Options:
+    Fixed Frame: world
+    Background Color: 31; 44; 57
+    Frame Rate: 30
+  Displays:
+    - Class: rviz/MarkerArray
+      Name: World meshes
+      Enabled: true
+      Marker Topic: /nav3d/scene
+      Queue Size: 2
+    - Class: rviz/MarkerArray
+      Name: Terrain graph
+      Enabled: true
+      Marker Topic: /nav3d/topology
+      Queue Size: 2
+    - Class: rviz/MarkerArray
+      Name: Scout and route
+      Enabled: true
+      Marker Topic: /nav3d/vehicle
+      Queue Size: 2
+    - Class: rviz/PointCloud2
+      Name: 在线地形风险栅格
+      Enabled: true
+      Topic: /nav3d/risk
+      Alpha: 0.17
+      Decay Time: 0
+      Position Transformer: XYZ
+      Color Transformer: RGB8
+      Style: Flat Squares
+      Size (m): 0.298
+      Queue Size: 1
+      Selectable: false
+    - Class: rviz/PointCloud2
+      Name: 配准激光点云 · 高程着色
+      Enabled: true
+      Topic: /nav3d/laser
+      Alpha: 0.23
+      Decay Time: 0
+      Position Transformer: XYZ
+      Color Transformer: RGB8
+      Style: Squares
+      Size (m): 0.032
+      Queue Size: 1
+      Selectable: false
+    - Class: rviz/PointCloud2
+      Name: 场景高程（显示专用）
+      Enabled: false
+      Topic: /nav3d/elevation
+      Alpha: 0.85
+      Decay Time: 0
+      Position Transformer: XYZ
+      Color Transformer: RGB8
+      Style: Flat Squares
+      Size (m): 0.20
+      Queue Size: 1
+      Selectable: false
+  Tools:
+    - Class: rviz/MoveCamera
+  Views:
+    Current:
+      Class: rviz/Orbit
+      Name: Terrain
+      Distance: 35
+      Focal Point:
+        X: 0
+        Y: 0
+        Z: 0
+      Pitch: 0.9
+      Yaw: 4.7
+      Near Clip Distance: 0.03
+      Target Frame: <Fixed Frame>

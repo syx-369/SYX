@@ -1,0 +1,79 @@
+Panels:
+- Class: rviz/Displays
+  Name: Displays
+Visualization Manager:
+  Class: ''
+  Displays:
+  - Class: rviz/MarkerArray
+    Enabled: true
+    Marker Topic: /nav3d/scene
+    Name: World meshes
+    Queue Size: 2
+  - Class: rviz/MarkerArray
+    Enabled: true
+    Marker Topic: /nav3d/topology
+    Name: "\u5730\u5F62\u81EA\u9002\u5E94\u56FE"
+    Queue Size: 2
+  - Class: rviz/MarkerArray
+    Enabled: true
+    Marker Topic: /nav3d/vehicle
+    Name: "\u9EC4\u8272 A* \u9884\u89C8 \xB7 \u9752\u8272\u539F\u8F68\u8FF9"
+    Queue Size: 2
+  - Alpha: 0.18
+    Class: rviz/PointCloud2
+    Color Transformer: RGB8
+    Decay Time: 0
+    Enabled: true
+    Name: "\u5728\u7EBF\u5730\u5F62\u98CE\u9669\u6805\u683C"
+    Position Transformer: XYZ
+    Queue Size: 1
+    Selectable: false
+    Size (m): 0.298
+    Style: Flat Squares
+    Topic: /nav3d/risk
+  - Alpha: 0.19
+    Class: rviz/PointCloud2
+    Color Transformer: RGB8
+    Decay Time: 0
+    Enabled: true
+    Name: "\u914D\u51C6\u6FC0\u5149\u70B9\u4E91 \xB7 \u9AD8\u7A0B\u7740\u8272"
+    Position Transformer: XYZ
+    Queue Size: 1
+    Selectable: false
+    Size (m): 0.022
+    Style: Squares
+    Topic: /nav3d/laser
+  - Alpha: 0.85
+    Class: rviz/PointCloud2
+    Color Transformer: RGB8
+    Decay Time: 0
+    Enabled: false
+    Name: "\u573A\u666F\u9AD8\u7A0B\uFF08\u663E\u793A\u4E13\u7528\uFF09"
+    Position Transformer: XYZ
+    Queue Size: 1
+    Selectable: false
+    Size (m): 0.2
+    Style: Flat Squares
+    Topic: /nav3d/elevation
+  Global Options:
+    Background Color: 31; 44; 57
+    Fixed Frame: world
+    Frame Rate: 30
+  Tools:
+  - Class: rviz/MoveCamera
+  Views:
+    Current:
+      Class: rviz/Orbit
+      Distance: 40
+      Focal Point:
+        X: -1.0
+        Y: -1.0
+        Z: 0
+      Name: Terrain
+      Near Clip Distance: 0.03
+      Pitch: 0.61
+      Target Frame: <Fixed Frame>
+      Yaw: 5.3
+Window Geometry:
+  Height: 960
+  Width: 1720

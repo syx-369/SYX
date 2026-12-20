@@ -1,0 +1,203 @@
+{
+  "status": "OFFLINE_FULL_SCENE_ILLUSTRATION",
+  "scene_id": 2,
+  "source_world": "/home/ni/SYX/LRAE/simworld/worlds/map_scene_2.world",
+  "world_sha256": "2207becb5ca562c7ef3ceffcfbac76f96337e91eb697961882c3086a82143791",
+  "collision_mesh_sha256": {
+    "model://map_xingxing/meshes/map_xingxing.dae": "9bff7826a797a7f286dd1586d4578b76d0a1f65a8234cc79d63bc1d3aa2b485b",
+    "model://brick_wall_hole_1/brick_wall_hole_1.dae": "0ed64a98fdfe46bea2503a5ddaa97397e294019b576bb9e8bfbde64d1dbb240e",
+    "model://brick_wall_hole_4/brick_wall_hole_4.dae": "f8746c582a55648727ae54af87c27581ba753725449bb460d2eb6407ca8a0a3a",
+    "model://oak_tree/meshes/oak_tree.dae": "b3edcfcf4875d2898103ee841ae6530d251730548c0575de8334d4e96d19bd27",
+    "model://pine_tree/meshes/pine_tree.dae": "59ed97a15067ff158d2e165f651bb71756ebbe8261146672e0cce085eb1e99c4",
+    "model://brick_wall_lshaped_1/brick_wall_lshaped_1.dae": "04a427597648bff462843cb2a3d511453403bab75abded108f2f326811562b28",
+    "model://brick_wall_hole_5/brick_wall_hole_5.dae": "9c8f340f4e0f49f110c545db5044b5dc642956fa4b70908709dcb92765c11fe0",
+    "model://brick_wall_hole_7/brick_wall_hole_7.dae": "49fe263e4bf0d663dcfab329449d37b29f75df75d04381ce7e9897565be2a5e6",
+    "model://brick_wall_hole_6/brick_wall_hole_6.dae": "ef37179a1bcc9b3ac817d23f37f2f159080c4ceffda46b7ad7c740b27f3bd876",
+    "model://suv/meshes/suv.obj": "37ab9ef37a4880f9c4f191e441f51d3afa05973793c004a7606a893f19b63e7c"
+  },
+  "dimensions_m": [
+    60.0,
+    60.0
+  ],
+  "bounds_xy": [
+    [
+      -30.0,
+      -30.0
+    ],
+    [
+      30.0,
+      30.0
+    ]
+  ],
+  "resolution_m": 0.3,
+  "known_cells": 40000,
+  "total_cells": 40000,
+  "coverage_fraction": 1.0,
+  "risk_formula": "0.8*slope/40deg + 0.2*plane_MSE/0.01m2; saturate if either threshold exceeded",
+  "ground_sampling": "original collision triangles, local 5x5 samples at 0.1m, covariance plane fit",
+  "collision_rule": "triangle projections intersecting ground+0.05..0.65m, buffered by half a raster cell",
+  "state_poses_used": true,
+  "obstacles": [
+    {
+      "name": "map_yewai",
+      "selected_triangles": 3,
+      "occupied_cells": 201
+    },
+    {
+      "name": "map_yewai",
+      "selected_triangles": 4,
+      "occupied_cells": 200
+    },
+    {
+      "name": "map_yewai",
+      "selected_triangles": 3,
+      "occupied_cells": 201
+    },
+    {
+      "name": "map_yewai",
+      "selected_triangles": 4,
+      "occupied_cells": 200
+    },
+    {
+      "name": "brick_wall_hole_1",
+      "selected_triangles": 15,
+      "occupied_cells": 55
+    },
+    {
+      "name": "brick_wall_hole_4",
+      "selected_triangles": 14,
+      "occupied_cells": 14
+    },
+    {
+      "name": "brick_wall_hole_1_0",
+      "selected_triangles": 16,
+      "occupied_cells": 28
+    },
+    {
+      "name": "brick_wall_hole_1_0",
+      "selected_triangles": 7,
+      "occupied_cells": 3
+    },
+    {
+      "name": "grey_wall_1",
+      "selected_triangles": 8,
+      "occupied_cells": 51
+    },
+    {
+      "name": "oak_tree_0",
+      "selected_triangles": 115,
+      "occupied_cells": 326
+    },
+    {
+      "name": "oak_tree_0",
+      "selected_triangles": 37,
+      "occupied_cells": 16
+    },
+    {
+      "name": "oak_tree_1",
+      "selected_triangles": 112,
+      "occupied_cells": 242
+    },
+    {
+      "name": "oak_tree_1",
+      "selected_triangles": 62,
+      "occupied_cells": 33
+    },
+    {
+      "name": "pine_tree",
+      "selected_triangles": 351,
+      "occupied_cells": 92
+    },
+    {
+      "name": "pine_tree",
+      "selected_triangles": 94,
+      "occupied_cells": 17
+    },
+    {
+      "name": "pine_tree_0",
+      "selected_triangles": 156,
+      "occupied_cells": 89
+    },
+    {
+      "name": "pine_tree_0",
+      "selected_triangles": 20,
+      "occupied_cells": 3
+    },
+    {
+      "name": "brick_wall_lshaped_1",
+      "selected_triangles": 24,
+      "occupied_cells": 23
+    },
+    {
+      "name": "brick_wall_lshaped_1_0",
+      "selected_triangles": 24,
+      "occupied_cells": 29
+    },
+    {
+      "name": "brick_wall_hole_5_0",
+      "selected_triangles": 13,
+      "occupied_cells": 16
+    },
+    {
+      "name": "brick_wall_hole_7_0",
+      "selected_triangles": 16,
+      "occupied_cells": 14
+    },
+    {
+      "name": "brick_wall_hole_7_0",
+      "selected_triangles": 6,
+      "occupied_cells": 6
+    },
+    {
+      "name": "brick_wall_hole_6_1",
+      "selected_triangles": 12,
+      "occupied_cells": 54
+    },
+    {
+      "name": "brick_wall_lshaped_1_1",
+      "selected_triangles": 26,
+      "occupied_cells": 30
+    },
+    {
+      "name": "brick_wall_hole_7_5",
+      "selected_triangles": 16,
+      "occupied_cells": 15
+    },
+    {
+      "name": "brick_wall_hole_7_5",
+      "selected_triangles": 6,
+      "occupied_cells": 7
+    },
+    {
+      "name": "suv_0",
+      "selected_triangles": 239,
+      "occupied_cells": 92
+    },
+    {
+      "name": "suv_1",
+      "selected_triangles": 418,
+      "occupied_cells": 111
+    },
+    {
+      "name": "pine_tree_1",
+      "selected_triangles": 375,
+      "occupied_cells": 91
+    },
+    {
+      "name": "pine_tree_1",
+      "selected_triangles": 136,
+      "occupied_cells": 19
+    },
+    {
+      "name": "pine_tree_1_clone",
+      "selected_triangles": 341,
+      "occupied_cells": 92
+    },
+    {
+      "name": "pine_tree_1_clone",
+      "selected_triangles": 56,
+      "occupied_cells": 18
+    }
+  ],
+  "limitation": "离线碰撞几何计算，未经过激光遮挡、噪声和在线体素化；不等于实际在线地图，不输入 PPO，不表示机器人完整探索过场景。"
+}

@@ -1,0 +1,67 @@
+<launch>
+  <!-- 默认 dry-run；只有显式传入 enable_execution:=true 才会释放原控制器。 -->
+  <arg name="enable_execution" default="false"/>
+  <arg name="max_speed" default="0.25"/>
+  <arg name="autonomy_speed" default="0.25"/>
+  <arg name="rviz" default="false"/>
+  <arg name="goal_cycles_csv"
+       default="$(find terrain_graph)/artifacts/closed_loop/greedy_goal_cycles.csv"/>
+  <arg name="runtime_csv"
+       default="$(find terrain_graph)/artifacts/closed_loop/closed_loop_runtime.csv"/>
+  <!-- 仅用于把每次 benchmark 的原始记录隔离到独立目录；不改变任何算法参数。 -->
+  <arg name="terrain_metrics_csv"
+       default="$(find terrain_graph)/artifacts/runtime_metrics.csv"/>
+  <arg name="informative_metrics_csv"
+       default="$(find terrain_graph)/artifacts/informative_runtime_metrics.csv"/>
+  <arg name="greedy_metrics_csv"
+       default="$(find terrain_graph)/artifacts/greedy/greedy_runtime.csv"/>
+  <arg name="ranking_jsonl"
+       default="$(find terrain_graph)/artifacts/greedy/candidate_rankings.jsonl"/>
+
+  <include file="$(find terrain_graph)/launch/greedy_selector.launch">
+    <arg name="rviz" value="false"/>
+    <arg name="terrain_metrics_csv" value="$(arg terrain_metrics_csv)"/>
+    <arg name="informative_metrics_csv" value="$(arg informative_metrics_csv)"/>
+    <arg name="metrics_csv" value="$(arg greedy_metrics_csv)"/>
+    <arg name="ranking_jsonl" value="$(arg ranking_jsonl)"/>
+  </include>
+
+  <!--
+    上游 local_planner.launch 没有为 pathFollower 重映射其绝对名称
+    /state_estimation。外层 group remap 同时覆盖 localPlanner 与 pathFollower。
+  -->
+  <group>
+    <remap from="/state_estimation" to="/laser_odom_init"/>
+    <include file="$(find local_planner)/launch/local_planner.launch">
+      <arg name="maxSpeed" value="$(arg max_speed)"/>
+      <arg name="autonomySpeed" value="$(arg autonomy_speed)"/>
+      <arg name="autonomyMode" value="true"/>
+    </include>
+  </group>
+
+  <node pkg="terrain_graph" type="greedy_execution_manager_node.py"
+        name="greedy_execution_manager" output="screen" required="true">
+    <param name="enable_execution" value="$(arg enable_execution)"/>
+    <param name="max_robot_node_distance" value="3.0"/>
+    <param name="max_target_terrain_risk" value="0.8"/>
+    <param name="waypoint_lookahead_distance" value="3.0"/>
+    <param name="goal_tolerance" value="1.5"/>
+    <param name="base_timeout" value="20.0"/>
+    <param name="timeout_per_meter" value="8.0"/>
+    <param name="stale_timeout" value="5.0"/>
+    <param name="planner_grace_time" value="5.0"/>
+    <param name="planner_failure_timeout" value="5.0"/>
+    <param name="graph_revalidation_grace_time" value="2.5"/>
+    <param name="target_reassociation_distance" value="2.1"/>
+    <param name="terminal_hold_time" value="1.0"/>
+    <param name="max_target_failures" value="2"/>
+    <param name="blacklist_duration" value="30.0"/>
+    <param name="max_odom_jump" value="2.0"/>
+    <param name="goal_cycles_csv" value="$(arg goal_cycles_csv)"/>
+    <param name="runtime_csv" value="$(arg runtime_csv)"/>
+  </node>
+
+  <node if="$(arg rviz)" pkg="rviz" type="rviz"
+        name="greedy_closed_loop_rviz"
+        args="-d $(find terrain_graph)/config/greedy_closed_loop.rviz"/>
+</launch>

@@ -1,0 +1,20 @@
+# 冻结任务：Scene 1 未知地图、已知远距离终点；仅评估节点可读真值位姿。
+# 验证范围：COLLADA 地面碰撞网格中的目标圆盘和既有真实到达回合。
+task_id: scene1_far_goal_v1
+scene_id: 1
+spawn_world_xyz: [-14.0, -14.0, 0.3]
+goal_world_xy: [12.0, 12.0]
+goal_ground_elevation_audit_m: 1.028011
+straight_line_distance_m: 36.77
+goal_radius_m: 1.5
+goal_dwell_sim_s: 2.0
+max_sim_time_s: 850.0
+max_subgoal_decisions: 100
+map_prior: none
+goal_coordinate_available_to_policy: true
+world_collision_geometry_available_to_policy: false
+status: VALIDATED
+validation_note: >-
+  Scene 1 地面碰撞网格覆盖目标圆盘；目标中心地面高程约 1.028 m，
+  周围 1.5 m 样点约 1.028–1.079 m；旧回合曾由独立真值监视器确认到达。
+  此验证不等于全地形可达性证明；冷启动失败仍按失败记录。

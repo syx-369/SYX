@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<launch>
+  <arg name="map" default="indoor"/>
+  <arg name="rviz" default="true"/>
+  <include file="$(find trg_planner_ros)/ros1/launch/trg_planner_wMap.launch">
+    <arg name="map" value="$(arg map)"/>
+    <arg name="rviz" value="$(arg rviz)"/>
+  </include>
+  <node pkg="trg_planner_ros" type="fake_pose_pub.py" name="pose_publisher" output="screen" launch-prefix="/usr/bin/python3"/>
+</launch>

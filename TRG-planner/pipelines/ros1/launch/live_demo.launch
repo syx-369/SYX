@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<launch>
+  <arg name="map" default="mountain"/>
+  <arg name="rviz" default="true"/>
+  <arg name="autoplay" default="true"/>
+  <arg name="speed" default="0.3"/>
+  <param name="robot_description" command="/usr/bin/python3 $(find trg_planner_ros)/ros1/scripts/prepare_lite3.py"/>
+  <include file="$(find trg_planner_ros)/ros1/launch/trg_planner_wMap.launch">
+    <arg name="map" value="$(arg map)"/>
+    <arg name="rviz" value="false"/>
+  </include>
+  <node pkg="trg_planner_ros" type="live_demo.py" name="trg_live_demo" output="screen" launch-prefix="/usr/bin/python3" required="true">
+    <param name="autoplay" value="$(arg autoplay)"/>
+    <param name="speed" value="$(arg speed)"/>
+    <param name="replan_interval" value="2.0"/>
+    <param name="summary_path" value="$(find trg_planner_ros)/../evidence/live_summary.json"/>
+  </node>
+  <node pkg="trg_planner_ros" type="lite3_display.py" name="lite3_display" output="screen" launch-prefix="/usr/bin/python3" required="true">
+    <rosparam command="load" file="$(find trg_planner_ros)/ros1/config/lite3_display.yaml"/>
+  </node>
+  <node pkg="robot_state_publisher" type="robot_state_publisher" name="lite3_state_publisher">
+    <param name="publish_frequency" value="20.0"/>
+  </node>
+  <node pkg="rviz" type="rviz" name="trg_live_rviz" args="-d $(find trg_planner_ros)/ros1/rviz/live_$(arg map).rviz" if="$(arg rviz)"/>
+</launch>

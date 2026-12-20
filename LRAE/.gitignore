@@ -1,0 +1,16 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 实验 artifacts 与 rosbag：体积大、每次运行都变，不进入版本控制。
+# 统计结论以报告、CSV 摘要和 manifest 哈希为准。
+terrain_graph/artifacts/
+qualification/
+simworld/qualification/
+*.bag
+*.bag.active
+
+# ROS / roslaunch 运行期日志
+logs/ros/
+*.log

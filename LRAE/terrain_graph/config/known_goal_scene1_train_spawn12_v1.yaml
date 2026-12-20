@@ -1,0 +1,13 @@
+# 新训练任务 C：出生位置于既有 Scene 1 成功轨迹近旁；先做资格回合。
+task_id: known_goal_scene1_train_spawn12_v1
+scene_id: 1
+spawn_world_xyz: [-12.0, -12.0, 0.3]
+goal_world_xy: [12.0, 12.0]
+goal_radius_m: 1.5
+goal_dwell_sim_s: 2.0
+max_sim_time_s: 850.0
+max_subgoal_decisions: 100
+map_prior: none
+goal_coordinate_available_to_policy: true
+world_collision_geometry_available_to_policy: false
+status: PROVISIONAL_TRAINING_QUALIFICATION

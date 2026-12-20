@@ -1,0 +1,14 @@
+std_msgs/Header header
+int64 node_id
+int64 current_node_id
+geometry_msgs/Point position
+float32 score
+float32 frontier_utility
+float32 terrain_risk
+float32 path_distance
+float32 path_mean_risk
+float32 path_max_risk
+float32 path_integrated_risk
+bool valid
+bool target_switched
+string reason

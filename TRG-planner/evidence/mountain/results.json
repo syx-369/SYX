@@ -1,0 +1,73 @@
+{
+  "map": "mountain",
+  "map_points": 299912,
+  "valid_graph_nodes": 9447,
+  "displayed_edge_segments": 63930,
+  "start_xyz": [
+    0.009206116199493408,
+    0.10470215976238251,
+    0.9500000238418579
+  ],
+  "mode": "official prebuilt point cloud and simulated odometry; no vehicle dynamics",
+  "cases": [
+    {
+      "index": 1,
+      "goal_xyz": [
+        10.46086311340332,
+        -13.710882186889648,
+        0.15000001192092896
+      ],
+      "path_points": 62,
+      "measured_path_length_3d_m": 18.577236910985153,
+      "start_error_m": 0.3000000000503806,
+      "goal_error_m": 0.0,
+      "metrics": {
+        "direct_distance_m": 17.323610305786133,
+        "raw_path_length_m": 19.102476119995117,
+        "smooth_path_length_m": 0.0,
+        "planning_time_ms": 0.5965399742126465,
+        "average_risk": 0.003898743074387312
+      }
+    },
+    {
+      "index": 2,
+      "goal_xyz": [
+        6.8209547996521,
+        -21.416128158569336,
+        0.4500000238418579
+      ],
+      "path_points": 80,
+      "measured_path_length_3d_m": 24.264028425621454,
+      "start_error_m": 0.3000000000503806,
+      "goal_error_m": 0.0,
+      "metrics": {
+        "direct_distance_m": 22.5731258392334,
+        "raw_path_length_m": 24.706735610961914,
+        "smooth_path_length_m": 0.0,
+        "planning_time_ms": 0.5170419812202454,
+        "average_risk": 0.009561820887029171
+      }
+    },
+    {
+      "index": 3,
+      "goal_xyz": [
+        21.30919647216797,
+        21.68169403076172,
+        0.35
+      ],
+      "path_points": 130,
+      "measured_path_length_3d_m": 38.93483312873604,
+      "start_error_m": 0.3000000000503806,
+      "goal_error_m": 0.0,
+      "metrics": {
+        "direct_distance_m": 30.319236755371094,
+        "raw_path_length_m": 39.60744094848633,
+        "smooth_path_length_m": 0.0,
+        "planning_time_ms": 1.2974289655685425,
+        "average_risk": 0.015175269916653633
+      }
+    }
+  ],
+  "goal_selection": "valid graph nodes at distance quantiles 0.45, 0.75, 0.98; not random reachability trials",
+  "metric_note": "Upstream smooth_path_length is not populated. Use measured_path_length_3d_m. Planning time is the upstream graph search timer, excluding refinement and ROS transport."
+}

@@ -1,0 +1,13 @@
+**/build/
+**/devel/
+TRG-planner/local/
+**/__pycache__/
+**/.pytest_cache/
+*.bag
+*.bag.active
+*.log
+*.pid
+*.mp4
+*.xwd
+*.pt
+*.pth

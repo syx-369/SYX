@@ -1,0 +1,48 @@
+#usda 1.0
+(
+    defaultPrim = "Lite3"
+    metersPerUnit = 1
+    upAxis = "Z"
+)
+def Xform "Lite3"
+{
+    over "TORSO"
+    {
+        def Xform "D435I_LINK"
+        {
+            custom string sensor:role = "depth_camera_mount"
+            custom string sensor:frameConvention = "X forward, Y left, Z up; mounting frame only"
+            double3 xformOp:translate = (0.25228, -0.0005, 0.0741)
+            quatd xformOp:orient = (0.984807753012208, 0, 0.17364817766693033, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+            def Xform "D435I_OPTICAL_FRAME"
+            {
+                custom string sensor:frameConvention = "ROS optical: X right, Y down, Z forward"
+                quatd xformOp:orient = (0.5, -0.5, 0.5, -0.5)
+                uniform token[] xformOpOrder = ["xformOp:orient"]
+            }
+            def Xform "D435I_USD_CAMERA_FRAME"
+            {
+                custom string sensor:frameConvention = "USD camera: X right, Y up, -Z forward; frame only, no Camera prim"
+                quatd xformOp:orient = (0.5, 0.5, -0.5, -0.5)
+                uniform token[] xformOpOrder = ["xformOp:orient"]
+            }
+        }
+        def Xform "MID360_LINK"
+        {
+            custom string sensor:role = "lidar_mount"
+            custom string sensor:frameConvention = "X forward, Y left, Z up; mounting frame only"
+            double3 xformOp:translate = (0.18678, 0, 0.12498)
+            quatd xformOp:orient = (0.9914448613738104, 0, 0.13052619222005157, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+        def Xform "IMU_LINK"
+        {
+            custom string sensor:role = "imu_mount"
+            custom string sensor:frameConvention = "X forward, Y left, Z up; mounting frame only"
+            double3 xformOp:translate = (0.005, 0, 0)
+            quatd xformOp:orient = (1.0, 0, 0.0, 0)
+            uniform token[] xformOpOrder = ["xformOp:translate", "xformOp:orient"]
+        }
+    }
+}
