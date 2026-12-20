@@ -1,0 +1,59 @@
+{
+  "map": {
+    "seq": 19278,
+    "frame_id": "map",
+    "origin": [
+      -2.3134233951568604,
+      -2.3164234161376953
+    ],
+    "resolution": 0.30000001192092896,
+    "width": 96,
+    "height": 103
+  },
+  "queries": {
+    "A_flat": {
+      "x": -0.36342331767082214,
+      "y": -0.3664233386516571,
+      "source_index": 582,
+      "source_raw_cost": 1,
+      "raw_cost": 1,
+      "normalized_risk": 0.01020408163265306,
+      "known": true,
+      "blocked": false,
+      "exact_match": true
+    },
+    "B_slope": {
+      "x": 4.136576861143112,
+      "y": -0.6664233505725861,
+      "source_index": 501,
+      "source_raw_cost": 30,
+      "raw_cost": 30,
+      "normalized_risk": 0.30612244897959184,
+      "known": true,
+      "blocked": false,
+      "exact_match": true
+    },
+    "C_blocked": {
+      "x": -2.163423389196396,
+      "y": -2.166423410177231,
+      "source_index": 0,
+      "source_raw_cost": 100,
+      "raw_cost": 100,
+      "normalized_risk": 1.0,
+      "known": true,
+      "blocked": true,
+      "exact_match": true
+    },
+    "D_unknown": {
+      "x": 19.736577481031418,
+      "y": -2.166423410177231,
+      "source_index": 73,
+      "source_raw_cost": -1,
+      "raw_cost": -1,
+      "normalized_risk": 0.5,
+      "known": false,
+      "blocked": false,
+      "exact_match": true
+    }
+  }
+}

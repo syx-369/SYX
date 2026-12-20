@@ -1,0 +1,10 @@
+{
+  "scene": 1,
+  "commanded_linear": 0.25,
+  "controllers": "",
+  "controller_states": {},
+  "controllers_running": false,
+  "cmd_vel_info_before": "Type: geometry_msgs/Twist\n\nPublishers: None\n\nSubscribers: \n * /scout_skid_steer_controller (http://localhost:46639/)\n\n\n",
+  "pose_before": null,
+  "pose_after": null
+}

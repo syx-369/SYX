@@ -1,0 +1,2 @@
+{"sim_time_s": 1739.497, "decision_index": 1, "mode": "goal_guided_frontier", "node_id": 5, "node_map_xy": [0.0, 2.0], "goal_map_xy": [25.99071374968604, 26.006653574663083], "score": -35.846024387474124, "path_distance_m": 2.8284270763397217, "path_mean_risk": 0.23979592323303223}
+{"sim_time_s": 1744.697, "decision_index": 2, "mode": "goal_guided_frontier", "node_id": 144, "node_map_xy": [8.0, 8.0], "goal_map_xy": [25.99071374968604, 26.006653574663083], "score": -30.890954865628405, "path_distance_m": 10.485281229019165, "path_mean_risk": 0.317192529284874}

@@ -1,0 +1,88 @@
+[
+  {
+    "cleanup_after": {
+      "actions": [],
+      "after": [],
+      "before": [],
+      "clean": true
+    },
+    "cleanup_before": {
+      "actions": [],
+      "after": [],
+      "before": [],
+      "clean": true
+    },
+    "command": [
+      "/usr/bin/python3",
+      "/home/ni/SYX/LRAE/terrain_graph/scripts/run_greedy_benchmark.py",
+      "--scene",
+      "1",
+      "--run-id",
+      "run01",
+      "--duration",
+      "300.0",
+      "--mode",
+      "full",
+      "--output-root",
+      "/home/ni/SYX/LRAE/terrain_graph/artifacts/cross_scene_benchmark",
+      "--startup-timeout-wall",
+      "300.0"
+    ],
+    "finished_utc": "2026-09-19T08:50:14.518996+00:00",
+    "resource_csv_rows": 205,
+    "resummarize_returncode": 0,
+    "returncode": 0,
+    "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/cross_scene_benchmark/scene1/run01",
+    "run_id": "run01",
+    "run_status": "VALID",
+    "scene": 1,
+    "simulation_duration_s": 301.0,
+    "started_utc": "2026-09-19T08:43:20.668504+00:00",
+    "termination_reason": "TIME_LIMIT",
+    "timed_out": false,
+    "wall_duration_s": 413.53509164601564
+  },
+  {
+    "cleanup_after": {
+      "actions": [],
+      "after": [],
+      "before": [],
+      "clean": true
+    },
+    "cleanup_before": {
+      "actions": [],
+      "after": [],
+      "before": [],
+      "clean": true
+    },
+    "command": [
+      "/usr/bin/python3",
+      "/home/ni/SYX/LRAE/terrain_graph/scripts/run_greedy_benchmark.py",
+      "--scene",
+      "1",
+      "--run-id",
+      "run02",
+      "--duration",
+      "300.0",
+      "--mode",
+      "full",
+      "--output-root",
+      "/home/ni/SYX/LRAE/terrain_graph/artifacts/cross_scene_benchmark",
+      "--startup-timeout-wall",
+      "300.0"
+    ],
+    "finished_utc": "2026-09-19T08:57:27.006963+00:00",
+    "resource_csv_rows": 205,
+    "resummarize_returncode": 0,
+    "returncode": 0,
+    "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/cross_scene_benchmark/scene1/run02",
+    "run_id": "run02",
+    "run_status": "VALID",
+    "scene": 1,
+    "simulation_duration_s": 301.0,
+    "started_utc": "2026-09-19T08:50:34.537455+00:00",
+    "termination_reason": "TIME_LIMIT",
+    "timed_out": false,
+    "wall_duration_s": 412.1537620489835
+  }
+]

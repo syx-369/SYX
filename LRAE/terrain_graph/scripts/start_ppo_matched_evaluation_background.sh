@@ -2,10 +2,10 @@
 # 后台启动 Scene 1 的 PPO / Legal-Random 10+10 公平分层评估。
 set -euo pipefail
 
-cd /home/ni/SYX/LRAE
+cd "$(dirname "${BASH_SOURCE[0]}")/../.."
 source terrain_graph/scripts/benchmark_env.sh
 
-run_root=/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v1_matched_eval/scene1_finalpt_10x2_20260922
+run_root="${PWD}"/terrain_graph/artifacts/ppo_v1_matched_eval/scene1_finalpt_10x2_20260922
 if [[ -d "${run_root}" && -n "$(find "${run_root}" -mindepth 1 -maxdepth 1 -print -quit)" ]]; then
   echo "拒绝覆盖已有正式评估目录: ${run_root}" >&2
   exit 2
@@ -20,7 +20,7 @@ echo "run_root=${run_root}"
 echo "session_pid=$$"
 
 set +e
-/home/ni/anaconda3/envs/PTV3/bin/python \
+terrain_graph/scripts/ppo_python.sh \
   terrain_graph/scripts/run_ppo_matched_evaluation.py \
   --root "${run_root}" \
   --checkpoint \

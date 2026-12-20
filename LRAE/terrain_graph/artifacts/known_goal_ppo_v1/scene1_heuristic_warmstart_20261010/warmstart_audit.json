@@ -1,0 +1,261 @@
+{
+  "after_heldout": {
+    "count": 18,
+    "cross_entropy": 0.9948194892042213,
+    "teacher_probability": 0.5755199804488156,
+    "teacher_top1": 0.7222222222222222
+  },
+  "after_train": {
+    "count": 57,
+    "cross_entropy": 0.54342676813126,
+    "teacher_probability": 0.765027661129767,
+    "teacher_top1": 0.8421052631578947
+  },
+  "before_heldout": {
+    "count": 18,
+    "cross_entropy": 3.587643265724182,
+    "teacher_probability": 0.030099724212454423,
+    "teacher_top1": 0.0
+  },
+  "before_train": {
+    "count": 57,
+    "cross_entropy": 3.56589282604686,
+    "teacher_probability": 0.032043250392011384,
+    "teacher_top1": 0.0
+  },
+  "epochs": 12,
+  "heldout_episode": "episode004",
+  "history": [
+    {
+      "epoch": 1,
+      "train": {
+        "count": 57,
+        "cross_entropy": 2.89898045021191,
+        "teacher_probability": 0.05959601661092356,
+        "teacher_top1": 0.3684210526315789
+      },
+      "validation": {
+        "count": 18,
+        "cross_entropy": 2.9091793828540378,
+        "teacher_probability": 0.05832083481881353,
+        "teacher_top1": 0.5555555555555556
+      }
+    },
+    {
+      "epoch": 2,
+      "train": {
+        "count": 57,
+        "cross_entropy": 2.036889976576755,
+        "teacher_probability": 0.1634740116434139,
+        "teacher_top1": 0.5263157894736842
+      },
+      "validation": {
+        "count": 18,
+        "cross_entropy": 1.998714827828937,
+        "teacher_probability": 0.15884134152697194,
+        "teacher_top1": 0.5555555555555556
+      }
+    },
+    {
+      "epoch": 3,
+      "train": {
+        "count": 57,
+        "cross_entropy": 1.3253413658393056,
+        "teacher_probability": 0.3768505156489514,
+        "teacher_top1": 0.6140350877192983
+      },
+      "validation": {
+        "count": 18,
+        "cross_entropy": 1.3570319314797719,
+        "teacher_probability": 0.3901129069013728,
+        "teacher_top1": 0.6666666666666666
+      }
+    },
+    {
+      "epoch": 4,
+      "train": {
+        "count": 57,
+        "cross_entropy": 1.0121512716276604,
+        "teacher_probability": 0.5110794397881826,
+        "teacher_top1": 0.7017543859649122
+      },
+      "validation": {
+        "count": 18,
+        "cross_entropy": 1.3887753933668137,
+        "teacher_probability": 0.4674632205472638,
+        "teacher_top1": 0.6666666666666666
+      }
+    },
+    {
+      "epoch": 5,
+      "train": {
+        "count": 57,
+        "cross_entropy": 0.9013028302017534,
+        "teacher_probability": 0.6075549913854175,
+        "teacher_top1": 0.7719298245614035
+      },
+      "validation": {
+        "count": 18,
+        "cross_entropy": 1.3499139199654262,
+        "teacher_probability": 0.514861309590439,
+        "teacher_top1": 0.6666666666666666
+      }
+    },
+    {
+      "epoch": 6,
+      "train": {
+        "count": 57,
+        "cross_entropy": 0.7925897063360664,
+        "teacher_probability": 0.6807075833233907,
+        "teacher_top1": 0.8070175438596491
+      },
+      "validation": {
+        "count": 18,
+        "cross_entropy": 1.3351289439532492,
+        "teacher_probability": 0.5501027325582173,
+        "teacher_top1": 0.6666666666666666
+      }
+    },
+    {
+      "epoch": 7,
+      "train": {
+        "count": 57,
+        "cross_entropy": 0.6579619722702262,
+        "teacher_probability": 0.7239085526426176,
+        "teacher_top1": 0.8245614035087719
+      },
+      "validation": {
+        "count": 18,
+        "cross_entropy": 1.1810698923137453,
+        "teacher_probability": 0.539009938068274,
+        "teacher_top1": 0.6666666666666666
+      }
+    },
+    {
+      "epoch": 8,
+      "train": {
+        "count": 57,
+        "cross_entropy": 0.54342676813126,
+        "teacher_probability": 0.765027661129767,
+        "teacher_top1": 0.8421052631578947
+      },
+      "validation": {
+        "count": 18,
+        "cross_entropy": 0.9948194892042213,
+        "teacher_probability": 0.5755199804488156,
+        "teacher_top1": 0.7222222222222222
+      }
+    },
+    {
+      "epoch": 9,
+      "train": {
+        "count": 57,
+        "cross_entropy": 0.48684983081061783,
+        "teacher_probability": 0.8057772804525468,
+        "teacher_top1": 0.8421052631578947
+      },
+      "validation": {
+        "count": 18,
+        "cross_entropy": 1.0370081460310354,
+        "teacher_probability": 0.6198710537929502,
+        "teacher_top1": 0.7777777777777778
+      }
+    },
+    {
+      "epoch": 10,
+      "train": {
+        "count": 57,
+        "cross_entropy": 0.47775573051828696,
+        "teacher_probability": 0.7757025932599055,
+        "teacher_top1": 0.8771929824561403
+      },
+      "validation": {
+        "count": 18,
+        "cross_entropy": 1.0713989962306287,
+        "teacher_probability": 0.5626002359203994,
+        "teacher_top1": 0.6666666666666666
+      }
+    },
+    {
+      "epoch": 11,
+      "train": {
+        "count": 57,
+        "cross_entropy": 0.3092890959621416,
+        "teacher_probability": 0.8429216439917422,
+        "teacher_top1": 0.8596491228070176
+      },
+      "validation": {
+        "count": 18,
+        "cross_entropy": 1.0830689701769087,
+        "teacher_probability": 0.646324451508311,
+        "teacher_top1": 0.7777777777777778
+      }
+    },
+    {
+      "epoch": 12,
+      "train": {
+        "count": 57,
+        "cross_entropy": 0.24414020857527743,
+        "teacher_probability": 0.8613438983366155,
+        "teacher_top1": 0.9122807017543859
+      },
+      "validation": {
+        "count": 18,
+        "cross_entropy": 0.9996326081972156,
+        "teacher_probability": 0.6444519113283604,
+        "teacher_top1": 0.7222222222222222
+      }
+    }
+  ],
+  "learning_rate": 0.0003,
+  "method": "heuristic_pseudo_label_actor_warmstart",
+  "not_gazebo_success_evidence": true,
+  "not_ppo_update": true,
+  "offline_gate_passed": true,
+  "parent_checkpoint": "/home/ni/SYX/LRAE/terrain_graph/artifacts/known_goal_ppo_v1/scene1_qualification_rosfix/checkpoints/latest.pt",
+  "parent_checkpoint_sha256": "65a9fadf9845aded9f2fced0eee18e01890b574a50f708ed53e98b41c6ffd923",
+  "parent_metadata": {
+    "consumed_episodes": [
+      "episode001",
+      "episode002",
+      "episode003",
+      "episode004"
+    ],
+    "rollout_updates": 2,
+    "trained_decisions": 75,
+    "trained_transitions": 79
+  },
+  "seed": 4777,
+  "selected_epoch": 8,
+  "source_hashes": {
+    "episode001": {
+      "all_transitions": 20,
+      "goal_decisions_sha256": "6ff054e434d89546a8c1ae22e7ace66992c1a12f1a701fb72f9f2da8e5e2bc2d",
+      "multi_candidate_examples": 19,
+      "rollout_sha256": "dad781548ca4680165b20b0f3e4554af3c877ec7e1ec93cb8b9576c14ef1f98f"
+    },
+    "episode002": {
+      "all_transitions": 20,
+      "goal_decisions_sha256": "994b04511b30b97951dc5296c06275115474071f0929b7a34d006eb735797cf8",
+      "multi_candidate_examples": 19,
+      "rollout_sha256": "b7d02924038eecc09b52131b74caba4a876fb894ddbecb4e22daec6c2ff89128"
+    },
+    "episode003": {
+      "all_transitions": 20,
+      "goal_decisions_sha256": "cbd7973d5ff253069803ce8cbdcdfa145e566b2310993af6d5a8e60d997ade81",
+      "multi_candidate_examples": 19,
+      "rollout_sha256": "75db4759247583159da7c2f682461bedcf93f1946c6b3fe7d2626a3570ad672f"
+    },
+    "episode004": {
+      "all_transitions": 19,
+      "goal_decisions_sha256": "ab82d9031ba9c8cff359364c1b01b6f5505fdc607a8fdedf03f48a5e5675308c",
+      "multi_candidate_examples": 18,
+      "rollout_sha256": "f7c1b68f999f5d1100c882d4a7b86426e5d136fffbfaa286abd103b56eb33164"
+    }
+  },
+  "training_episodes": [
+    "episode001",
+    "episode002",
+    "episode003"
+  ]
+}

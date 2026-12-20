@@ -1,0 +1,2 @@
+phase,episodes,episode_reward,known_area_gain_m2,exploration_ratio,success,path_length_m,terrain_cost_risk_m,failure_count
+smoke,1,22.76275362349682,218.16001733779942,1.0,1.0,4.238902586856554,1.2920729593497253,1.0

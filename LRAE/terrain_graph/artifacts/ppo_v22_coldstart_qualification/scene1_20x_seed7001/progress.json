@@ -1,0 +1,11 @@
+{
+  "action_mask_violations": 0,
+  "completed_utc": "2026-09-24T14:45:56.027899+00:00",
+  "episodes": 20,
+  "instant_no_path_failures": 0,
+  "pass_count": 7,
+  "pass_rate": 0.35,
+  "passed": false,
+  "spawn_warnings": 3,
+  "status": "COMPLETED"
+}

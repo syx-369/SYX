@@ -1,0 +1,4 @@
+{
+  "error": "CalledProcessError(2, ['/usr/bin/python3', '/home/ni/SYX/LRAE/terrain_graph/scripts/run_ppo_v22_episode.py', '--scene', '1', '--run-dir', '/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_qualification/scene1_seed4777/train/train001', '--seed', '4777', '--episode-index', '1', '--checkpoint', '/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_qualification/scene1_seed4777/checkpoints/latest.pt', '--training', '--max-wall-time', '1200'])",
+  "failed_utc": "2026-09-24T04:15:32.816874+00:00"
+}

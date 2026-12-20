@@ -1,0 +1,66 @@
+Panels:
+  - Class: rviz/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Global Options:
+    Fixed Frame: map
+    Background Color: 48; 48; 48
+  Displays:
+    - Class: rviz/Grid
+      Name: Metric grid
+      Enabled: true
+      Cell Size: 1
+      Plane Cell Count: 50
+    - Class: rviz/Map
+      Name: LRAE terrain risk
+      Enabled: true
+      Topic: /plane_OccMap
+      Alpha: 0.65
+      Color Scheme: map
+      Draw Behind: true
+    - Class: rviz/MarkerArray
+      Name: Terrain graph edges
+      Enabled: false
+      Marker Topic: /terrain_graph/edges
+      Queue Size: 2
+    - Class: rviz/MarkerArray
+      Name: Execution-safe and exploration edges
+      Enabled: true
+      Marker Topic: /terrain_graph/execution_edges
+      Queue Size: 2
+    - Class: rviz/MarkerArray
+      Name: Informative nodes
+      Enabled: true
+      Marker Topic: /terrain_graph/informative_nodes
+      Queue Size: 2
+    - Class: rviz/MarkerArray
+      Name: Frontier cells
+      Enabled: true
+      Marker Topic: /terrain_graph/frontiers
+      Queue Size: 2
+    - Class: rviz/MarkerArray
+      Name: Frontier clusters
+      Enabled: true
+      Marker Topic: /terrain_graph/frontier_clusters
+      Queue Size: 2
+    - Class: rviz/MarkerArray
+      Name: Visited nodes
+      Enabled: true
+      Marker Topic: /terrain_graph/visited_nodes
+      Queue Size: 2
+    - Class: rviz/Marker
+      Name: Robot position
+      Enabled: true
+      Marker Topic: /terrain_graph/robot_position
+      Queue Size: 2
+  Views:
+    Current:
+      Class: rviz/TopDownOrtho
+      Angle: 0
+      Scale: 22
+      X: 8
+      Y: 8
+Window Geometry:
+  Width: 1400
+  Height: 900

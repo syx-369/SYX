@@ -1,0 +1,5 @@
+scene_id,run_id,run_status,smoke_pass,termination_reason,simulation_duration_s,validation_error,summary_path
+1,run01,VALID,True,TIME_LIMIT,20.0,,/home/ni/SYX/LRAE/terrain_graph/artifacts/benchmark/smoke/scene1/run01/summary.json
+2,run01,INVALID,False,INFRASTRUCTURE_ERROR,,没有完整 benchmark 时间窗或 runtime 行不足,/home/ni/SYX/LRAE/terrain_graph/artifacts/benchmark/smoke/scene2/run01/summary.json
+3,run01,INVALID,False,INFRASTRUCTURE_ERROR,,没有完整 benchmark 时间窗或 runtime 行不足,/home/ni/SYX/LRAE/terrain_graph/artifacts/benchmark/smoke/scene3/run01/summary.json
+4,run01,INVALID,False,INFRASTRUCTURE_ERROR,,没有完整 benchmark 时间窗或 runtime 行不足,/home/ni/SYX/LRAE/terrain_graph/artifacts/benchmark/smoke/scene4/run01/summary.json

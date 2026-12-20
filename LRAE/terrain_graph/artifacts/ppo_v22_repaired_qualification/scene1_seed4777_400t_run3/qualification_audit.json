@@ -1,0 +1,192 @@
+{
+  "checkpoint": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_qualification/scene1_seed4777_400t_run3/checkpoints/latest.pt",
+  "counterfactual": {
+    "final_policy": {
+      "fraction_max_probability_above_0_95": 0.1371571072319202,
+      "mean_max_probability": 0.4366171445994826,
+      "mean_normalized_entropy": 0.507188699541405
+    },
+    "real_k_ge_2_states": 401,
+    "v1_swap_path_risk_only": {
+      "action_flip_rate": 0,
+      "action_flips": 0,
+      "max_total_variation": 0.0,
+      "mean_max_probability_change": 0.0,
+      "mean_total_variation": 0.0,
+      "states": 401
+    },
+    "v2_swap_path_risk_only": {
+      "action_flip_rate": 0.09975062344139651,
+      "action_flips": 40,
+      "max_total_variation": 0.07766194641590118,
+      "mean_max_probability_change": 0.009725039851018557,
+      "mean_total_variation": 0.020176486485237646,
+      "states": 401
+    },
+    "v2_zero_all_path_features": {
+      "action_flip_rate": 0.05236907730673317,
+      "action_flips": 21,
+      "max_total_variation": 0.060749515891075134,
+      "mean_max_probability_change": 0.00694930401325861,
+      "mean_total_variation": 0.014311581017315058,
+      "states": 401
+    },
+    "v2_zero_all_terrain": {
+      "action_flip_rate": 0.47381546134663344,
+      "action_flips": 190,
+      "max_total_variation": 0.9999998807907104,
+      "mean_max_probability_change": 0.30242203512401594,
+      "mean_total_variation": 0.41003319016278966,
+      "states": 401
+    },
+    "v2_zero_node_terrain_only": {
+      "action_flip_rate": 0.47381546134663344,
+      "action_flips": 190,
+      "max_total_variation": 0.9999997615814209,
+      "mean_max_probability_change": 0.3016060859895579,
+      "mean_total_variation": 0.4081531660485348,
+      "states": 401
+    },
+    "v2_zero_path_risk_only": {
+      "action_flip_rate": 0.05486284289276808,
+      "action_flips": 22,
+      "max_total_variation": 0.06131187453866005,
+      "mean_max_probability_change": 0.006631487291733078,
+      "mean_total_variation": 0.014209405206029273,
+      "states": 401
+    }
+  },
+  "episode_trends": {
+    "early": {
+      "area_per_path": 5.628367908358271,
+      "decision_transitions": 21.5,
+      "failures": 3.5,
+      "known_area_gain_m2": 939.1410746362224,
+      "path_length_m": 167.60730198489463,
+      "reward": 40.90020802839285,
+      "terrain_cost_per_path": 0.22172068794216623,
+      "terrain_cost_risk_m": 37.15523024298184
+    },
+    "late": {
+      "area_per_path": 5.574836203494745,
+      "decision_transitions": 18.6,
+      "failures": 5.0,
+      "known_area_gain_m2": 884.6640703067793,
+      "path_length_m": 159.9884326485184,
+      "reward": 30.47071955207343,
+      "terrain_cost_per_path": 0.25706678079162243,
+      "terrain_cost_risk_m": 40.903709931778316
+    },
+    "late_minus_early": {
+      "area_per_path": -0.05353170486352621,
+      "decision_transitions": -2.8999999999999986,
+      "failures": 1.5,
+      "known_area_gain_m2": -54.47700432944305,
+      "path_length_m": -7.618869336376235,
+      "reward": -10.429488476319424,
+      "terrain_cost_per_path": 0.035346092849456195,
+      "terrain_cost_risk_m": 3.748479688796479
+    },
+    "usable_episodes": 20,
+    "window_size": 10
+  },
+  "gates": {
+    "action_mask_zero": true,
+    "all_update_metrics_finite": true,
+    "no_severe_policy_collapse": true,
+    "path_efficiency_not_collapsed": true,
+    "path_encoder_updated": true,
+    "real_path_risk_sensitivity": true,
+    "reward_components_reconcile": true,
+    "success_bonus_not_repeated": true,
+    "terrain_cost_per_path_not_worse": false,
+    "training_complete": true
+  },
+  "interpretation": "离线门禁通过仅授权冻结匹配评估，不代表 PPO-v2.2 已优于对照。",
+  "numerical": {
+    "all_metrics_finite": true,
+    "explained_variance_each_rollout": [
+      0.7130125091375898,
+      0.4438414508994788,
+      0.6892238444705119,
+      0.5289807944191418,
+      0.6056817152731968,
+      0.5507835474282038
+    ],
+    "last_value_loss": 117.21758724893466,
+    "max_approx_kl": 0.6044291122393175,
+    "max_clip_fraction": 0.6448863636363636,
+    "max_grad_norm_before_clipping": 455.49919663535223,
+    "max_value_loss": 117.21758724893466,
+    "path_encoder_total_update_l2": 0.5847614482045174,
+    "path_encoder_update_each_rollout": [
+      0.10245894640684128,
+      0.09307622909545898,
+      0.1213022992014885,
+      0.07526855915784836,
+      0.10957293212413788,
+      0.08308248221874237
+    ],
+    "updates": 6
+  },
+  "outcomes": {
+    "CANCELLED": 4,
+    "FAILED": 82,
+    "REACHED": 319,
+    "TRUNCATED": 16
+  },
+  "passed": false,
+  "progress": {
+    "action_mask_violations": 0,
+    "collected_decision_transitions": 401,
+    "collected_transitions": 421,
+    "completed_utc": "2026-09-27T16:22:57.330400+00:00",
+    "episodes": 20,
+    "latest_checkpoint": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_qualification/scene1_seed4777_400t_run3/checkpoints/latest.pt",
+    "latest_checkpoint_sha256": "b1b8ee1c80a40512ae3eadf85c80a627fb97f89ffbe17c5c12ce574b30bcc9e1",
+    "latest_update": {
+      "advantage_mean": -18.71148681640625,
+      "advantage_std": 12.542016983032227,
+      "approx_kl": 0.6044291122393175,
+      "clip_fraction": 0.6448863636363636,
+      "decision_transitions": 77,
+      "entropy": 1.993582706989204,
+      "explained_variance": 0.5507835474282038,
+      "grad_norm": 342.1095296686346,
+      "learning_rate": 0.0003,
+      "optimizer_updates": 224,
+      "path_encoder_parameter_delta_l2": 0.08308248221874237,
+      "policy_loss": 0.14125540780527113,
+      "rollout_return_mean": 6.3128437995910645,
+      "rollout_updates": 6,
+      "total_loss": 58.730113010176204,
+      "transitions": 81,
+      "value_loss": 117.21758724893466
+    },
+    "optimizer_updates": 224,
+    "pending_decisions": 0,
+    "pending_transitions": 0,
+    "rollout_updates": 6,
+    "status": "TRAINING_COMPLETE",
+    "trained_decision_transitions": 401,
+    "trained_transitions": 421,
+    "updated_utc": "2026-09-27T16:22:57.329191+00:00"
+  },
+  "reward_audit": {
+    "component_sums": {
+      "area_reward": 1727.3521372776058,
+      "distance_penalty": -163.05345972534144,
+      "failure_penalty": -170.0,
+      "reward": 713.7092758046625,
+      "success_bonus": 100.0,
+      "terrain_penalty": -780.5894017476023
+    },
+    "episodes_with_repeated_success_bonus": [],
+    "episodes_with_success_bonus": 20,
+    "max_reward_reconciliation_error": 0.0,
+    "max_success_bonus_count_per_episode": 1,
+    "transitions": 421
+  },
+  "variant": "v22",
+  "version": "Terrain-Graph-PPO-v2.2-qualification-audit-v1"
+}

@@ -1,0 +1,17 @@
+{
+  "header": {
+    "sequence": 1,
+    "stamp": 1787.614,
+    "frame_id": "map"
+  },
+  "node_resolution": 2.0,
+  "number_of_nodes": 18,
+  "number_of_edges": 79,
+  "blocked_candidate_count": 1,
+  "graph_build_time_ms": 13.387619972229004,
+  "published_blocked_edges": 0,
+  "edges_with_unknown": 67,
+  "max_unknown_ratio": 0.774193525314331,
+  "min_node_risk": 0.0,
+  "max_node_risk": 0.704081654548645
+}

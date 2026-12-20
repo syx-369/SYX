@@ -1,0 +1,53 @@
+{
+  "created_utc": "2026-09-21T23:07:19.631949+00:00",
+  "csv_row": {
+    "advantage_mean": 21.222562789916992,
+    "advantage_std": 9.158919334411621,
+    "approx_kl": 0.0030033795369995963,
+    "batch_decisions": 61,
+    "batch_transitions": 66,
+    "checkpoint_path": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v1_longtrain/scene1_seed4777_long/checkpoints/latest.pt",
+    "clip_fraction": 0.020833333333333332,
+    "decision_transitions": 61,
+    "entropy": 1.5579433815760746,
+    "explained_variance": 0.7715216173179655,
+    "grad_norm": 4116.1944088406035,
+    "learning_rate": 0.0003,
+    "max_policy_bias": 0.829676988925028,
+    "mean_policy_bias": 0.2494015116483727,
+    "optimizer_updates": 524,
+    "policy_loss": -0.01640119820755596,
+    "rollout_return_mean": 348.6782531738281,
+    "rollout_updates": 14,
+    "total_decision_transitions": 770,
+    "total_loss": 56.73200856569585,
+    "total_training_transitions": 843,
+    "transitions": 66,
+    "value_loss": 113.52797837660991
+  },
+  "metrics": {
+    "advantage_mean": 21.222562789916992,
+    "advantage_std": 9.158919334411621,
+    "approx_kl": 0.0030033795369995963,
+    "clip_fraction": 0.020833333333333332,
+    "decision_transitions": 61,
+    "entropy": 1.5579433815760746,
+    "explained_variance": 0.7715216173179655,
+    "grad_norm": 4116.1944088406035,
+    "learning_rate": 0.0003,
+    "optimizer_updates": 524,
+    "policy_loss": -0.01640119820755596,
+    "rollout_return_mean": 348.6782531738281,
+    "rollout_updates": 14,
+    "total_loss": 56.73200856569585,
+    "transitions": 66,
+    "value_loss": 113.52797837660991
+  },
+  "training_episode_ids": [
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v1_longtrain/scene1_seed4777_long/train/train080",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v1_longtrain/scene1_seed4777_long/train/train081",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v1_longtrain/scene1_seed4777_long/train/train082",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v1_longtrain/scene1_seed4777_long/train/train084",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v1_longtrain/scene1_seed4777_long/train/train085"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "checkpoint_path": "/home/ni/SYX/LRAE/terrain_graph/artifacts/drl_v0_overfit/scene1_seed4777_v1/checkpoints/terrain_graph_drl_v0.pt",
+  "checkpoint_updates": 88,
+  "deterministic": false,
+  "episode_index": 11,
+  "episode_reward": -1.1488681157364844,
+  "episode_steps": 1,
+  "error": "ValueError('no current graph node within configured distance')",
+  "exploration_ratio": 0.05760000457763681,
+  "failure_count": 1,
+  "finish_reason": "POLICY_ERROR",
+  "known_area_end_m2": 29.70000236034398,
+  "known_area_gain_m2": 8.640000686645521,
+  "known_area_start_m2": 21.06000167369846,
+  "path_length_m": 0.13618597019056017,
+  "policy_mode": "terrain_graph_drl",
+  "seed": 4777,
+  "success": false,
+  "terminal": {
+    "policy_error": "ValueError('no current graph node within configured distance')"
+  },
+  "terrain_cost_risk_m": 0.030294429457542286,
+  "training": true,
+  "version": "Terrain-Graph-DRL-v0",
+  "wall_duration_s": 1.8913309574127197
+}

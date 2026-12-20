@@ -1,0 +1,88 @@
+[
+  {
+    "cleanup_after": {
+      "actions": [],
+      "after": [],
+      "before": [],
+      "clean": true
+    },
+    "cleanup_before": {
+      "actions": [],
+      "after": [],
+      "before": [],
+      "clean": true
+    },
+    "command": [
+      "/usr/bin/python3",
+      "/home/ni/SYX/LRAE/terrain_graph/scripts/run_greedy_benchmark.py",
+      "--scene",
+      "2",
+      "--run-id",
+      "run01",
+      "--duration",
+      "120.0",
+      "--mode",
+      "full",
+      "--output-root",
+      "/home/ni/SYX/LRAE/terrain_graph/artifacts/actuation_repair/qualification_120s",
+      "--startup-timeout-wall",
+      "300.0"
+    ],
+    "finished_utc": "2026-09-19T13:40:45.142801+00:00",
+    "resource_csv_rows": 89,
+    "resummarize_returncode": 0,
+    "returncode": 0,
+    "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/actuation_repair/qualification_120s/scene2/run01",
+    "run_id": "run01",
+    "run_status": "VALID",
+    "scene": 2,
+    "simulation_duration_s": 120.0,
+    "started_utc": "2026-09-19T13:37:42.809188+00:00",
+    "termination_reason": "TIME_LIMIT",
+    "timed_out": false,
+    "wall_duration_s": 181.0247731769923
+  },
+  {
+    "cleanup_after": {
+      "actions": [],
+      "after": [],
+      "before": [],
+      "clean": true
+    },
+    "cleanup_before": {
+      "actions": [],
+      "after": [],
+      "before": [],
+      "clean": true
+    },
+    "command": [
+      "/usr/bin/python3",
+      "/home/ni/SYX/LRAE/terrain_graph/scripts/run_greedy_benchmark.py",
+      "--scene",
+      "3",
+      "--run-id",
+      "run01",
+      "--duration",
+      "120.0",
+      "--mode",
+      "full",
+      "--output-root",
+      "/home/ni/SYX/LRAE/terrain_graph/artifacts/actuation_repair/qualification_120s",
+      "--startup-timeout-wall",
+      "300.0"
+    ],
+    "finished_utc": "2026-09-19T13:44:43.996362+00:00",
+    "resource_csv_rows": 115,
+    "resummarize_returncode": 0,
+    "returncode": 0,
+    "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/actuation_repair/qualification_120s/scene3/run01",
+    "run_id": "run01",
+    "run_status": "VALID",
+    "scene": 3,
+    "simulation_duration_s": 120.0,
+    "started_utc": "2026-09-19T13:40:50.148308+00:00",
+    "termination_reason": "TIME_LIMIT",
+    "timed_out": false,
+    "wall_duration_s": 233.1904282590258
+  }
+]

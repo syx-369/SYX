@@ -1,0 +1,40 @@
+{
+  "configuration": {
+    "ppo": {
+      "learning_rate": 0.0003,
+      "gamma": 0.99,
+      "gae_lambda": 0.95,
+      "clip_coef": 0.2,
+      "entropy_coef": 0.01,
+      "value_coef": 0.5,
+      "max_grad_norm": 1.0,
+      "ppo_epochs": 4,
+      "minibatch_size": 8,
+      "rollout_size": 64,
+      "minimum_decisions": 32,
+      "seed": 4777
+    },
+    "episode": {
+      "max_steps": 16,
+      "max_sim_time_s": 300.0,
+      "success_known_area_gain_m2": 150.0
+    },
+    "qualification": {
+      "minimum_transitions": 128,
+      "minimum_decisions": 50,
+      "max_episodes": 80,
+      "evaluation_episodes": 5,
+      "random_episodes": 5
+    }
+  },
+  "scene": 1,
+  "spawn": [
+    -14,
+    -14,
+    0.3
+  ],
+  "success_early_stop": false,
+  "reward_success_semantics": "保持原公式，每个完成动作按当前 success proxy 计算 bonus",
+  "batch_rule": "总数 >=64 且 K>=2 数 >=32；仅回合之间更新，保留全部样本",
+  "stop_rule": "至少128条且至少50条决策且至少2批更新，或80回合上限；不挑选/删除零动作回合"
+}

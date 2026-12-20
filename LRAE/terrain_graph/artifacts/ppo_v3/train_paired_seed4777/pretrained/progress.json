@@ -1,0 +1,45 @@
+{
+  "buffer_decisions": 0,
+  "buffer_transitions": 0,
+  "checkpoint": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v3/train_paired_seed4777/pretrained/checkpoints/latest.pt",
+  "completed_episodes": 5,
+  "current_episode": null,
+  "episode_seed_rule": "base seed + episode index",
+  "finished_utc": "2026-10-10T15:57:51.358363+00:00",
+  "last_episode": {
+    "finish_reason": "GOAL_REACHED",
+    "name": "episode005",
+    "path_length_m": 47.53783774063443,
+    "success": true,
+    "transitions": 9
+  },
+  "last_update": {
+    "advantage_mean": 28.45665168762207,
+    "advantage_std": 3.849109649658203,
+    "approx_kl": 0.8392720941454173,
+    "clip_fraction": 0.65625,
+    "decision_transitions": 31,
+    "entropy": 2.4431815546937288,
+    "explained_variance": 0.03742879247659281,
+    "grad_norm": 172.105814743042,
+    "learning_rate": 0.0003,
+    "optimizer_updates": 20,
+    "policy_loss": 0.04086520971225886,
+    "rollout_return_mean": 24.574926376342773,
+    "rollout_updates": 1,
+    "total_loss": 144.06414318084717,
+    "transitions": 35,
+    "value_loss": 288.0954212665558
+  },
+  "recovered_pending_episodes": [
+    "episode001"
+  ],
+  "rollout_updates": 1,
+  "started_utc": "2026-10-10T15:42:53.787474+00:00",
+  "status": "TARGET_REACHED",
+  "trained_decisions": 31,
+  "trained_transitions": 35,
+  "zero_transition_episodes": [
+    "episode002"
+  ]
+}

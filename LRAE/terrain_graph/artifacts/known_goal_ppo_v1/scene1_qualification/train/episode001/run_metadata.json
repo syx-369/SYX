@@ -1,0 +1,68 @@
+{
+  "checkpoint": "/home/ni/SYX/LRAE/terrain_graph/artifacts/known_goal_ppo_v1/scene1_qualification/checkpoints/latest.pt",
+  "error": "RuntimeError('仿真 roslaunch 在 ROS master 就绪前退出')",
+  "finished_utc": "2026-10-09T14:57:40.437744+00:00",
+  "formal_eligible": false,
+  "goal_validation_status": "PROVISIONAL_TARGET_GEOMETRY_AUDIT",
+  "goal_world_xy": [
+    12.0,
+    12.0
+  ],
+  "launch_commands": {
+    "closed_loop": [
+      "roslaunch",
+      "terrain_graph",
+      "known_goal_closed_loop.launch",
+      "output_dir:=/home/ni/SYX/LRAE/terrain_graph/artifacts/known_goal_ppo_v1/scene1_qualification/train/episode001",
+      "policy_script:=known_goal_ppo_policy_node.py",
+      "checkpoint_path:=/home/ni/SYX/LRAE/terrain_graph/artifacts/known_goal_ppo_v1/scene1_qualification/checkpoints/latest.pt",
+      "training:=true",
+      "seed:=4778",
+      "goal_world_x:=12.0",
+      "goal_world_y:=12.0",
+      "spawn_world_x:=-14.0",
+      "spawn_world_y:=-14.0",
+      "goal_radius_m:=1.5",
+      "goal_dwell_sim_s:=2.0",
+      "max_subgoal_decisions:=20",
+      "max_sim_time_s:=850.0",
+      "rviz:=false"
+    ],
+    "simulation": [
+      "roslaunch",
+      "terrain_graph",
+      "benchmark_scene.launch",
+      "scene_id:=1",
+      "spawn_x:=-14.0",
+      "spawn_y:=-14.0",
+      "spawn_z:=0.3",
+      "gui:=false",
+      "headless:=true"
+    ]
+  },
+  "map_prior": "none",
+  "policy": "goal_ppo",
+  "process_shutdown": [
+    {
+      "already_exited": true,
+      "name": "simulation",
+      "pid": 2484383,
+      "returncode": 1,
+      "signal": null
+    }
+  ],
+  "seed": 4778,
+  "smoke_max_decisions": null,
+  "spawn_world_xyz": [
+    -14.0,
+    -14.0,
+    0.3
+  ],
+  "started_utc": "2026-10-09T14:57:29.311966+00:00",
+  "status": "INVALID",
+  "task_config": "/home/ni/SYX/LRAE/terrain_graph/config/known_goal_scene1_v0.yaml",
+  "task_sha256": "d348742274365542807461b0b7ee8faa812601834cfe2076d421a83b6aa20535",
+  "train_max_decisions": 20,
+  "training": true,
+  "version": "Terrain-Graph-Goal-PPO-v1"
+}

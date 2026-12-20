@@ -1,0 +1,53 @@
+{
+  "checkpoint_path": "/home/ni/SYX/LRAE/terrain_graph/artifacts/known_goal_v31_heldout_scene4_20261011/frozen/v31_short.pt",
+  "policy_hash": "21914508f4a2ce465ea14e1c3e5387caaaabf7fef37c24aa6597ca99cd98ed80",
+  "ppo_reward": 4.182507263461426,
+  "ppo_transitions": 3,
+  "reward_terms": [
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": 0.6715085333135828,
+      "terrain_risk": -0.0,
+      "travel": -0.18509806448067856,
+      "unknown_risk": -0.18509806448067856
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": 4.656064815224637,
+      "terrain_risk": -0.12599485923786155,
+      "travel": -1.0134775685765534,
+      "unknown_risk": -0.03035828557678957
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": 3.0092420287676784,
+      "terrain_risk": -0.29604383567305237,
+      "travel": -2.3182374358188578,
+      "unknown_risk": -0.0
+    }
+  ],
+  "terminal_finalization": {
+    "changed": false,
+    "reward_delta": 0.0
+  },
+  "trajectory_risk": {
+    "blocked_distance_m": 0.0,
+    "distance_m": 17.626245216373086,
+    "frame_mismatch_distance_m": 0.0,
+    "ignored_invalid_count": 0,
+    "ignored_jump_count": 0,
+    "ignored_time_count": 0,
+    "known_distance_m": 16.545288016236277,
+    "known_fraction": 0.9386734277852493,
+    "max_risk": 0.05102040816326531,
+    "risk_integral_m": 0.8441473477671575,
+    "risk_per_known_m": 0.051020408163265335,
+    "sample_count": 705,
+    "source": "online_plane_OccMap_sampled_at_odometry_pose",
+    "stale_map_distance_m": 0.0,
+    "unknown_distance_m": 1.0809572001368044
+  }
+}

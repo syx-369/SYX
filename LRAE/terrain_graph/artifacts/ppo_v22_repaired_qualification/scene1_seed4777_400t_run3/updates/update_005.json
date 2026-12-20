@@ -1,0 +1,42 @@
+{
+  "checkpoint": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_qualification/scene1_seed4777_400t_run3/checkpoints/update_005.pt",
+  "checkpoint_sha256": "fb675f8f48867362bacf8d0d8ce7bc1e728139c190bc2ed2311ea096ddf0dcf8",
+  "consumed_episodes": [
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_qualification/scene1_seed4777_400t_run3/train/train001",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_qualification/scene1_seed4777_400t_run3/train/train002",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_qualification/scene1_seed4777_400t_run3/train/train003",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_qualification/scene1_seed4777_400t_run3/train/train004",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_qualification/scene1_seed4777_400t_run3/train/train005",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_qualification/scene1_seed4777_400t_run3/train/train006",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_qualification/scene1_seed4777_400t_run3/train/train007",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_qualification/scene1_seed4777_400t_run3/train/train008",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_qualification/scene1_seed4777_400t_run3/train/train009_retry1",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_qualification/scene1_seed4777_400t_run3/train/train010",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_qualification/scene1_seed4777_400t_run3/train/train011",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_qualification/scene1_seed4777_400t_run3/train/train012",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_qualification/scene1_seed4777_400t_run3/train/train013",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_qualification/scene1_seed4777_400t_run3/train/train014",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_qualification/scene1_seed4777_400t_run3/train/train015",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_qualification/scene1_seed4777_400t_run3/train/train016"
+  ],
+  "created_utc": "2026-09-27T15:13:13.045057+00:00",
+  "metrics": {
+    "advantage_mean": -4.0601887702941895,
+    "advantage_std": 10.805583000183105,
+    "approx_kl": 0.041079822927713394,
+    "clip_fraction": 0.21180555555555555,
+    "decision_transitions": 62,
+    "entropy": 1.652018674989119,
+    "explained_variance": 0.6056817152731968,
+    "grad_norm": 238.7507446077135,
+    "learning_rate": 0.0003,
+    "optimizer_updates": 180,
+    "path_encoder_parameter_delta_l2": 0.10957293212413788,
+    "policy_loss": -0.04710259274401728,
+    "rollout_return_mean": 23.101112365722656,
+    "rollout_updates": 5,
+    "total_loss": 26.80486195829063,
+    "transitions": 65,
+    "value_loss": 53.73696951685482
+  }
+}

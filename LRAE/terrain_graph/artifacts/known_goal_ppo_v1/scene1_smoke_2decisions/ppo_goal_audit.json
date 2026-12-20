@@ -1,0 +1,41 @@
+{
+  "checkpoint_path": "/home/ni/SYX/LRAE/terrain_graph/artifacts/known_goal_ppo_v1/scene1_qualification/checkpoints/latest.pt",
+  "policy_hash": "aa37c947ea654a9037fbd9a33a36d1cbf35d7e2f27322ea960641e0e1253b4d4",
+  "ppo_reward": 5.309726445639091,
+  "ppo_transitions": 2,
+  "reward_terms": [
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": 0.8483745596486116,
+      "terrain_risk": -0.0,
+      "travel": -0.04859249412868619,
+      "unknown_risk": -0.19436997651474475
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": 6.139433079059874,
+      "terrain_risk": -0.8390215401467331,
+      "travel": -0.34106612331533653,
+      "unknown_risk": -0.25503105896389283
+    }
+  ],
+  "trajectory_risk": {
+    "blocked_distance_m": 0.0,
+    "distance_m": 7.875488434152723,
+    "frame_mismatch_distance_m": 0.0,
+    "ignored_invalid_count": 0,
+    "ignored_jump_count": 0,
+    "ignored_time_count": 0,
+    "known_distance_m": 5.561865910851311,
+    "known_fraction": 0.706224884634686,
+    "max_risk": 0.37755102040816324,
+    "risk_integral_m": 1.6808015471310953,
+    "risk_per_known_m": 0.30220101923921217,
+    "sample_count": 333,
+    "source": "online_plane_OccMap_sampled_at_odometry_pose",
+    "stale_map_distance_m": 0.0,
+    "unknown_distance_m": 2.313622523301409
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "checkpoint_version": "Terrain-Graph-PPO-v2",
+  "maximum_episodes": 50,
+  "path_planner": "terrain_astar",
+  "scene": 1,
+  "seed": 4777,
+  "spawn": [
+    -14,
+    -14,
+    0.3
+  ],
+  "started_utc": "2026-09-23T11:26:37.277379+00:00",
+  "target_trained_transitions": 400,
+  "update_rule": ">=64 transitions 且 >=32 个 K>=2；只在回合之间更新",
+  "version": "Terrain-Graph-PPO-v21-short-qualification-v1"
+}

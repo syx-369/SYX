@@ -1,0 +1,41 @@
+Panels:
+  - Class: rviz/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Global Options:
+    Fixed Frame: map
+    Background Color: 48; 48; 48
+  Displays:
+    - Class: rviz/Grid
+      Name: Metric grid
+      Enabled: true
+      Cell Size: 1
+      Plane Cell Count: 50
+    - Class: rviz/Map
+      Name: LRAE terrain risk
+      Enabled: true
+      Topic: /plane_OccMap
+      Alpha: 0.72
+      Color Scheme: map
+      Draw Behind: true
+    - Class: rviz/MarkerArray
+      Name: Terrain graph edges
+      Enabled: true
+      Marker Topic: /terrain_graph/edges
+      Queue Size: 2
+    - Class: rviz/MarkerArray
+      Name: Terrain graph nodes
+      Enabled: true
+      Marker Topic: /terrain_graph/nodes
+      Queue Size: 2
+  Views:
+    Current:
+      Class: rviz/TopDownOrtho
+      Angle: 0
+      Scale: 22
+      X: 8
+      Y: 8
+Window Geometry:
+  Width: 1400
+  Height: 900

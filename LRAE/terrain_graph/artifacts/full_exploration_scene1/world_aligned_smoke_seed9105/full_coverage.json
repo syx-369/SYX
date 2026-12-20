@@ -1,0 +1,29 @@
+{
+  "alignment_max_translation_delta_m": 6.404745667978754e-15,
+  "alignment_pairs": 486,
+  "complete": false,
+  "coverage": 0.3291773479375437,
+  "error": null,
+  "first_complete_from_first_map_s": null,
+  "first_complete_path_length_m": null,
+  "first_complete_sim_time_s": null,
+  "first_map_sim_time_s": 1736.218,
+  "known_reference_cells": 2825,
+  "last_path_length_m": 10.413192059459517,
+  "map_count": 47,
+  "map_to_world": {
+    "r00": 0.9999999998378905,
+    "r01": -1.7354355956949483e-05,
+    "r10": 1.735352903027679e-05,
+    "r11": 0.999999985022578,
+    "tx": -14.000000652059988,
+    "ty": -13.999994097949243
+  },
+  "reference_area_m2": 772.38,
+  "reference_cells": 8582,
+  "reference_frame": "world",
+  "reference_sha256": "8a874bcf0f58aaba5896cda348d0ba1c6ae6b11cf70c8a540daa39440b921480",
+  "scene_id": "1",
+  "status": "OBSERVED",
+  "threshold": 0.95
+}

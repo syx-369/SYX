@@ -1,0 +1,63 @@
+{
+  "baseline_name": "Greedy-Terrain-v1",
+  "benchmark_git_commit": "04569da0a7c4bfb15aa698a2a6d0755013aa42a2",
+  "frozen_file_count": 17,
+  "frozen_parameters": {
+    "execution_manager": {
+      "base_timeout": 20.0,
+      "blacklist_duration": 30.0,
+      "goal_tolerance": 1.5,
+      "max_odom_jump": 2.0,
+      "max_robot_node_distance": 3.0,
+      "max_target_failures": 2,
+      "max_target_terrain_risk": 0.8,
+      "planner_failure_timeout": 5.0,
+      "planner_grace_time": 5.0,
+      "stale_timeout": 5.0,
+      "terminal_hold_time": 1.0,
+      "timeout_per_meter": 8.0,
+      "waypoint_lookahead_distance": 3.0
+    },
+    "greedy_selector": {
+      "max_robot_node_distance": 3.0,
+      "max_target_terrain_risk": 0.8,
+      "min_frontier_utility": 0.1,
+      "target_switch_margin": 0.1,
+      "tie_epsilon": 1e-09,
+      "w_dist": 0.3,
+      "w_info": 1.0,
+      "w_risk": 0.5
+    },
+    "informative_graph": {
+      "frontier_radius": 6.0,
+      "max_execution_unknown_ratio": 0.3,
+      "visited_radius": 2.1
+    },
+    "local_planner": {
+      "autonomyMode": true,
+      "autonomySpeed": 0.25,
+      "maxSpeed": 0.25
+    },
+    "terrain_graph": {
+      "edge_radius": 4.5,
+      "max_execution_unknown_ratio": 0.3,
+      "neighborhood_radius": 0.9,
+      "node_resolution": 2.0,
+      "sample_step": 0.15,
+      "update_rate": 1.0
+    }
+  },
+  "git_branch": "benchmark/greedy-terrain-v1",
+  "git_commit_at_summarize": "f67da56234fcde73314f7bf8c8b77995f1153b5b",
+  "git_worktree_status_at_start": [
+    " M terrain_graph/scripts/summarize_greedy_benchmark.py",
+    "?? terrain_graph/scripts/benchmark_env.sh",
+    "?? terrain_graph/scripts/run_cross_scene_benchmark.py",
+    "?? terrain_graph/scripts/sample_benchmark_resources.py"
+  ],
+  "manifest_declared_git_commit": "ada92d26c17492f704a9d409b38b7d53e5d11f28",
+  "manifest_sha256": "67419089cac38c10620ae633b15c65310f5602d213f6fa02a699f7b9eaf38fc2",
+  "manifest_version": 1,
+  "random_seed_supported": false,
+  "scene_repair_commit": "e233be5"
+}

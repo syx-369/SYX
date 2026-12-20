@@ -1,0 +1,147 @@
+{
+  "baseline_name": "Greedy-Terrain-v1",
+  "benchmark_end_ros_s": 4351.494,
+  "benchmark_end_runtime_row": {
+    "active_target_id": "-1",
+    "cmd_angular_z": "0.0",
+    "cmd_linear_x": "0.0",
+    "fitplane_cpu": "3.6",
+    "frontier_cells": "40",
+    "frontier_clusters": "11",
+    "gazebo_rtf": "0.5938830728847179",
+    "greedy_hz_sim": "1.0",
+    "informative_graph_hz_sim": "1.0",
+    "known_area_m2": "23.310001852512396",
+    "known_cells": "259",
+    "local_planner_hz_sim": "2.0",
+    "plane_hz_sim": "5.0",
+    "registered_hz_sim": "5.0",
+    "ros_timestamp": "4351.494",
+    "sensor_conversion_cpu": "25.7",
+    "state": "WAITING_FOR_VALID_TARGET",
+    "state_reason": "greedy target invalid",
+    "target_sequence": "0",
+    "travelled_distance_m": "0.06672094049550613",
+    "velodyne_hz_sim": "10.0",
+    "visited_nodes": "1",
+    "wall_timestamp": "1789889090.7636697"
+  },
+  "benchmark_end_wall_unix_s": 1789889090.7636697,
+  "benchmark_start_ros_s": 4230.494,
+  "benchmark_start_runtime_row": {
+    "active_target_id": "-1",
+    "cmd_angular_z": "0.0",
+    "cmd_linear_x": "0.0",
+    "fitplane_cpu": "4.7",
+    "frontier_cells": "53",
+    "frontier_clusters": "11",
+    "gazebo_rtf": "0.596644882290213",
+    "greedy_hz_sim": "1.0",
+    "informative_graph_hz_sim": "1.0",
+    "known_area_m2": "16.920001344680813",
+    "known_cells": "188",
+    "local_planner_hz_sim": "2.0",
+    "plane_hz_sim": "5.0",
+    "registered_hz_sim": "4.0",
+    "ros_timestamp": "4230.494",
+    "sensor_conversion_cpu": "10.1",
+    "state": "WAITING_FOR_VALID_TARGET",
+    "state_reason": "greedy target invalid",
+    "target_sequence": "0",
+    "travelled_distance_m": "0.0010314877298394265",
+    "velodyne_hz_sim": "10.0",
+    "visited_nodes": "1",
+    "wall_timestamp": "1789888886.2424185"
+  },
+  "benchmark_start_wall_unix_s": 1789888886.2424185,
+  "controller_states_at_ready": {
+    "scout_motor_fl_controller": "running",
+    "scout_motor_fr_controller": "running",
+    "scout_motor_rl_controller": "running",
+    "scout_motor_rr_controller": "running",
+    "scout_state_controller": "running"
+  },
+  "declared_start_pose_xyz": [
+    -18.0,
+    -20.0,
+    0.5
+  ],
+  "finished_utc": "2026-09-20T07:25:08.874024+00:00",
+  "fixed_duration_requested_sim_s": 120.0,
+  "git_commit": "77571942ab9c998f071d0745b040bf27ee6bdb34",
+  "git_worktree_status_at_start": [
+    " M terrain_graph/scripts/run_greedy_benchmark.py",
+    "?? terrain_graph/scripts/scene3_coldstart_probe.py"
+  ],
+  "launch_commands": {
+    "closed_loop": [
+      "roslaunch",
+      "terrain_graph",
+      "greedy_closed_loop.launch",
+      "enable_execution:=true",
+      "rviz:=false",
+      "goal_cycles_csv:=/home/ni/SYX/LRAE/terrain_graph/artifacts/scene3_coldstart_diagnosis/scene3/diag04/goal_cycles_raw.csv",
+      "runtime_csv:=/home/ni/SYX/LRAE/terrain_graph/artifacts/scene3_coldstart_diagnosis/scene3/diag04/runtime_raw.csv",
+      "terrain_metrics_csv:=/home/ni/SYX/LRAE/terrain_graph/artifacts/scene3_coldstart_diagnosis/scene3/diag04/terrain_graph_runtime.csv",
+      "informative_metrics_csv:=/home/ni/SYX/LRAE/terrain_graph/artifacts/scene3_coldstart_diagnosis/scene3/diag04/informative_runtime.csv",
+      "greedy_metrics_csv:=/home/ni/SYX/LRAE/terrain_graph/artifacts/scene3_coldstart_diagnosis/scene3/diag04/greedy_runtime.csv",
+      "ranking_jsonl:=/home/ni/SYX/LRAE/terrain_graph/artifacts/scene3_coldstart_diagnosis/scene3/diag04/candidate_rankings.jsonl"
+    ],
+    "diagnostic_probe": [
+      "/usr/bin/python3",
+      "/home/ni/SYX/LRAE/terrain_graph/scripts/scene3_coldstart_probe.py",
+      "--output-dir",
+      "/home/ni/SYX/LRAE/terrain_graph/artifacts/scene3_coldstart_diagnosis/scene3/diag04/diagnostic"
+    ],
+    "simulation": [
+      "roslaunch",
+      "terrain_graph",
+      "benchmark_scene.launch",
+      "scene_id:=3",
+      "spawn_x:=-18.0",
+      "spawn_y:=-20.0",
+      "spawn_z:=0.5"
+    ]
+  },
+  "manifest_sha256": "67419089cac38c10620ae633b15c65310f5602d213f6fa02a699f7b9eaf38fc2",
+  "manifest_version": 1,
+  "mode": "full",
+  "process_shutdown": [
+    {
+      "already_exited": false,
+      "name": "diagnostic_probe",
+      "pid": 3058433,
+      "returncode": 0,
+      "signal": "SIGINT"
+    },
+    {
+      "already_exited": false,
+      "name": "closed_loop",
+      "pid": 3058432,
+      "returncode": 0,
+      "signal": "SIGINT"
+    },
+    {
+      "already_exited": false,
+      "name": "simulation",
+      "pid": 3057996,
+      "returncode": 0,
+      "signal": "SIGINT"
+    }
+  ],
+  "random_seed": null,
+  "random_seed_supported": false,
+  "required_controllers": [
+    "scout_state_controller",
+    "scout_motor_fr_controller",
+    "scout_motor_fl_controller",
+    "scout_motor_rl_controller",
+    "scout_motor_rr_controller"
+  ],
+  "run_id": "diag04",
+  "scene_id": 3,
+  "started_utc": "2026-09-20T07:21:14.968333+00:00",
+  "status": "TIME_LIMIT",
+  "termination_reason": "TIME_LIMIT",
+  "world_name": "scene_3"
+}

@@ -1,0 +1,39 @@
+{
+  "checkpoint": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_qualification/scene1_seed4777_400t_run3/checkpoints/update_004.pt",
+  "checkpoint_sha256": "b095eb18a01571ca5be20e984d38488f7d41d296a6dbbd05d211c06a348a9a75",
+  "consumed_episodes": [
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_qualification/scene1_seed4777_400t_run3/train/train001",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_qualification/scene1_seed4777_400t_run3/train/train002",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_qualification/scene1_seed4777_400t_run3/train/train003",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_qualification/scene1_seed4777_400t_run3/train/train004",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_qualification/scene1_seed4777_400t_run3/train/train005",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_qualification/scene1_seed4777_400t_run3/train/train006",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_qualification/scene1_seed4777_400t_run3/train/train007",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_qualification/scene1_seed4777_400t_run3/train/train008",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_qualification/scene1_seed4777_400t_run3/train/train009_retry1",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_qualification/scene1_seed4777_400t_run3/train/train010",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_qualification/scene1_seed4777_400t_run3/train/train011",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_qualification/scene1_seed4777_400t_run3/train/train012",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_qualification/scene1_seed4777_400t_run3/train/train013"
+  ],
+  "created_utc": "2026-09-27T14:16:43.975872+00:00",
+  "metrics": {
+    "advantage_mean": -15.161361694335938,
+    "advantage_std": 10.648567199707031,
+    "approx_kl": 0.31495872836697986,
+    "clip_fraction": 0.36689814814814814,
+    "decision_transitions": 66,
+    "entropy": 1.541378191380759,
+    "explained_variance": 0.5289807944191418,
+    "grad_norm": 455.49919663535223,
+    "learning_rate": 0.0003,
+    "optimizer_updates": 144,
+    "path_encoder_parameter_delta_l2": 0.07526855915784836,
+    "policy_loss": 0.04656752269614977,
+    "rollout_return_mean": 30.314809799194336,
+    "rollout_updates": 4,
+    "total_loss": 39.23468232636029,
+    "transitions": 70,
+    "value_loss": 78.40705718439784
+  }
+}

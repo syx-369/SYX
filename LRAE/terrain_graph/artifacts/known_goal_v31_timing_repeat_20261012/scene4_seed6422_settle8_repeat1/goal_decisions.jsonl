@@ -1,0 +1,1 @@
+{"sim_time_s": 7037.851, "decision_index": 1, "mode": "goal_conditioned_ppo", "node_id": 5, "node_map_xy": [0.0, 2.0], "goal_map_xy": [13.999081944607013, 4.001513325408778], "score": 1.0, "path_distance_m": 2.8284270763397217, "path_mean_risk": 0.051020409911870956}

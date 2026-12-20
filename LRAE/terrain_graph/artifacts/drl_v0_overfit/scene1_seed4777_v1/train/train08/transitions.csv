@@ -1,0 +1,2 @@
+episode,step,policy_mode,training,seed,node_id,action_probability,candidate_count,outcome,reward,exploration_gain_m2,travel_distance_m,terrain_cost_risk_m,known_area_m2,known_area_gain_m2,exploration_ratio,total_travel_distance_m,failure_count,policy_loss,value_loss,entropy,advantage,grad_norm
+11,1,terrain_graph_drl,True,4777,5,1.0,1,CANCELLED,-1.1488681157364844,8.640000686645521,0.13618597019056017,0.030294429457542286,29.70000236034398,8.640000686645521,0.05760000457763681,0.13618597019056017,1,0.0,89.12794494628906,-0.0,-9.440759658813477,278.9343566894531

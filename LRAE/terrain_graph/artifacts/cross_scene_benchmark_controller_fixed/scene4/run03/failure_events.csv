@@ -1,0 +1,6 @@
+ros_timestamp,source,event_type,failure_class,counts_as_failure,target_id,reason
+7166.292,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,822,target disappeared
+7293.292,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,670,target disappeared
+7298.292,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,670,target disappeared
+7323.292,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,822,target disappeared
+7329.292,benchmark,TIME_LIMIT_ACTIVE_TARGET,TIME_LIMIT,False,824,固定时长结束；不计为取消或失败

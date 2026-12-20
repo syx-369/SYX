@@ -1,0 +1,6 @@
+seq: 12
+stamp: 
+  secs: 4842
+  nsecs:         0
+frame_id: "velodyne"
+---

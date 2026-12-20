@@ -1,0 +1,131 @@
+[
+  {
+    "cleanup_after": {
+      "actions": [],
+      "after": [],
+      "before": [],
+      "clean": true
+    },
+    "cleanup_before": {
+      "actions": [],
+      "after": [],
+      "before": [],
+      "clean": true
+    },
+    "command": [
+      "/usr/bin/python3",
+      "/home/ni/SYX/LRAE/terrain_graph/scripts/run_greedy_benchmark.py",
+      "--scene",
+      "2",
+      "--run-id",
+      "run01",
+      "--duration",
+      "30.0",
+      "--mode",
+      "full",
+      "--output-root",
+      "/home/ni/SYX/LRAE/terrain_graph/artifacts/actuation_repair/cross_scene_smoke",
+      "--startup-timeout-wall",
+      "240.0"
+    ],
+    "finished_utc": "2026-09-19T13:16:48.125939+00:00",
+    "resource_csv_rows": 35,
+    "resummarize_returncode": 0,
+    "returncode": 0,
+    "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/actuation_repair/cross_scene_smoke/scene2/run01",
+    "run_id": "run01",
+    "run_status": "VALID",
+    "scene": 2,
+    "simulation_duration_s": 31.0,
+    "started_utc": "2026-09-19T13:15:37.372620+00:00",
+    "termination_reason": "TIME_LIMIT",
+    "timed_out": false,
+    "wall_duration_s": 70.22667470603483
+  },
+  {
+    "cleanup_after": {
+      "actions": [],
+      "after": [],
+      "before": [],
+      "clean": true
+    },
+    "cleanup_before": {
+      "actions": [],
+      "after": [],
+      "before": [],
+      "clean": true
+    },
+    "command": [
+      "/usr/bin/python3",
+      "/home/ni/SYX/LRAE/terrain_graph/scripts/run_greedy_benchmark.py",
+      "--scene",
+      "3",
+      "--run-id",
+      "run01",
+      "--duration",
+      "30.0",
+      "--mode",
+      "full",
+      "--output-root",
+      "/home/ni/SYX/LRAE/terrain_graph/artifacts/actuation_repair/cross_scene_smoke",
+      "--startup-timeout-wall",
+      "240.0"
+    ],
+    "finished_utc": "2026-09-19T13:18:12.867216+00:00",
+    "resource_csv_rows": 41,
+    "resummarize_returncode": 0,
+    "returncode": 0,
+    "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/actuation_repair/cross_scene_smoke/scene3/run01",
+    "run_id": "run01",
+    "run_status": "VALID",
+    "scene": 3,
+    "simulation_duration_s": 31.0,
+    "started_utc": "2026-09-19T13:16:50.128411+00:00",
+    "termination_reason": "TIME_LIMIT",
+    "timed_out": false,
+    "wall_duration_s": 82.14919207402272
+  },
+  {
+    "cleanup_after": {
+      "actions": [],
+      "after": [],
+      "before": [],
+      "clean": true
+    },
+    "cleanup_before": {
+      "actions": [],
+      "after": [],
+      "before": [],
+      "clean": true
+    },
+    "command": [
+      "/usr/bin/python3",
+      "/home/ni/SYX/LRAE/terrain_graph/scripts/run_greedy_benchmark.py",
+      "--scene",
+      "4",
+      "--run-id",
+      "run01",
+      "--duration",
+      "30.0",
+      "--mode",
+      "full",
+      "--output-root",
+      "/home/ni/SYX/LRAE/terrain_graph/artifacts/actuation_repair/cross_scene_smoke",
+      "--startup-timeout-wall",
+      "240.0"
+    ],
+    "finished_utc": "2026-09-19T13:19:40.051972+00:00",
+    "resource_csv_rows": 42,
+    "resummarize_returncode": 0,
+    "returncode": 0,
+    "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/actuation_repair/cross_scene_smoke/scene4/run01",
+    "run_id": "run01",
+    "run_status": "VALID",
+    "scene": 4,
+    "simulation_duration_s": 30.0,
+    "started_utc": "2026-09-19T13:18:14.869332+00:00",
+    "termination_reason": "TIME_LIMIT",
+    "timed_out": false,
+    "wall_duration_s": 84.60078259999864
+  }
+]

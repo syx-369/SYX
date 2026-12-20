@@ -1,0 +1,11 @@
+{
+  "decision_transitions": 1378,
+  "episodes": 147,
+  "optimizer_updates": 852,
+  "pending_decisions": 41,
+  "pending_transitions": 46,
+  "rollout_updates": 23,
+  "status": "RUNNING",
+  "transitions": 1510,
+  "updated_utc": "2026-09-22T05:20:06.427600+00:00"
+}

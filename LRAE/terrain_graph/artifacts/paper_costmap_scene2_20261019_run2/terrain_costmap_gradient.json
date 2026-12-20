@@ -1,0 +1,21 @@
+{
+  "topic": "/terrain_graph/global_known_map",
+  "frame_id": "map",
+  "stamp_sim_s": 4896.289,
+  "resolution_m": 0.30000001192092896,
+  "width": 110,
+  "height": 92,
+  "known_cells": 4483,
+  "blocked_cells": 1189,
+  "traversable_cells": 3294,
+  "risk_range": [
+    0.0,
+    0.7040816326530612
+  ],
+  "mapping": {
+    "unknown": "-1 -> gray",
+    "traversable": "0..98 -> raw/98, continuous jet gradient [0,1]",
+    "blocked": "99..100 -> saturated risk 1 (red)"
+  },
+  "interpolation": "nearest; no smoothing or data rescaling"
+}

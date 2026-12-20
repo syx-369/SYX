@@ -1,0 +1,22 @@
+{
+  "episode_sim_duration_s": 290.76600000000053,
+  "episode_steps": 8,
+  "error": null,
+  "failure_count": 0,
+  "finish_reason": "NO_CANDIDATE_TIMEOUT",
+  "first_arrival_sim_time_s": null,
+  "goal_map_xy": [
+    13.981591260652877,
+    4.0615947032007425
+  ],
+  "goal_world_xy": [
+    -13.0,
+    -23.0
+  ],
+  "path_length_m": 53.42021178869351,
+  "policy_mode": "goal_guided_subgoal",
+  "success": false,
+  "success_is_known_area_proxy": false,
+  "version": "Known-Goal-Frontier-v0",
+  "wall_duration_s": 366.5903515815735
+}

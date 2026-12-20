@@ -3,11 +3,11 @@
 # Scene 4 纳入训练后，旧 Scene 4 回合只可作开发诊断，不能再称未见测试。
 set -euo pipefail
 
-cd /home/ni/SYX/LRAE
+cd "$(dirname "${BASH_SOURCE[0]}")/../.."
 source terrain_graph/scripts/benchmark_env.sh
 
-run_root=/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v31/formal_scene1_scene4_seed7200_stage1_20261012
-initial=/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v31/travel020_multigoal_seed7000_20261011/checkpoints/latest.pt
+run_root="${PWD}"/terrain_graph/artifacts/ppo_v31/formal_scene1_scene4_seed7200_stage1_20261012
+initial="${PWD}"/terrain_graph/artifacts/ppo_v31/travel020_multigoal_seed7000_20261011/checkpoints/latest.pt
 expected_sha=5d672e48434d85b881b1a4b5e92726e6e8b3d38115ce5c6c90e96fa154b63ce3
 
 if [[ ! -f "${initial}" ]]; then
@@ -35,7 +35,7 @@ echo "run_root=${run_root}"
 echo "initial_sha256=${actual_sha}"
 
 set +e
-/home/ni/anaconda3/envs/PTV3/bin/python \
+terrain_graph/scripts/ppo_python.sh \
   terrain_graph/scripts/train_known_goal_ppo_v3.py \
   --root "${run_root}" \
   --seed 7200 \

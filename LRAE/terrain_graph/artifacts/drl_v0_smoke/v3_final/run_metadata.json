@@ -1,0 +1,77 @@
+{
+  "checkpoint": "/home/ni/SYX/LRAE/terrain_graph/artifacts/drl_v0_smoke/v3_final_checkpoint/model.pt",
+  "deterministic": false,
+  "episode_index": 0,
+  "error": "RuntimeError('仿真 roslaunch 在 ROS master 就绪前退出')",
+  "finished_utc": "2026-09-21T09:23:44.885764+00:00",
+  "git_commit": "57c501d653cc451148295369a0fed08aac6a6b92",
+  "git_worktree_status_at_start": [
+    " M terrain_graph/CMakeLists.txt",
+    "?? TERRAIN_GRAPH_DRL_V0.md",
+    "?? terrain_graph/config/terrain_graph_drl_v0.yaml",
+    "?? terrain_graph/launch/drl_closed_loop.launch",
+    "?? terrain_graph/scripts/audit_drl_v3.py",
+    "?? terrain_graph/scripts/drl_policy_node.py",
+    "?? terrain_graph/scripts/run_drl_episode.py",
+    "?? terrain_graph/scripts/run_drl_overfit.py",
+    "?? terrain_graph/src/terrain_graph/drl_environment.py",
+    "?? terrain_graph/src/terrain_graph/drl_model.py",
+    "?? terrain_graph/src/terrain_graph/drl_observation.py",
+    "?? terrain_graph/src/terrain_graph/drl_training.py",
+    "?? terrain_graph/test/test_drl_environment.py",
+    "?? terrain_graph/test/test_drl_model.py"
+  ],
+  "launch_commands": {
+    "closed_loop": [
+      "roslaunch",
+      "terrain_graph",
+      "drl_closed_loop.launch",
+      "policy_mode:=terrain_graph_drl",
+      "training:=true",
+      "deterministic:=false",
+      "seed:=4777",
+      "episode_index:=0",
+      "checkpoint_path:=/home/ni/SYX/LRAE/terrain_graph/artifacts/drl_v0_smoke/v3_final_checkpoint/model.pt",
+      "output_dir:=/home/ni/SYX/LRAE/terrain_graph/artifacts/drl_v0_smoke/v3_final",
+      "max_episode_steps:=4",
+      "max_episode_sim_time:=120.0",
+      "success_known_area_gain:=150.0",
+      "enable_execution:=true",
+      "rviz:=false"
+    ],
+    "simulation": [
+      "roslaunch",
+      "terrain_graph",
+      "benchmark_scene.launch",
+      "scene_id:=1",
+      "spawn_x:=-14.0",
+      "spawn_y:=-14.0",
+      "spawn_z:=0.3"
+    ]
+  },
+  "max_sim_time_s": 120.0,
+  "max_steps": 4,
+  "policy_mode": "terrain_graph_drl",
+  "process_shutdown": [
+    {
+      "already_exited": true,
+      "name": "simulation",
+      "pid": 257157,
+      "returncode": 1,
+      "signal": null
+    }
+  ],
+  "scene_id": 1,
+  "seed": 4777,
+  "spawn_xyz": [
+    -14.0,
+    -14.0,
+    0.3
+  ],
+  "started_utc": "2026-09-21T09:23:42.669599+00:00",
+  "status": "INVALID",
+  "success_known_area_gain_m2": 150.0,
+  "termination_reason": "INFRASTRUCTURE_ERROR",
+  "training": true,
+  "version": "Terrain-Graph-DRL-v0"
+}

@@ -1,0 +1,213 @@
+{
+  "checkpoint_path": "/home/ni/SYX/LRAE/terrain_graph/artifacts/known_goal_v31_guard_hold_qualification_20261013/frozen/after.pt",
+  "policy_hash": "98bff27a6620a69bde592fb455b88f600417fbfba58925db579609a74d932bd8",
+  "ppo_reward": -70.30511189948146,
+  "ppo_transitions": 23,
+  "reward_terms": [
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": 1.828734712064593,
+      "terrain_risk": -0.01961504249404128,
+      "travel": -0.4006294909694954,
+      "unknown_risk": -0.25077511835033856
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": 7.610007269345092,
+      "terrain_risk": -0.1780930555196903,
+      "travel": -1.5430281733649087,
+      "unknown_risk": -0.0
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": -1.4421794511306398,
+      "terrain_risk": -1.4000964468430148,
+      "travel": -1.8042144282128398,
+      "unknown_risk": -0.0
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": -7.240157437696615,
+      "terrain_risk": -2.3707676999463887,
+      "travel": -2.795898528351115,
+      "unknown_risk": -0.061007241112406164
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": 0.33625485442363967,
+      "terrain_risk": -0.39397935388705907,
+      "travel": -0.4242560184805541,
+      "unknown_risk": -0.0
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": -1.6698083108918986,
+      "terrain_risk": -0.2004237555952626,
+      "travel": -0.3768320773147025,
+      "unknown_risk": -0.0
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": -1.0183710366577348,
+      "terrain_risk": -0.10245240626980756,
+      "travel": -0.2607540995305797,
+      "unknown_risk": -0.0
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": -16.350461145877873,
+      "terrain_risk": -1.9444879658396648,
+      "travel": -3.506718761149854,
+      "unknown_risk": -0.04040951757603298
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": -3.0464902720705354,
+      "terrain_risk": -0.4547524040200841,
+      "travel": -0.6938233366815822,
+      "unknown_risk": -0.013869960478011213
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": -5.165789845396752,
+      "terrain_risk": -0.197766799554155,
+      "travel": -1.072859912306447,
+      "unknown_risk": -0.06140431724215372
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": -10.084375455246239,
+      "terrain_risk": -0.5546620260524104,
+      "travel": -2.322697242691484,
+      "unknown_risk": -0.13641884869427728
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": -5.93524920895841,
+      "terrain_risk": -0.021963971474382227,
+      "travel": -1.7898351880401522,
+      "unknown_risk": -0.03210376391988534
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": -3.5696895684545993,
+      "terrain_risk": -0.0,
+      "travel": -1.3795507312988207,
+      "unknown_risk": -0.0549753178756868
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": 0.6442744526939563,
+      "terrain_risk": -0.0,
+      "travel": -0.4597222425092355,
+      "unknown_risk": -0.0
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": 4.150496977217699e-07,
+      "terrain_risk": -0.0,
+      "travel": -0.0004009140753282736,
+      "unknown_risk": -0.0
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": 1.1816288455725186,
+      "terrain_risk": -0.0,
+      "travel": -0.355518847282292,
+      "unknown_risk": -0.012352467648872257
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": 0.3796738130034498,
+      "terrain_risk": -0.0,
+      "travel": -0.17023688198558207,
+      "unknown_risk": -0.0
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": 0.1670943492916166,
+      "terrain_risk": -0.0,
+      "travel": -0.40582905874458675,
+      "unknown_risk": -0.014585657213767523
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": 0.4865283577526256,
+      "terrain_risk": -0.0,
+      "travel": -0.2657807431349511,
+      "unknown_risk": -0.052478123201364295
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": 0.6776662581822421,
+      "terrain_risk": -0.0,
+      "travel": -0.16634463678111616,
+      "unknown_risk": -0.0
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": 0.3216740766800399,
+      "terrain_risk": -0.0,
+      "travel": -0.127842900263002,
+      "unknown_risk": -0.0
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": 0.7888802456287323,
+      "terrain_risk": -0.0,
+      "travel": -0.21961392295340262,
+      "unknown_risk": -0.0006424790970410044
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": 0.15255835686750174,
+      "terrain_risk": -0.0,
+      "travel": -0.23374628792591923,
+      "unknown_risk": -0.011298009702105906
+    }
+  ],
+  "terminal_finalization": {
+    "changed": true,
+    "reward_delta": 0.0
+  },
+  "trajectory_risk": {
+    "blocked_distance_m": 0.0,
+    "distance_m": 104.86790398134715,
+    "frame_mismatch_distance_m": 0.0,
+    "ignored_invalid_count": 0,
+    "ignored_jump_count": 0,
+    "ignored_time_count": 0,
+    "known_distance_m": 101.15536258510728,
+    "known_fraction": 0.964597925053406,
+    "max_risk": 0.5306122448979592,
+    "risk_integral_m": 15.739525936110008,
+    "risk_per_known_m": 0.15559754355946798,
+    "sample_count": 2202,
+    "source": "online_plane_OccMap_sampled_at_odometry_pose",
+    "stale_map_distance_m": 0.0,
+    "unknown_distance_m": 3.7125413962399283
+  }
+}

@@ -1,0 +1,422 @@
+[
+  {
+    "action_mask_violations": 0,
+    "area_per_path": 5.47126069492282,
+    "candidate_distribution": {
+      "K=0": 0,
+      "K=1": 1,
+      "K=2": 0,
+      "K=3~5": 0,
+      "K>5": 24
+    },
+    "decision_transitions": 24,
+    "episode": "train001",
+    "failures": 4,
+    "known_area_gain_m2": 893.1600709819808,
+    "path_length_m": 163.24575281357164,
+    "reward": 41.14998291971594,
+    "success": true,
+    "terrain_cost_per_path": 0.18816474844247713,
+    "terrain_cost_risk_m": 30.71709601246851,
+    "transitions": 25
+  },
+  {
+    "action_mask_violations": 0,
+    "area_per_path": 6.8962182604351225,
+    "candidate_distribution": {
+      "K=0": 0,
+      "K=1": 1,
+      "K=2": 0,
+      "K=3~5": 0,
+      "K>5": 22
+    },
+    "decision_transitions": 22,
+    "episode": "train002",
+    "failures": 11,
+    "known_area_gain_m2": 964.8900766825691,
+    "path_length_m": 139.91582636215585,
+    "reward": 34.65079993566197,
+    "success": true,
+    "terrain_cost_per_path": 0.24235818783865318,
+    "terrain_cost_risk_m": 33.90974612707975,
+    "transitions": 23
+  },
+  {
+    "action_mask_violations": 0,
+    "area_per_path": 5.933387930972366,
+    "candidate_distribution": {
+      "K=0": 0,
+      "K=1": 1,
+      "K=2": 0,
+      "K=3~5": 0,
+      "K>5": 21
+    },
+    "decision_transitions": 21,
+    "episode": "train003",
+    "failures": 2,
+    "known_area_gain_m2": 998.1000793218628,
+    "path_length_m": 168.2175665797557,
+    "reward": 52.382867293749385,
+    "success": true,
+    "terrain_cost_per_path": 0.20295751208680116,
+    "terrain_cost_risk_m": 34.141018802323046,
+    "transitions": 22
+  },
+  {
+    "action_mask_violations": 0,
+    "area_per_path": 4.201312143293798,
+    "candidate_distribution": {
+      "K=0": 0,
+      "K=1": 1,
+      "K=2": 0,
+      "K=3~5": 0,
+      "K>5": 15
+    },
+    "decision_transitions": 15,
+    "episode": "train004",
+    "failures": 6,
+    "known_area_gain_m2": 727.1100577855121,
+    "path_length_m": 173.06737347429348,
+    "reward": 4.315613358118529,
+    "success": true,
+    "terrain_cost_per_path": 0.2798708539209794,
+    "terrain_cost_risk_m": 48.43651360011157,
+    "transitions": 16
+  },
+  {
+    "action_mask_violations": 0,
+    "area_per_path": 5.408173724049674,
+    "candidate_distribution": {
+      "K=0": 0,
+      "K=1": 1,
+      "K=2": 0,
+      "K=3~5": 0,
+      "K>5": 28
+    },
+    "decision_transitions": 28,
+    "episode": "train005",
+    "failures": 2,
+    "known_area_gain_m2": 923.3100733780875,
+    "path_length_m": 170.72492868936672,
+    "reward": 40.92406338456001,
+    "success": true,
+    "terrain_cost_per_path": 0.22118218663974062,
+    "terrain_cost_risk_m": 37.76131304142792,
+    "transitions": 29
+  },
+  {
+    "action_mask_violations": 0,
+    "area_per_path": 5.729615402365446,
+    "candidate_distribution": {
+      "K=0": 0,
+      "K=1": 1,
+      "K=2": 0,
+      "K=3~5": 0,
+      "K>5": 22
+    },
+    "decision_transitions": 22,
+    "episode": "train006",
+    "failures": 1,
+    "known_area_gain_m2": 988.7400785779969,
+    "path_length_m": 172.56657020465983,
+    "reward": 52.28995098668603,
+    "success": true,
+    "terrain_cost_per_path": 0.20326725934751655,
+    "terrain_cost_risk_m": 35.07713378050201,
+    "transitions": 23
+  },
+  {
+    "action_mask_violations": 0,
+    "area_per_path": 5.61933835912033,
+    "candidate_distribution": {
+      "K=0": 0,
+      "K=1": 1,
+      "K=2": 0,
+      "K=3~5": 0,
+      "K>5": 24
+    },
+    "decision_transitions": 24,
+    "episode": "train007",
+    "failures": 2,
+    "known_area_gain_m2": 995.4900791144387,
+    "path_length_m": 177.15432235874047,
+    "reward": 45.666890447754376,
+    "success": true,
+    "terrain_cost_per_path": 0.22835648795545171,
+    "terrain_cost_risk_m": 40.45433887996993,
+    "transitions": 25
+  },
+  {
+    "action_mask_violations": 0,
+    "area_per_path": 5.775698580991178,
+    "candidate_distribution": {
+      "K=0": 0,
+      "K=1": 1,
+      "K=2": 0,
+      "K=3~5": 0,
+      "K>5": 18
+    },
+    "decision_transitions": 18,
+    "episode": "train008",
+    "failures": 1,
+    "known_area_gain_m2": 988.0200785207763,
+    "path_length_m": 171.06503476004116,
+    "reward": 46.848644259013675,
+    "success": true,
+    "terrain_cost_per_path": 0.2377556604021183,
+    "terrain_cost_risk_m": 40.671680311084906,
+    "transitions": 19
+  },
+  {
+    "action_mask_violations": 0,
+    "area_per_path": 5.671534607730682,
+    "candidate_distribution": {
+      "K=0": 0,
+      "K=1": 1,
+      "K=2": 0,
+      "K=3~5": 0,
+      "K>5": 22
+    },
+    "decision_transitions": 22,
+    "episode": "train009_retry1",
+    "failures": 5,
+    "known_area_gain_m2": 944.370075051786,
+    "path_length_m": 166.51050207196943,
+    "reward": 43.3921838919675,
+    "success": true,
+    "terrain_cost_per_path": 0.19261003047176548,
+    "terrain_cost_risk_m": 32.071592877951,
+    "transitions": 23
+  },
+  {
+    "action_mask_violations": 0,
+    "area_per_path": 5.577139379701292,
+    "candidate_distribution": {
+      "K=0": 0,
+      "K=1": 1,
+      "K=2": 0,
+      "K=3~5": 0,
+      "K>5": 19
+    },
+    "decision_transitions": 19,
+    "episode": "train010",
+    "failures": 1,
+    "known_area_gain_m2": 968.2200769472138,
+    "path_length_m": 173.6051425343921,
+    "reward": 47.38108380670114,
+    "success": true,
+    "terrain_cost_per_path": 0.22068395231615887,
+    "terrain_cost_risk_m": 38.31186899689975,
+    "transitions": 20
+  },
+  {
+    "action_mask_violations": 0,
+    "area_per_path": 6.235536333341238,
+    "candidate_distribution": {
+      "K=0": 0,
+      "K=1": 1,
+      "K=2": 0,
+      "K=3~5": 0,
+      "K>5": 15
+    },
+    "decision_transitions": 15,
+    "episode": "train011",
+    "failures": 3,
+    "known_area_gain_m2": 976.8600776338592,
+    "path_length_m": 156.66015325908947,
+    "reward": 36.30935452777906,
+    "success": true,
+    "terrain_cost_per_path": 0.30478446793625885,
+    "terrain_cost_risk_m": 47.74758145788435,
+    "transitions": 16
+  },
+  {
+    "action_mask_violations": 0,
+    "area_per_path": 4.485541214449089,
+    "candidate_distribution": {
+      "K=0": 0,
+      "K=1": 1,
+      "K=2": 0,
+      "K=3~5": 0,
+      "K>5": 16
+    },
+    "decision_transitions": 16,
+    "episode": "train012",
+    "failures": 7,
+    "known_area_gain_m2": 740.0700588154805,
+    "path_length_m": 164.99013684937802,
+    "reward": 19.465956485678202,
+    "success": true,
+    "terrain_cost_per_path": 0.20788632683832084,
+    "terrain_cost_risk_m": 34.29919351416908,
+    "transitions": 17
+  },
+  {
+    "action_mask_violations": 0,
+    "area_per_path": 4.537526652875325,
+    "candidate_distribution": {
+      "K=0": 0,
+      "K=1": 1,
+      "K=2": 0,
+      "K=3~5": 0,
+      "K>5": 16
+    },
+    "decision_transitions": 16,
+    "episode": "train013",
+    "failures": 6,
+    "known_area_gain_m2": 763.4700606751454,
+    "path_length_m": 168.2568762855315,
+    "reward": 13.16727518532041,
+    "success": true,
+    "terrain_cost_per_path": 0.2679721063193716,
+    "terrain_cost_risk_m": 45.0881495409518,
+    "transitions": 17
+  },
+  {
+    "action_mask_violations": 0,
+    "area_per_path": 5.600240252346072,
+    "candidate_distribution": {
+      "K=0": 0,
+      "K=1": 1,
+      "K=2": 0,
+      "K=3~5": 0,
+      "K>5": 22
+    },
+    "decision_transitions": 22,
+    "episode": "train014",
+    "failures": 0,
+    "known_area_gain_m2": 977.4900776839271,
+    "path_length_m": 174.54431125065278,
+    "reward": 51.262675457062684,
+    "success": true,
+    "terrain_cost_per_path": 0.22160644294652956,
+    "terrain_cost_risk_m": 38.68014395280908,
+    "transitions": 23
+  },
+  {
+    "action_mask_violations": 0,
+    "area_per_path": 5.330642915196672,
+    "candidate_distribution": {
+      "K=0": 0,
+      "K=1": 1,
+      "K=2": 0,
+      "K=3~5": 0,
+      "K>5": 18
+    },
+    "decision_transitions": 18,
+    "episode": "train015",
+    "failures": 2,
+    "known_area_gain_m2": 879.6600699090972,
+    "path_length_m": 165.01950775981445,
+    "reward": 45.19343571594443,
+    "success": true,
+    "terrain_cost_per_path": 0.1869970575135768,
+    "terrain_cost_risk_m": 30.858162383424155,
+    "transitions": 19
+  },
+  {
+    "action_mask_violations": 0,
+    "area_per_path": 5.979622396664475,
+    "candidate_distribution": {
+      "K=0": 0,
+      "K=1": 1,
+      "K=2": 0,
+      "K=3~5": 0,
+      "K>5": 22
+    },
+    "decision_transitions": 22,
+    "episode": "train016",
+    "failures": 5,
+    "known_area_gain_m2": 1044.2700829911248,
+    "path_length_m": 174.63813159400078,
+    "reward": 45.40918005587259,
+    "success": true,
+    "terrain_cost_per_path": 0.23114781930513686,
+    "terrain_cost_risk_m": 40.367223285476804,
+    "transitions": 23
+  },
+  {
+    "action_mask_violations": 0,
+    "area_per_path": 6.099808172887872,
+    "candidate_distribution": {
+      "K=0": 1,
+      "K=1": 1,
+      "K=2": 0,
+      "K=3~5": 0,
+      "K>5": 17
+    },
+    "decision_transitions": 17,
+    "episode": "train017",
+    "failures": 11,
+    "known_area_gain_m2": 825.6600656175626,
+    "path_length_m": 135.35836574130576,
+    "reward": 11.646293904722103,
+    "success": true,
+    "terrain_cost_per_path": 0.3230986704488613,
+    "terrain_cost_risk_m": 43.73410800514659,
+    "transitions": 18
+  },
+  {
+    "action_mask_violations": 0,
+    "area_per_path": 4.557524079282179,
+    "candidate_distribution": {
+      "K=0": 0,
+      "K=1": 1,
+      "K=2": 0,
+      "K=3~5": 0,
+      "K>5": 15
+    },
+    "decision_transitions": 15,
+    "episode": "train018",
+    "failures": 7,
+    "known_area_gain_m2": 760.4100604319584,
+    "path_length_m": 166.84718439309373,
+    "reward": 0.8485268547792808,
+    "success": true,
+    "terrain_cost_per_path": 0.32711166973791017,
+    "terrain_cost_risk_m": 54.57766107789388,
+    "transitions": 16
+  },
+  {
+    "action_mask_violations": 0,
+    "area_per_path": 5.820724548957658,
+    "candidate_distribution": {
+      "K=0": 0,
+      "K=1": 1,
+      "K=2": 0,
+      "K=3~5": 0,
+      "K>5": 21
+    },
+    "decision_transitions": 21,
+    "episode": "train019",
+    "failures": 1,
+    "known_area_gain_m2": 936.1800744009032,
+    "path_length_m": 160.8356599812903,
+    "reward": 41.61018183749785,
+    "success": true,
+    "terrain_cost_per_path": 0.26010852190732103,
+    "terrain_cost_risk_m": 41.83472578772188,
+    "transitions": 22
+  },
+  {
+    "action_mask_violations": 0,
+    "area_per_path": 7.101195468946871,
+    "candidate_distribution": {
+      "K=0": 1,
+      "K=1": 1,
+      "K=2": 0,
+      "K=3~5": 0,
+      "K>5": 24
+    },
+    "decision_transitions": 24,
+    "episode": "train020",
+    "failures": 8,
+    "known_area_gain_m2": 942.5700749087349,
+    "path_length_m": 132.73399937102715,
+    "reward": 39.7943154960777,
+    "success": true,
+    "terrain_cost_per_path": 0.23995472496293752,
+    "terrain_cost_risk_m": 31.85015031230554,
+    "transitions": 25
+  }
+]

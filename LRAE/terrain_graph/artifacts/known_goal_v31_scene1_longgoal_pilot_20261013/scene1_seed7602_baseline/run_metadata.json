@@ -1,0 +1,131 @@
+{
+  "checkpoint": null,
+  "closed_loop_launch": "known_goal_closed_loop.launch",
+  "controller_states_at_ready": {
+    "scout_motor_fl_controller": "running",
+    "scout_motor_fr_controller": "running",
+    "scout_motor_rl_controller": "running",
+    "scout_motor_rr_controller": "running",
+    "scout_state_controller": "running"
+  },
+  "episode_summary": {
+    "episode_sim_duration_s": 20.0,
+    "episode_steps": 0,
+    "error": null,
+    "failure_count": 0,
+    "finish_reason": "NO_CANDIDATE_TIMEOUT",
+    "first_arrival_sim_time_s": null,
+    "goal_map_xy": [
+      25.989899191713345,
+      26.007230034110115
+    ],
+    "goal_world_xy": [
+      12.0,
+      12.0
+    ],
+    "path_length_m": 0.018386880922165588,
+    "policy_mode": "goal_guided_subgoal",
+    "success": false,
+    "success_is_known_area_proxy": false,
+    "version": "Known-Goal-Frontier-v0",
+    "wall_duration_s": 29.566478490829468
+  },
+  "finished_utc": "2026-10-13T10:19:51.577098+00:00",
+  "formal_eligible": true,
+  "gazebo_seed": 7602,
+  "goal_dwell_hold_sim_s": 0.0,
+  "goal_monitor": {
+    "error": null,
+    "first_arrival_from_first_pose_s": null,
+    "first_arrival_sim_time_s": null,
+    "first_pose_sim_time_s": 1735.966,
+    "goal_dwell_sim_s": 2.0,
+    "goal_radius_m": 1.5,
+    "goal_world_xy": [
+      12.0,
+      12.0
+    ],
+    "last_goal_error_m": 36.786294020313534,
+    "last_path_length_m": 0.01890061417957276,
+    "last_pose_sim_time_s": 1759.506,
+    "pose_count": 1178,
+    "status": "OBSERVING"
+  },
+  "goal_validation_status": "VALIDATED",
+  "goal_world_xy": [
+    12.0,
+    12.0
+  ],
+  "initial_settle_sim_s": null,
+  "launch_commands": {
+    "closed_loop": [
+      "roslaunch",
+      "terrain_graph",
+      "known_goal_closed_loop.launch",
+      "output_dir:=/home/ni/SYX/LRAE/terrain_graph/artifacts/known_goal_v31_scene1_longgoal_pilot_20261013/scene1_seed7602_baseline",
+      "policy_script:=known_goal_policy_node.py",
+      "checkpoint_path:=",
+      "training:=false",
+      "seed:=7602",
+      "map_fusion:=cross",
+      "reward_travel_per_m:=0.2",
+      "goal_world_x:=12.0",
+      "goal_world_y:=12.0",
+      "spawn_world_x:=-14.0",
+      "spawn_world_y:=-14.0",
+      "goal_radius_m:=1.5",
+      "goal_dwell_sim_s:=2.0",
+      "goal_dwell_hold_sim_s:=0.0",
+      "max_subgoal_decisions:=100",
+      "max_sim_time_s:=850.0",
+      "rviz:=false"
+    ],
+    "simulation": [
+      "roslaunch",
+      "terrain_graph",
+      "benchmark_scene.launch",
+      "scene_id:=1",
+      "spawn_x:=-14.0",
+      "spawn_y:=-14.0",
+      "spawn_z:=0.3",
+      "gui:=false",
+      "headless:=true",
+      "extra_gazebo_args:=--seed 7602"
+    ]
+  },
+  "map_fusion": null,
+  "map_prior": "none",
+  "policy": "baseline",
+  "process_shutdown": [
+    {
+      "already_exited": false,
+      "name": "closed_loop",
+      "pid": 2874782,
+      "returncode": 0,
+      "signal": "SIGINT"
+    },
+    {
+      "already_exited": false,
+      "name": "simulation",
+      "pid": 2874259,
+      "returncode": 0,
+      "signal": "SIGINT"
+    }
+  ],
+  "reward_travel_per_m": 0.2,
+  "scene_id": 1,
+  "seed": null,
+  "smoke_max_decisions": null,
+  "spawn_world_xyz": [
+    -14.0,
+    -14.0,
+    0.3
+  ],
+  "started_utc": "2026-10-13T10:18:53.927273+00:00",
+  "status": "VALID",
+  "task_config": "/home/ni/SYX/LRAE/terrain_graph/config/known_goal_scene1_v1.yaml",
+  "task_sha256": "a23e57c250c1db763f28c97753cc29728fa5589f1311e7a1b586e3159d83afc8",
+  "train_max_decisions": null,
+  "training": false,
+  "version": "Known-Goal-Frontier-v0"
+}

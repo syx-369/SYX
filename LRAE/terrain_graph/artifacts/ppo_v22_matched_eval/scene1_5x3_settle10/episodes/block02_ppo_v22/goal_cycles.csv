@@ -1,0 +1,2 @@
+target_sequence,target_id,selected_time,accepted_time,finished_time,target_x,target_y,initial_score,initial_frontier_utility,initial_path_distance,initial_path_risk,result,actual_travel_distance,execution_duration,cancel_reason
+1,5,1749.421,1749.521,1749.721,0.0,2.0,1.0,1.0,2.8284270763397217,0.2360544204711914,FAILED,0.00020338941210327604,0.20000000000004547,local planner has no path

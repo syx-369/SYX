@@ -1,0 +1,6 @@
+seq: 6
+stamp: 
+  secs: 7034
+  nsecs:  49000000
+frame_id: "vehicle"
+---

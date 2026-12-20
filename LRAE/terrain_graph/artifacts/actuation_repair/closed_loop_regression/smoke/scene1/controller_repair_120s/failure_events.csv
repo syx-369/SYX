@@ -1,0 +1,3 @@
+ros_timestamp,source,event_type,failure_class,counts_as_failure,target_id,reason
+1738.371,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,10,target disappeared
+1758.471,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,115,target disappeared

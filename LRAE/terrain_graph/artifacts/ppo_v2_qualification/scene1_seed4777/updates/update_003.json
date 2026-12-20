@@ -1,0 +1,43 @@
+{
+  "checkpoint": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v2_qualification/scene1_seed4777/checkpoints/update_003.pt",
+  "checkpoint_sha256": "1ae893a7cc9f5c00e0e15ba98d211ebb43637d86d02aa9c8f75c910211e188ad",
+  "consumed_episodes": [
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v2_qualification/scene1_seed4777/train/train001",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v2_qualification/scene1_seed4777/train/train002",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v2_qualification/scene1_seed4777/train/train003",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v2_qualification/scene1_seed4777/train/train004",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v2_qualification/scene1_seed4777/train/train005",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v2_qualification/scene1_seed4777/train/train006",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v2_qualification/scene1_seed4777/train/train007",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v2_qualification/scene1_seed4777/train/train008",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v2_qualification/scene1_seed4777/train/train009",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v2_qualification/scene1_seed4777/train/train010",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v2_qualification/scene1_seed4777/train/train011",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v2_qualification/scene1_seed4777/train/train012",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v2_qualification/scene1_seed4777/train/train013",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v2_qualification/scene1_seed4777/train/train014",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v2_qualification/scene1_seed4777/train/train015",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v2_qualification/scene1_seed4777/train/train016",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v2_qualification/scene1_seed4777/train/train017"
+  ],
+  "created_utc": "2026-09-22T17:41:12.796083+00:00",
+  "metrics": {
+    "advantage_mean": 4.732189655303955,
+    "advantage_std": 7.187800407409668,
+    "approx_kl": 0.005758756150801976,
+    "clip_fraction": 0.06944444444444445,
+    "decision_transitions": 60,
+    "entropy": 1.4762772432424955,
+    "explained_variance": 0.8218654097229432,
+    "grad_norm": 1975.0158064100478,
+    "learning_rate": 0.0003,
+    "optimizer_updates": 112,
+    "path_encoder_parameter_delta_l2": 0.06507766991853714,
+    "policy_loss": -0.09833742978258266,
+    "rollout_return_mean": 484.9930725097656,
+    "rollout_updates": 3,
+    "total_loss": 16.838051772430642,
+    "transitions": 65,
+    "value_loss": 33.90230381488477
+  }
+}

@@ -1,0 +1,36 @@
+Failure at 4845.074000000
+Exception thrown:"map" passed to lookupTransform argument target_frame does not exist. 
+The current list of frames is:
+Frame a_link exists with parent base_link.
+Frame inertial_link exists with parent base_link.
+Frame velodyne_base_link exists with parent base_link.
+Frame velodyne exists with parent velodyne_base_link.
+
+Failure at 4845.074000000
+Exception thrown:"map" passed to lookupTransform argument target_frame does not exist. 
+The current list of frames is:
+Frame a_link exists with parent base_link.
+Frame inertial_link exists with parent base_link.
+Frame velodyne_base_link exists with parent base_link.
+Frame velodyne exists with parent velodyne_base_link.
+
+At time 4846.003
+- Translation: [0.000, -0.005, -0.300]
+- Rotation: in Quaternion [-0.000, -0.000, 0.003, 1.000]
+            in RPY (radian) [-0.000, -0.000, 0.006]
+            in RPY (degree) [-0.002, -0.000, 0.338]
+At time 4847.002
+- Translation: [0.001, -0.005, -0.300]
+- Rotation: in Quaternion [-0.000, -0.000, 0.004, 1.000]
+            in RPY (radian) [-0.000, -0.000, 0.007]
+            in RPY (degree) [-0.000, -0.000, 0.405]
+At time 4848.004
+- Translation: [0.001, -0.006, -0.300]
+- Rotation: in Quaternion [-0.000, -0.000, 0.004, 1.000]
+            in RPY (radian) [-0.000, -0.000, 0.008]
+            in RPY (degree) [-0.001, -0.000, 0.473]
+At time 4849.002
+- Translation: [0.001, -0.007, -0.300]
+- Rotation: in Quaternion [-0.000, -0.000, 0.005, 1.000]
+            in RPY (radian) [-0.000, -0.000, 0.009]
+            in RPY (degree) [-0.002, -0.000, 0.540]

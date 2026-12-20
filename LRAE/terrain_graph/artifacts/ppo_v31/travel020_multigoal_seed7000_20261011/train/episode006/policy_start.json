@@ -1,0 +1,39 @@
+{
+  "checkpoint_path": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v31/travel020_multigoal_seed7000_20261011/checkpoints/latest.pt",
+  "goal_world_xy": [
+    12.0,
+    12.0
+  ],
+  "policy_hash": "4290b8b750f92a4e395070c476d42f10001a59397493c72180f7ba3b9266466d",
+  "ppo_config": {
+    "clip_coef": 0.2,
+    "entropy_coef": 0.01,
+    "gae_lambda": 0.95,
+    "gamma": 0.99,
+    "learning_rate": 0.0003,
+    "max_grad_norm": 1.0,
+    "minibatch_size": 8,
+    "minimum_decisions": 16,
+    "path_distance_scale": 40.0,
+    "path_integrated_risk_scale": 40.0,
+    "ppo_epochs": 4,
+    "rollout_size": 32,
+    "seed": 7006,
+    "use_terrain_features": true,
+    "value_coef": 0.5
+  },
+  "reward": "goal progress + arrival - travel - actual terrain risk - unknown terrain - failure",
+  "reward_config": {
+    "arrival_bonus": 15.0,
+    "failure_penalty": 2.0,
+    "progress_per_m": 1.0,
+    "terrain_risk_per_m": 0.5,
+    "travel_per_m": 0.2,
+    "unknown_risk_per_m": 0.2
+  },
+  "seed": 7006,
+  "training": true,
+  "uses_old_ppo_checkpoint": false,
+  "version": "Terrain-Graph-Goal-PPO-v3",
+  "world_truth_used_for_action_selection": false
+}

@@ -1,0 +1,61 @@
+{
+  "configuration": {
+    "episode": {
+      "max_sim_time_s": 300.0,
+      "max_steps": 16,
+      "success_known_area_gain_m2": 150.0
+    },
+    "ppo": {
+      "clip_coef": 0.2,
+      "entropy_coef": 0.01,
+      "gae_lambda": 0.95,
+      "gamma": 0.99,
+      "learning_rate": 0.0003,
+      "max_grad_norm": 1.0,
+      "minibatch_size": 8,
+      "minimum_decisions": 32,
+      "ppo_epochs": 4,
+      "rollout_size": 64,
+      "seed": 4777,
+      "value_coef": 0.5
+    },
+    "qualification": {
+      "evaluation_episodes": 5,
+      "max_episodes": 80,
+      "minimum_decisions": 50,
+      "minimum_transitions": 128,
+      "random_episodes": 5
+    }
+  },
+  "experiment": "Terrain-Graph-PPO-v1 Long Training + Sparse Evaluation",
+  "final_evaluation": {
+    "deterministic_episodes": 5,
+    "legal_random_episodes": 5
+  },
+  "invariants": [
+    "不修改网络、观测、Terrain Graph、reward、PPO 或超参数",
+    "保留真实 K=0/K=1，不生成 synthetic transition",
+    "eval 不更新且不进入训练 rollout"
+  ],
+  "milestone_evaluation": {
+    "deterministic_episodes": 2,
+    "interval_rollout_updates": 5,
+    "legal_random_episodes": 0
+  },
+  "parent_checkpoint": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v1_qualification/scene1_seed4777/checkpoints/ppo.pt",
+  "parent_checkpoint_sha256": "4955421352b4271aaa2caadd8f149f2e69dc03784de228451369f619ff496f72",
+  "scene": 1,
+  "seed": 4777,
+  "spawn": [
+    -14,
+    -14,
+    0.3
+  ],
+  "targets": {
+    "episode_upper_bound": 200,
+    "minimum_decision_transitions": 1000,
+    "minimum_rollout_updates": 20,
+    "minimum_transitions": 1500,
+    "preferred_transitions": 1500
+  }
+}

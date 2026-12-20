@@ -1,0 +1,18 @@
+{
+  "complete": false,
+  "coverage": 0.2904917268701934,
+  "error": null,
+  "first_complete_from_first_map_s": null,
+  "first_complete_path_length_m": null,
+  "first_complete_sim_time_s": null,
+  "first_map_sim_time_s": 1736.255,
+  "known_reference_cells": 2493,
+  "last_path_length_m": 9.83079769444194,
+  "map_count": 45,
+  "reference_area_m2": 772.38,
+  "reference_cells": 8582,
+  "reference_sha256": "18b8a1c3c931474f2d6b3ccae361a9a7e6fd6bdb3e80aa00651357d0d6ee52eb",
+  "scene_id": "1",
+  "status": "OBSERVED",
+  "threshold": 0.95
+}

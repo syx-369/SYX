@@ -1,0 +1,23 @@
+header: 
+  seq: 6
+  stamp: 
+    secs: 1741
+    nsecs: 109000000
+  frame_id: "map"
+node_id: -1
+current_node_id: 3
+position: 
+  x: 0.0
+  y: 0.0
+  z: 0.0
+score: 0.0
+frontier_utility: 0.0
+terrain_risk: 0.0
+path_distance: 0.0
+path_mean_risk: 0.0
+path_max_risk: 0.0
+path_integrated_risk: 0.0
+valid: False
+target_switched: False
+reason: "all candidates unreachable"
+---

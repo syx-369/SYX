@@ -1,0 +1,60 @@
+{
+  "artifact_valid": true,
+  "checks": {
+    "action_mask_clean": true,
+    "all_recorded_episodes_valid": true,
+    "final_eval_count": true,
+    "final_eval_frozen": true,
+    "final_random_count": true,
+    "milestone_eval_frozen": true,
+    "minimum_decision_transitions": true,
+    "minimum_rollout_updates": true,
+    "minimum_transitions": true,
+    "training_metrics_finite": true
+  },
+  "final_checkpoint_after": {
+    "checkpoint_sha256": "4c104f914ac9582470a3184b8bfe3bab72220a37b4f0bd6dc623ccfb9fb87540",
+    "checkpoint_update_count": 852,
+    "model_parameter_sha256": "3a5509a1ec37cb1f80f449e971cd5903557373e0f211ead724a6f751728fe267",
+    "optimizer_update_count": 852
+  },
+  "final_checkpoint_before": {
+    "checkpoint_sha256": "4c104f914ac9582470a3184b8bfe3bab72220a37b4f0bd6dc623ccfb9fb87540",
+    "checkpoint_update_count": 852,
+    "model_parameter_sha256": "3a5509a1ec37cb1f80f449e971cd5903557373e0f211ead724a6f751728fe267",
+    "optimizer_update_count": 852
+  },
+  "milestones": [
+    {
+      "episodes": 2,
+      "frozen": true,
+      "update": 5
+    },
+    {
+      "episodes": 2,
+      "frozen": true,
+      "update": 10
+    },
+    {
+      "episodes": 2,
+      "frozen": true,
+      "update": 15
+    },
+    {
+      "episodes": 2,
+      "frozen": true,
+      "update": 20
+    }
+  ],
+  "note": "本审计只判断产物和冻结协议；学习趋势与 PPO/Random 优劣留待后续分析。",
+  "training": {
+    "decision_transitions": 1378,
+    "episodes": 147,
+    "minimum_reached": true,
+    "optimizer_updates": 852,
+    "preferred_transition_target_reached": true,
+    "rollout_updates": 23,
+    "transitions": 1510,
+    "untrained_tail_transitions": 46
+  }
+}

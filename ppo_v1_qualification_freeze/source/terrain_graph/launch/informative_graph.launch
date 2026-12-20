@@ -1,0 +1,32 @@
+<launch>
+  <arg name="frontier_radius" default="6.0"/>
+  <arg name="visited_radius" default="2.1"/>
+  <arg name="max_execution_unknown_ratio" default="0.3"/>
+  <arg name="terrain_metrics_csv" default="$(find terrain_graph)/artifacts/runtime_metrics.csv"/>
+  <arg name="informative_metrics_csv" default="$(find terrain_graph)/artifacts/informative_runtime_metrics.csv"/>
+  <arg name="rviz" default="false"/>
+
+  <include file="$(find terrain_graph)/launch/terrain_graph.launch">
+    <arg name="max_execution_unknown_ratio" value="$(arg max_execution_unknown_ratio)"/>
+    <arg name="metrics_csv" value="$(arg terrain_metrics_csv)"/>
+  </include>
+
+  <node pkg="terrain_graph" type="informative_graph_node.py" name="informative_graph" output="screen">
+    <param name="frontier_radius" value="$(arg frontier_radius)"/>
+    <param name="visited_radius" value="$(arg visited_radius)"/>
+    <param name="max_execution_unknown_ratio" value="$(arg max_execution_unknown_ratio)"/>
+    <param name="metrics_csv" value="$(arg informative_metrics_csv)"/>
+    <remap from="informative_graph" to="/terrain_graph/informative_graph"/>
+    <remap from="frontiers" to="/terrain_graph/frontiers"/>
+    <remap from="frontier_clusters" to="/terrain_graph/frontier_clusters"/>
+    <remap from="frontier_cluster_data" to="/terrain_graph/frontier_cluster_data"/>
+    <remap from="informative_nodes" to="/terrain_graph/informative_nodes"/>
+    <remap from="visited_nodes" to="/terrain_graph/visited_nodes"/>
+    <remap from="robot_position" to="/terrain_graph/robot_position"/>
+    <remap from="execution_edges" to="/terrain_graph/execution_edges"/>
+    <remap from="informative_metrics" to="/terrain_graph/informative_metrics"/>
+  </node>
+
+  <node if="$(arg rviz)" pkg="rviz" type="rviz" name="informative_graph_rviz"
+        args="-d $(find terrain_graph)/config/informative_graph.rviz"/>
+</launch>

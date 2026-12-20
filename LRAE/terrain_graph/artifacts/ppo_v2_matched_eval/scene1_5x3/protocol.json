@@ -1,0 +1,28 @@
+{
+  "checkpoint_sha256": {
+    "ppo_v1": "4c104f914ac9582470a3184b8bfe3bab72220a37b4f0bd6dc623ccfb9fb87540",
+    "ppo_v2": "366d2881a114ffb86328420ab88d8fb596f0d11923113bde9caccd6ad57230bc"
+  },
+  "common_execution": "Execution Manager + LRAE Local Planner",
+  "common_horizon": {
+    "max_sim_time_s": 300.0,
+    "max_steps": 16,
+    "success_known_area_gain_m2": 150.0
+  },
+  "common_path_planner": "terrain_astar",
+  "episodes_per_policy": 5,
+  "order": "三种循环顺序，减少时间漂移；每个 run 独立重启 Gazebo",
+  "policies": [
+    "ppo_v2",
+    "ppo_v1",
+    "legal_random"
+  ],
+  "scene": 1,
+  "spawn": [
+    -14.0,
+    -14.0,
+    0.3
+  ],
+  "started_utc": "2026-09-23T06:15:03.628211+00:00",
+  "version": "Terrain-Graph-PPO-v2-three-way-matched-eval-v1"
+}

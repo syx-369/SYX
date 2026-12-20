@@ -1,0 +1,73 @@
+{
+  "gates": {
+    "action_mask_1000_samples": {
+      "legal_ids": [
+        1,
+        2,
+        10,
+        11,
+        12
+      ],
+      "passed": true,
+      "selected_ids": [
+        1,
+        2,
+        10,
+        11,
+        12
+      ]
+    },
+    "candidate_alignment_and_variable_k": {
+      "passed": true,
+      "shapes": {
+        "1": [
+          1,
+          4
+        ],
+        "2": [
+          2,
+          4
+        ],
+        "5": [
+          5,
+          4
+        ]
+      }
+    },
+    "fixed_graph_overfit": {
+      "final_loss": 0.0,
+      "initial_loss": 0.46389925479888916,
+      "passed": true
+    },
+    "risk_swap_ranking": {
+      "original_probabilities": [
+        1.0,
+        0.0
+      ],
+      "passed": true,
+      "swapped_probabilities": [
+        0.0,
+        1.0
+      ]
+    },
+    "terrain_counterfactual_sensitivity": {
+      "passed": true,
+      "v1_path_risk_swap_max_probability_delta": 0.0,
+      "v2_path_risk_swap_max_probability_delta": 1.0,
+      "v2_zero_terrain_max_probability_delta": 0.5,
+      "v2_zero_terrain_probabilities": [
+        0.5,
+        0.5
+      ]
+    },
+    "v1_checkpoint_rejected": {
+      "passed": true
+    }
+  },
+  "limitations": [
+    "固定小图只证明网络具备使用路径风险的能力，不代表真实策略收益。",
+    "真实 Gazebo 路径与 terrain 指标仍须由后续冒烟和短训练验证。"
+  ],
+  "passed": true,
+  "version": "Terrain-Graph-PPO-v2.2-offline-gate-v1"
+}

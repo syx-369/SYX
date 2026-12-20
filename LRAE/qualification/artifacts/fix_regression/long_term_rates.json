@@ -1,0 +1,164 @@
+{
+  "requested_wall_seconds": 120.0,
+  "actual_wall_seconds": 120.23836632003076,
+  "windows": {
+    "30": {
+      "topics": {
+        "/plane_OccMap": {
+          "messages": 115,
+          "wall_hz": 3.8777335941347557,
+          "sim_receive_hz": 5.062616573407985,
+          "header_stamp_hz": 5.062616573407985
+        },
+        "/registered_point_cloud": {
+          "messages": 115,
+          "wall_hz": 3.825938830612037,
+          "sim_receive_hz": 4.994085950847681,
+          "header_stamp_hz": 4.999342191816892,
+          "first_points": 7916,
+          "last_points": 11685,
+          "min_points": 7916,
+          "max_points": 11685,
+          "point_growth": 3769
+        },
+        "/velodyne_points": {
+          "messages": 229,
+          "wall_hz": 7.659216094912009,
+          "sim_receive_hz": 10.00043861572877,
+          "header_stamp_hz": 10.00043861572877,
+          "first_points": 13469,
+          "last_points": 13472,
+          "min_points": 13461,
+          "max_points": 13472,
+          "point_growth": 3
+        }
+      },
+      "gazebo_rtf_from_clock": 0.7665340471962534,
+      "gazebo_reported_rtf_mean": 2.408537443438357,
+      "cpu": {
+        "gazebo": {
+          "samples": 29,
+          "mean_percent_one_core": 60.39074500383686,
+          "max_percent_one_core": 66.99629718170355
+        },
+        "sensor_conversion": {
+          "samples": 29,
+          "mean_percent_one_core": 15.028331834180046,
+          "max_percent_one_core": 19.889252366965344
+        },
+        "fitplane": {
+          "samples": 29,
+          "mean_percent_one_core": 7.411103140698113,
+          "max_percent_one_core": 9.938604805597137
+        }
+      }
+    },
+    "60": {
+      "topics": {
+        "/plane_OccMap": {
+          "messages": 232,
+          "wall_hz": 3.856316063472632,
+          "sim_receive_hz": 5.018902359535932,
+          "header_stamp_hz": 5.018902359535932
+        },
+        "/registered_point_cloud": {
+          "messages": 231,
+          "wall_hz": 3.8377455543439574,
+          "sim_receive_hz": 4.994788047255038,
+          "header_stamp_hz": 5.0,
+          "first_points": 7916,
+          "last_points": 14069,
+          "min_points": 7916,
+          "max_points": 14069,
+          "point_growth": 6153
+        },
+        "/velodyne_points": {
+          "messages": 461,
+          "wall_hz": 7.68303493235662,
+          "sim_receive_hz": 10.0,
+          "header_stamp_hz": 10.0,
+          "first_points": 13469,
+          "last_points": 13470,
+          "min_points": 13461,
+          "max_points": 13474,
+          "point_growth": 1
+        }
+      },
+      "gazebo_rtf_from_clock": 0.7682385400660349,
+      "gazebo_reported_rtf_mean": 1.7142531006769757,
+      "cpu": {
+        "gazebo": {
+          "samples": 59,
+          "mean_percent_one_core": 58.67825642733386,
+          "max_percent_one_core": 66.99629718170355
+        },
+        "sensor_conversion": {
+          "samples": 59,
+          "mean_percent_one_core": 18.814887409631112,
+          "max_percent_one_core": 27.841330475759307
+        },
+        "fitplane": {
+          "samples": 59,
+          "mean_percent_one_core": 7.50130809645189,
+          "max_percent_one_core": 9.938604805597137
+        }
+      }
+    },
+    "120": {
+      "topics": {
+        "/plane_OccMap": {
+          "messages": 462,
+          "wall_hz": 3.859703553193466,
+          "sim_receive_hz": 5.010107157606456,
+          "header_stamp_hz": 5.01016160759893
+        },
+        "/registered_point_cloud": {
+          "messages": 462,
+          "wall_hz": 3.8488623186645796,
+          "sim_receive_hz": 4.996152637339999,
+          "header_stamp_hz": 4.999999999999997,
+          "first_points": 7916,
+          "last_points": 15041,
+          "min_points": 7916,
+          "max_points": 15041,
+          "point_growth": 7125
+        },
+        "/velodyne_points": {
+          "messages": 924,
+          "wall_hz": 7.70426068460121,
+          "sim_receive_hz": 10.000000000000005,
+          "header_stamp_hz": 9.99999999999998,
+          "first_points": 13469,
+          "last_points": 13464,
+          "min_points": 13457,
+          "max_points": 13474,
+          "point_growth": -5
+        }
+      },
+      "gazebo_rtf_from_clock": 0.7705226511140936,
+      "gazebo_reported_rtf_mean": 1.3609261399329893,
+      "cpu": {
+        "gazebo": {
+          "samples": 118,
+          "mean_percent_one_core": 57.40728699921802,
+          "max_percent_one_core": 66.99629718170355
+        },
+        "sensor_conversion": {
+          "samples": 118,
+          "mean_percent_one_core": 26.741296165023886,
+          "max_percent_one_core": 44.73316576964586
+        },
+        "fitplane": {
+          "samples": 118,
+          "mean_percent_one_core": 7.3065726808915565,
+          "max_percent_one_core": 10.925688395065833
+        }
+      }
+    }
+  },
+  "notes": {
+    "window_definition": "同一次连续运行，从诊断节点启动时刻起算的嵌套窗口",
+    "cpu_definition": "单核容量百分比；100% 表示占满一个逻辑核",
+    "rtf_definition": "/clock 仿真时间增量除以墙钟时间增量"
+  }
+}

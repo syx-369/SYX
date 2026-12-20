@@ -1,0 +1,30 @@
+{
+  "protocol": "v31_training_task_qualification_v1",
+  "runs": [
+    {
+      "name": "goal8_6",
+      "seed": 6601,
+      "task_sha256": "2fdd5355af2dd1378cd837a3b253c5100a2943a5b13c61cb1cb90bcc6d18d7c9",
+      "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v31/task_qualification_20261011/goal8_6_seed6601",
+      "return_code": 0,
+      "status": "VALID",
+      "success": true,
+      "finish_reason": "GOAL_REACHED",
+      "path_length_m": 32.17286125877925,
+      "final_goal_error_m": 1.411370795727869
+    },
+    {
+      "name": "spawn12",
+      "seed": 6602,
+      "task_sha256": "1508a662ef09dfcea6dc7b600ff33c36997e018fa94e8b1ba0ca97577b09e0c5",
+      "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v31/task_qualification_20261011/spawn12_seed6602",
+      "return_code": 0,
+      "status": "VALID",
+      "success": true,
+      "finish_reason": "GOAL_REACHED",
+      "path_length_m": 38.43120697544887,
+      "final_goal_error_m": 1.0969843843516558
+    }
+  ],
+  "updated_utc": "2026-10-11T14:57:56.420345+00:00"
+}

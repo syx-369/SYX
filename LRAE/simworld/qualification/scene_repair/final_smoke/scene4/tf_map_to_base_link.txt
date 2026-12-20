@@ -1,0 +1,43 @@
+Failure at 7027.751000000
+Exception thrown:Could not find a connection between 'map' and 'base_link' because they are not part of the same tree.Tf has two or more unconnected trees.
+The current list of frames is:
+Frame a_link exists with parent base_link.
+Frame base_link exists with parent sensor.
+Frame inertial_link exists with parent base_link.
+Frame velodyne_base_link exists with parent base_link.
+Frame velodyne exists with parent velodyne_base_link.
+Frame front_left_wheel_link exists with parent base_link.
+Frame front_right_wheel_link exists with parent base_link.
+Frame rear_left_wheel_link exists with parent base_link.
+Frame rear_right_wheel_link exists with parent base_link.
+Frame map exists with parent world.
+
+Failure at 7027.751000000
+Exception thrown:Could not find a connection between 'map' and 'base_link' because they are not part of the same tree.Tf has two or more unconnected trees.
+The current list of frames is:
+Frame a_link exists with parent base_link.
+Frame base_link exists with parent sensor.
+Frame inertial_link exists with parent base_link.
+Frame velodyne_base_link exists with parent base_link.
+Frame velodyne exists with parent velodyne_base_link.
+Frame front_left_wheel_link exists with parent base_link.
+Frame front_right_wheel_link exists with parent base_link.
+Frame rear_left_wheel_link exists with parent base_link.
+Frame rear_right_wheel_link exists with parent base_link.
+Frame map exists with parent world.
+
+At time 7028.648
+- Translation: [0.000, -0.004, -0.395]
+- Rotation: in Quaternion [-0.000, -0.000, 0.000, 1.000]
+            in RPY (radian) [-0.000, -0.000, 0.000]
+            in RPY (degree) [-0.009, -0.000, 0.026]
+At time 7029.651
+- Translation: [0.000, -0.005, -0.395]
+- Rotation: in Quaternion [-0.000, -0.000, 0.000, 1.000]
+            in RPY (radian) [-0.000, 0.000, 0.001]
+            in RPY (degree) [-0.009, 0.000, 0.031]
+At time 7030.652
+- Translation: [0.000, -0.006, -0.395]
+- Rotation: in Quaternion [-0.000, -0.000, 0.000, 1.000]
+            in RPY (radian) [-0.000, -0.000, 0.001]
+            in RPY (degree) [-0.007, -0.000, 0.036]

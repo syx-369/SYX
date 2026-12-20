@@ -1,0 +1,37 @@
+sim_time: 1737.271
+model_names: 
+  - map_yewai
+  - pine_tree_clone_4
+  - brick_wall_3_clone_4
+  - brick_wall_3_clone_4_clone
+  - brick_wall_3_clone_4_clone_0
+  - brick_sphere_1
+  - brick_sphere_1_clone_1
+  - brick_wall_2
+  - brick_wall_2_clone
+  - brick_wall_2_clone_0
+  - pine_tree_clone_clone
+  - pine_tree_clone_4_clone
+  - pine_tree_clone_clone_3
+  - brick_wall_3_clone_4_clone_0_clone_1
+  - brick_wall_3_clone_4_clone_0_clone_1_clone_clone
+  - brick_wall_3_clone_4_clone_0_clone_1_clone_clone_0
+  - brick_wall_3_clone_4_clone_0_clone_1_clone
+  - brick_wall_3_clone_4_clone_0_clone_1_clone_0
+  - brick_wall_3_clone_3_clone
+  - brick_wall_3_clone_1_clone_0_clone_clone
+  - pine_tree_clone_clone_3_clone
+  - pine_tree_clone_clone_3_clone_0
+  - pine_tree_clone_clone_3_clone_1
+  - brick_wall_3_clone_1_clone_0_clone
+  - brick_wall_3_clone_4_clone_0_clone_1_clone_0_clone_0
+  - brick_wall_3_clone
+  - brick_wall_3_clone_4_clone_0_clone_1_clone_clone_clone
+  - brick_wall_3_clone_clone
+  - brick_wall_3_clone_2_clone_5_clone_1
+  - brick_wall_3_clone_2_clone_5_clone_2
+  - brick_wall_3_clone_2_clone_5_clone_3
+  - scout/
+rendering_enabled: True
+success: True
+status_message: "GetWorldProperties: got properties"

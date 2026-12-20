@@ -1,0 +1,24 @@
+{
+  "checkpoint_path": "/home/ni/SYX/LRAE/terrain_graph/artifacts/known_goal_ppo_v1/scene1_warmstart_ppo_short_rosenvfix_20261010/checkpoints/latest.pt",
+  "policy_hash": "a1cf46ac9a18ac9f8dc5c790c1d2f4d4b68ef3ad0ada311c44bd4a6c4ce0b49c",
+  "ppo_reward": 0.0,
+  "ppo_transitions": 0,
+  "reward_terms": [],
+  "trajectory_risk": {
+    "blocked_distance_m": 0.0,
+    "distance_m": 0.018273468241486818,
+    "frame_mismatch_distance_m": 0.0,
+    "ignored_invalid_count": 0,
+    "ignored_jump_count": 0,
+    "ignored_time_count": 0,
+    "known_distance_m": 0.0,
+    "known_fraction": 0.0,
+    "max_risk": null,
+    "risk_integral_m": 0.0,
+    "risk_per_known_m": null,
+    "sample_count": 199,
+    "source": "online_plane_OccMap_sampled_at_odometry_pose",
+    "stale_map_distance_m": 0.0,
+    "unknown_distance_m": 0.018273468241486818
+  }
+}

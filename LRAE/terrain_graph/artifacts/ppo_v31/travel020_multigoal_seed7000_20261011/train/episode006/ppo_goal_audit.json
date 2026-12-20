@@ -1,0 +1,85 @@
+{
+  "checkpoint_path": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v31/travel020_multigoal_seed7000_20261011/checkpoints/latest.pt",
+  "policy_hash": "4290b8b750f92a4e395070c476d42f10001a59397493c72180f7ba3b9266466d",
+  "ppo_reward": 33.5662812830812,
+  "ppo_transitions": 7,
+  "reward_terms": [
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": 4.153338749245762,
+      "terrain_risk": -0.6004618312095533,
+      "travel": -1.0244610098396263,
+      "unknown_risk": -0.2217403433678017
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": 2.8451675893047152,
+      "terrain_risk": -0.40687156737874164,
+      "travel": -0.6038766717311319,
+      "unknown_risk": -0.1322221533242708
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": 2.738538005179322,
+      "terrain_risk": -0.2906228110668081,
+      "travel": -0.56738950603465,
+      "unknown_risk": -0.11125578942434539
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": 7.940401639183822,
+      "terrain_risk": -1.10556114118196,
+      "travel": -1.7933384968321278,
+      "unknown_risk": -0.21973454740304224
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": 3.6639888612149303,
+      "terrain_risk": -1.0495959189353998,
+      "travel": -1.7646219667014358,
+      "unknown_risk": -0.056689178276940845
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": 1.6439501817601005,
+      "terrain_risk": -0.12202227437195923,
+      "travel": -0.3930376038385383,
+      "unknown_risk": -0.06408873775344448
+    },
+    {
+      "arrival": 15.0,
+      "failure": 0.0,
+      "progress": 9.523049067036409,
+      "terrain_risk": -1.154801407107536,
+      "travel": -2.1051285601000425,
+      "unknown_risk": -0.15463129396450023
+    }
+  ],
+  "terminal_finalization": {
+    "changed": false,
+    "reward_delta": 0.0
+  },
+  "trajectory_risk": {
+    "blocked_distance_m": 0.0,
+    "distance_m": 41.45008920630043,
+    "frame_mismatch_distance_m": 0.0,
+    "ignored_invalid_count": 0,
+    "ignored_jump_count": 0,
+    "ignored_time_count": 0,
+    "known_distance_m": 36.648278988728684,
+    "known_fraction": 0.8841544057077235,
+    "max_risk": 0.6224489795918368,
+    "risk_integral_m": 9.49569540232689,
+    "risk_per_known_m": 0.259103446719758,
+    "sample_count": 1494,
+    "source": "online_plane_OccMap_sampled_at_odometry_pose",
+    "stale_map_distance_m": 0.0,
+    "unknown_distance_m": 4.801810217571728
+  }
+}

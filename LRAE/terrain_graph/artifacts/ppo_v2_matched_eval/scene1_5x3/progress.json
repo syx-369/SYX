@@ -1,0 +1,115 @@
+{
+  "aggregate": {
+    "legal_random": {
+      "action_mask_violations": 0,
+      "candidate_distribution": {
+        "K=0": 3,
+        "K=1": 4,
+        "K=2": 0,
+        "K=3~5": 2,
+        "K>5": 18
+      },
+      "decision_transitions": 20,
+      "episodes": 5,
+      "mean_area_per_path": 89.10897738493206,
+      "mean_failures": 0.2,
+      "mean_known_area_gain_m2": 222.28201766538658,
+      "mean_path_length_m": 25.49152614819299,
+      "mean_reward": 37.413605968038674,
+      "mean_terrain_cost_per_path": 0.176105928777129,
+      "mean_terrain_cost_risk_m": 5.931102905213473,
+      "outcomes": {
+        "CANCELLED": 8,
+        "FAILED": 1,
+        "REACHED": 13,
+        "TRUNCATED": 2
+      },
+      "success_rate": 0.4,
+      "transitions": 24
+    },
+    "ppo_v1": {
+      "action_mask_violations": 0,
+      "candidate_distribution": {
+        "K=0": 3,
+        "K=1": 3,
+        "K=2": 0,
+        "K=3~5": 0,
+        "K>5": 28
+      },
+      "decision_transitions": 28,
+      "episodes": 5,
+      "mean_area_per_path": 7.345763784880807,
+      "mean_failures": 0.2,
+      "mean_known_area_gain_m2": 220.19401749944723,
+      "mean_path_length_m": 25.30809565427065,
+      "mean_reward": 54.00445399947561,
+      "mean_terrain_cost_per_path": 0.14467876163295318,
+      "mean_terrain_cost_risk_m": 6.272397960160682,
+      "outcomes": {
+        "CANCELLED": 9,
+        "REACHED": 20,
+        "TRUNCATED": 2
+      },
+      "success_rate": 0.4,
+      "transitions": 31
+    },
+    "ppo_v2": {
+      "action_mask_violations": 0,
+      "candidate_distribution": {
+        "K=0": 0,
+        "K=1": 5,
+        "K=2": 1,
+        "K=3~5": 0,
+        "K>5": 70
+      },
+      "decision_transitions": 71,
+      "episodes": 5,
+      "mean_area_per_path": 10.795952610583898,
+      "mean_failures": 0.4,
+      "mean_known_area_gain_m2": 619.5960492410669,
+      "mean_path_length_m": 58.310378045658936,
+      "mean_reward": 128.10666837942875,
+      "mean_terrain_cost_per_path": 0.34372566450968567,
+      "mean_terrain_cost_risk_m": 20.03792094012674,
+      "outcomes": {
+        "CANCELLED": 12,
+        "REACHED": 61,
+        "TRUNCATED": 3
+      },
+      "success_rate": 1.0,
+      "transitions": 76
+    }
+  },
+  "checkpoint_frozen": true,
+  "completed_runs": 15,
+  "latest": {
+    "action_mask_violations": 0,
+    "area_per_path": 131.33469021880978,
+    "block": 5,
+    "candidate_distribution": {
+      "K=0": 1,
+      "K=1": 1,
+      "K=2": 0,
+      "K=3~5": 0,
+      "K>5": 0
+    },
+    "decision_transitions": 0,
+    "failures": 0,
+    "known_area_gain_m2": 21.240001688003577,
+    "order": 3,
+    "outcomes": {
+      "CANCELLED": 1
+    },
+    "path_length_m": 0.16172423030515953,
+    "policy": "ppo_v1",
+    "reward": 0.497706467148608,
+    "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v2_matched_eval/scene1_5x3/episodes/block05_ppo_v1",
+    "success": false,
+    "terrain_cost_per_path": 0.22791746240363536,
+    "terrain_cost_risk_m": 0.036859776180333065,
+    "transitions": 1
+  },
+  "status": "RUNNING",
+  "target_runs": 15,
+  "updated_utc": "2026-09-23T07:17:50.533057+00:00"
+}

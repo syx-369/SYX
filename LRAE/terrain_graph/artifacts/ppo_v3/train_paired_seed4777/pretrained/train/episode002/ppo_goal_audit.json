@@ -1,0 +1,24 @@
+{
+  "checkpoint_path": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v3/train_paired_seed4777/pretrained/checkpoints/latest.pt",
+  "policy_hash": "41ef15ed95ce05d0207cb61f3c8b39fef2c80efff437ae5181e7b9794a050290",
+  "ppo_reward": 0.0,
+  "ppo_transitions": 0,
+  "reward_terms": [],
+  "trajectory_risk": {
+    "blocked_distance_m": 0.0,
+    "distance_m": 0.01629994012650169,
+    "frame_mismatch_distance_m": 0.0,
+    "ignored_invalid_count": 0,
+    "ignored_jump_count": 0,
+    "ignored_time_count": 0,
+    "known_distance_m": 0.0,
+    "known_fraction": 0.0,
+    "max_risk": null,
+    "risk_integral_m": 0.0,
+    "risk_per_known_m": null,
+    "sample_count": 199,
+    "source": "online_plane_OccMap_sampled_at_odometry_pose",
+    "stale_map_distance_m": 0.0,
+    "unknown_distance_m": 0.01629994012650169
+  }
+}

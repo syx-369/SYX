@@ -1,0 +1,5 @@
+reason,count,failure_flag,mean_reward
+target disappeared,14,False,5.1658361918344875
+goal tolerance reached,12,False,18.05958034663352
+target became visited,2,False,9.47020454914935
+execution-safe path disappeared,2,True,0.6140482778320668

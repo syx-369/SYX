@@ -1,0 +1,1530 @@
+[
+  {
+    "phase": "eval",
+    "run_id": "eval01",
+    "step": "1",
+    "duration": 1.7980000000000018,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "eval",
+    "run_id": "eval01",
+    "step": "2",
+    "duration": 10.789999999999964,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "eval",
+    "run_id": "eval01",
+    "step": "3",
+    "duration": 36.585000000000036,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "eval",
+    "run_id": "eval01",
+    "step": "4",
+    "duration": 10.787000000000035,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "eval",
+    "run_id": "eval01",
+    "step": "5",
+    "duration": 15.386999999999944,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "eval",
+    "run_id": "eval01",
+    "step": "6",
+    "duration": 14.386999999999944,
+    "max_gap": 0.21100000000001273,
+    "fixed_target": true
+  },
+  {
+    "phase": "eval",
+    "run_id": "eval01",
+    "step": "7",
+    "duration": 3.3869999999999436,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "eval",
+    "run_id": "eval01",
+    "step": "8",
+    "duration": 3.186000000000149,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "eval",
+    "run_id": "eval01",
+    "step": "9",
+    "duration": 11.583000000000084,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "eval",
+    "run_id": "eval01",
+    "step": "10",
+    "duration": 9.182000000000016,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "eval",
+    "run_id": "eval01",
+    "step": "11",
+    "duration": 11.585000000000036,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "eval",
+    "run_id": "eval01",
+    "step": "12",
+    "duration": 4.182000000000016,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "eval",
+    "run_id": "eval01",
+    "step": "13",
+    "duration": 0.18599999999992178,
+    "max_gap": 0.18599999999992178,
+    "fixed_target": true
+  },
+  {
+    "phase": "eval",
+    "run_id": "eval01",
+    "step": "14",
+    "duration": 29.185000000000173,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "eval",
+    "run_id": "eval01",
+    "step": "15",
+    "duration": 12.58400000000006,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "eval",
+    "run_id": "eval01",
+    "step": "16",
+    "duration": 25.784000000000106,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "eval",
+    "run_id": "eval02",
+    "step": "1",
+    "duration": 112.5920000000001,
+    "max_gap": 1.199999999999818,
+    "fixed_target": true
+  },
+  {
+    "phase": "eval",
+    "run_id": "eval02",
+    "step": "2",
+    "duration": 2.7840000000001055,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "eval",
+    "run_id": "eval02",
+    "step": "3",
+    "duration": 32.980999999999995,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "eval",
+    "run_id": "eval02",
+    "step": "4",
+    "duration": 36.381000000000085,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "eval",
+    "run_id": "eval02",
+    "step": "5",
+    "duration": 25.980999999999995,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "eval",
+    "run_id": "eval02",
+    "step": "6",
+    "duration": 82.98399999999992,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "eval",
+    "run_id": "eval03",
+    "step": "1",
+    "duration": 2.59699999999998,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "eval",
+    "run_id": "eval03",
+    "step": "2",
+    "duration": 4.796000000000049,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "eval",
+    "run_id": "eval03",
+    "step": "3",
+    "duration": 30.195999999999913,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "eval",
+    "run_id": "eval03",
+    "step": "4",
+    "duration": 38.99700000000007,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "eval",
+    "run_id": "eval03",
+    "step": "5",
+    "duration": 53.200000000000045,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "eval",
+    "run_id": "eval03",
+    "step": "6",
+    "duration": 68.80000000000018,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "eval",
+    "run_id": "eval03",
+    "step": "7",
+    "duration": 94.0,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "random",
+    "run_id": "random01",
+    "step": "1",
+    "duration": 3.599999999999909,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "random",
+    "run_id": "random01",
+    "step": "2",
+    "duration": 34.798,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "random",
+    "run_id": "random01",
+    "step": "3",
+    "duration": 24.79599999999982,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "random",
+    "run_id": "random01",
+    "step": "4",
+    "duration": 15.592000000000098,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "random",
+    "run_id": "random01",
+    "step": "5",
+    "duration": 15.385999999999967,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "random",
+    "run_id": "random01",
+    "step": "6",
+    "duration": 40.388999999999896,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "random",
+    "run_id": "random01",
+    "step": "7",
+    "duration": 47.78399999999988,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "random",
+    "run_id": "random01",
+    "step": "8",
+    "duration": 38.99199999999996,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "random",
+    "run_id": "random01",
+    "step": "9",
+    "duration": 25.58699999999999,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "random",
+    "run_id": "random01",
+    "step": "10",
+    "duration": 41.98900000000003,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "random",
+    "run_id": "random02",
+    "step": "1",
+    "duration": 0.6000000000001364,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "random",
+    "run_id": "random02",
+    "step": "2",
+    "duration": 6.7999999999999545,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "random",
+    "run_id": "random02",
+    "step": "3",
+    "duration": 27.598999999999933,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "random",
+    "run_id": "random02",
+    "step": "4",
+    "duration": 18.195000000000164,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "random",
+    "run_id": "random02",
+    "step": "5",
+    "duration": 18.993999999999915,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "random",
+    "run_id": "random02",
+    "step": "6",
+    "duration": 23.39300000000003,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "random",
+    "run_id": "random02",
+    "step": "7",
+    "duration": 30.189999999999827,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "random",
+    "run_id": "random02",
+    "step": "8",
+    "duration": 64.99299999999994,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "random",
+    "run_id": "random02",
+    "step": "9",
+    "duration": 81.38499999999999,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "random",
+    "run_id": "random02",
+    "step": "10",
+    "duration": 16.794000000000096,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "random",
+    "run_id": "random03",
+    "step": "1",
+    "duration": 1.6000000000001364,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "random",
+    "run_id": "random03",
+    "step": "2",
+    "duration": 15.600000000000136,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "random",
+    "run_id": "random03",
+    "step": "3",
+    "duration": 12.596000000000004,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "random",
+    "run_id": "random03",
+    "step": "4",
+    "duration": 16.197000000000116,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "random",
+    "run_id": "random03",
+    "step": "5",
+    "duration": 42.59400000000005,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "random",
+    "run_id": "random03",
+    "step": "6",
+    "duration": 8.988000000000056,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "random",
+    "run_id": "random03",
+    "step": "7",
+    "duration": 33.79000000000019,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "random",
+    "run_id": "random03",
+    "step": "8",
+    "duration": 25.587999999999965,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "random",
+    "run_id": "random03",
+    "step": "9",
+    "duration": 25.186999999999898,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "random",
+    "run_id": "random03",
+    "step": "10",
+    "duration": 18.389000000000124,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "random",
+    "run_id": "random03",
+    "step": "11",
+    "duration": 62.38599999999997,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "random",
+    "run_id": "random03",
+    "step": "12",
+    "duration": 23.586000000000013,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train02",
+    "step": "1",
+    "duration": 4.2000000000000455,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train02",
+    "step": "2",
+    "duration": 2.1970000000001164,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train02",
+    "step": "3",
+    "duration": 27.195999999999913,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train02",
+    "step": "4",
+    "duration": 24.200000000000045,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train02",
+    "step": "5",
+    "duration": 37.799999999999955,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train02",
+    "step": "6",
+    "duration": 10.0,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train02",
+    "step": "7",
+    "duration": 38.80000000000018,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train02",
+    "step": "8",
+    "duration": 19.40000000000009,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train02",
+    "step": "9",
+    "duration": 40.799999999999955,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train02",
+    "step": "10",
+    "duration": 56.59999999999991,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train02",
+    "step": "11",
+    "duration": 26.59999999999991,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train03",
+    "step": "1",
+    "duration": 0.5930000000000746,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train04",
+    "step": "1",
+    "duration": 3.5989999999999327,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train04",
+    "step": "2",
+    "duration": 0.7959999999998217,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train04",
+    "step": "3",
+    "duration": 7.795999999999822,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train04",
+    "step": "4",
+    "duration": 33.39599999999996,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train04",
+    "step": "5",
+    "duration": 12.196999999999889,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train04",
+    "step": "6",
+    "duration": 37.99599999999987,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train04",
+    "step": "7",
+    "duration": 64.39600000000019,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train04",
+    "step": "8",
+    "duration": 26.600000000000136,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train04",
+    "step": "9",
+    "duration": 50.799999999999955,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train04",
+    "step": "10",
+    "duration": 43.799999999999955,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train04",
+    "step": "11",
+    "duration": 6.399999999999864,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train05",
+    "step": "1",
+    "duration": 3.594000000000051,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train05",
+    "step": "2",
+    "duration": 26.792999999999893,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train05",
+    "step": "3",
+    "duration": 10.786000000000058,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train05",
+    "step": "4",
+    "duration": 21.787000000000035,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train05",
+    "step": "5",
+    "duration": 30.185000000000173,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train05",
+    "step": "6",
+    "duration": 10.18899999999985,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train05",
+    "step": "7",
+    "duration": 52.985999999999876,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train05",
+    "step": "8",
+    "duration": 23.189000000000078,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train05",
+    "step": "9",
+    "duration": 33.388999999999896,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train05",
+    "step": "10",
+    "duration": 35.389000000000124,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train05",
+    "step": "11",
+    "duration": 39.389000000000124,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train07",
+    "step": "1",
+    "duration": 1.5960000000000036,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train07",
+    "step": "2",
+    "duration": 16.79599999999982,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train07",
+    "step": "3",
+    "duration": 17.195999999999913,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train07",
+    "step": "4",
+    "duration": 28.79600000000005,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train07",
+    "step": "5",
+    "duration": 31.395999999999958,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train07",
+    "step": "6",
+    "duration": 17.195999999999913,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train07",
+    "step": "7",
+    "duration": 33.39599999999996,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train07",
+    "step": "8",
+    "duration": 0.7999999999999545,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train07",
+    "step": "9",
+    "duration": 58.600000000000136,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train07",
+    "step": "10",
+    "duration": 36.40000000000009,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train07",
+    "step": "11",
+    "duration": 45.59999999999991,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train08",
+    "step": "1",
+    "duration": 0.5930000000000746,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train08",
+    "step": "2",
+    "duration": 11.195999999999913,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train08",
+    "step": "3",
+    "duration": 1.3820000000000618,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train08",
+    "step": "4",
+    "duration": 33.78099999999995,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train08",
+    "step": "5",
+    "duration": 36.58999999999992,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train08",
+    "step": "6",
+    "duration": 48.57899999999995,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train08",
+    "step": "7",
+    "duration": 32.37900000000013,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train08",
+    "step": "8",
+    "duration": 12.38799999999992,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train08",
+    "step": "9",
+    "duration": 85.38699999999994,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train08",
+    "step": "10",
+    "duration": 25.585000000000036,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train09",
+    "step": "1",
+    "duration": 3.3929999999998017,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train09",
+    "step": "2",
+    "duration": 1.9859999999998763,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train09",
+    "step": "3",
+    "duration": 16.79599999999982,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train09",
+    "step": "4",
+    "duration": 21.385999999999967,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train09",
+    "step": "5",
+    "duration": 47.386999999999944,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train09",
+    "step": "6",
+    "duration": 21.586000000000013,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train09",
+    "step": "7",
+    "duration": 4.785999999999831,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train09",
+    "step": "8",
+    "duration": 59.585999999999785,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train09",
+    "step": "9",
+    "duration": 81.78999999999996,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train09",
+    "step": "10",
+    "duration": 30.190000000000055,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train10",
+    "step": "1",
+    "duration": 3.9939999999999145,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train10",
+    "step": "2",
+    "duration": 21.586000000000013,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train10",
+    "step": "3",
+    "duration": 7.593000000000075,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train10",
+    "step": "4",
+    "duration": 31.994000000000142,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train10",
+    "step": "5",
+    "duration": 0.5900000000001455,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train10",
+    "step": "6",
+    "duration": 30.988000000000056,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train10",
+    "step": "7",
+    "duration": 13.786000000000058,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train10",
+    "step": "8",
+    "duration": 33.78300000000013,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train10",
+    "step": "9",
+    "duration": 32.58699999999999,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train10",
+    "step": "10",
+    "duration": 36.585000000000036,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train10",
+    "step": "11",
+    "duration": 60.18500000000017,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train10",
+    "step": "12",
+    "duration": 6.983999999999924,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train10",
+    "step": "13",
+    "duration": 4.581000000000131,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train11",
+    "step": "1",
+    "duration": 1.5979999999999563,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train11",
+    "step": "2",
+    "duration": 7.7970000000000255,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train11",
+    "step": "3",
+    "duration": 6.796000000000049,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train11",
+    "step": "4",
+    "duration": 32.78800000000001,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train11",
+    "step": "5",
+    "duration": 42.98500000000013,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train11",
+    "step": "6",
+    "duration": 28.38499999999999,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train11",
+    "step": "7",
+    "duration": 46.9849999999999,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train11",
+    "step": "8",
+    "duration": 61.58199999999988,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train11",
+    "step": "9",
+    "duration": 34.384000000000015,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train11",
+    "step": "10",
+    "duration": 25.582000000000107,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train12",
+    "step": "1",
+    "duration": 4.597999999999956,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train12",
+    "step": "2",
+    "duration": 21.79399999999987,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train12",
+    "step": "3",
+    "duration": 22.185999999999922,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train12",
+    "step": "4",
+    "duration": 20.378999999999905,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train12",
+    "step": "5",
+    "duration": 16.784999999999854,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train12",
+    "step": "6",
+    "duration": 8.579000000000178,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train12",
+    "step": "7",
+    "duration": 28.785000000000082,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train12",
+    "step": "8",
+    "duration": 53.384000000000015,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train12",
+    "step": "9",
+    "duration": 71.5809999999999,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train12",
+    "step": "10",
+    "duration": 40.77999999999997,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train13",
+    "step": "1",
+    "duration": 1.5960000000000036,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train13",
+    "step": "2",
+    "duration": 16.596000000000004,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train13",
+    "step": "3",
+    "duration": 12.597999999999956,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train13",
+    "step": "4",
+    "duration": 12.79600000000005,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train13",
+    "step": "5",
+    "duration": 16.19600000000014,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train13",
+    "step": "6",
+    "duration": 20.797000000000025,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train13",
+    "step": "7",
+    "duration": 6.796000000000049,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train13",
+    "step": "8",
+    "duration": 35.396999999999935,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train13",
+    "step": "9",
+    "duration": 4.195000000000164,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train13",
+    "step": "10",
+    "duration": 47.59500000000003,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train13",
+    "step": "11",
+    "duration": 59.999000000000024,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train13",
+    "step": "12",
+    "duration": 52.0,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train14",
+    "step": "1",
+    "duration": 3.5980000000001837,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train14",
+    "step": "2",
+    "duration": 1.7940000000000964,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train14",
+    "step": "3",
+    "duration": 27.99499999999989,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train14",
+    "step": "4",
+    "duration": 17.192000000000007,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train14",
+    "step": "5",
+    "duration": 17.99000000000001,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train14",
+    "step": "6",
+    "duration": 19.187999999999874,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train14",
+    "step": "7",
+    "duration": 15.386999999999944,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train14",
+    "step": "8",
+    "duration": 43.787000000000035,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train14",
+    "step": "9",
+    "duration": 57.784000000000106,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train14",
+    "step": "10",
+    "duration": 84.18399999999997,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train15",
+    "step": "1",
+    "duration": 4.195999999999913,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train15",
+    "step": "2",
+    "duration": 21.396000000000186,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train15",
+    "step": "3",
+    "duration": 22.200000000000045,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train15",
+    "step": "4",
+    "duration": 22.597999999999956,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train15",
+    "step": "5",
+    "duration": 27.397000000000162,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train15",
+    "step": "6",
+    "duration": 43.596000000000004,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train15",
+    "step": "7",
+    "duration": 39.59999999999991,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train15",
+    "step": "8",
+    "duration": 39.40000000000009,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train15",
+    "step": "9",
+    "duration": 1.6000000000001364,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  },
+  {
+    "phase": "train",
+    "run_id": "train15",
+    "step": "10",
+    "duration": 67.0,
+    "max_gap": 0.20000000000004547,
+    "fixed_target": true
+  }
+]

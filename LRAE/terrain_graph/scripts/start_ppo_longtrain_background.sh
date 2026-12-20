@@ -2,10 +2,10 @@
 # 由 tmux 或 setsid/nohup 启动；脚本内部保持 Python runner 为前台子进程。
 set -euo pipefail
 
-cd /home/ni/SYX/LRAE
+cd "$(dirname "${BASH_SOURCE[0]}")/../.."
 source terrain_graph/scripts/benchmark_env.sh
 
-artifact_parent=/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v1_longtrain
+artifact_parent="${PWD}"/terrain_graph/artifacts/ppo_v1_longtrain
 base_name=scene1_seed4777_long
 mkdir -p "${artifact_parent}"
 
@@ -28,7 +28,7 @@ echo "run_root=${run_root}"
 echo "session_pid=$$"
 
 set +e
-/home/ni/anaconda3/envs/PTV3/bin/python \
+terrain_graph/scripts/ppo_python.sh \
   terrain_graph/scripts/run_ppo_longtrain.py \
   --root "${run_root}" \
   --parent-checkpoint \

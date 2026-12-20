@@ -1,0 +1,86 @@
+{
+  "aggregate": {
+    "legal_random": {
+      "action_mask_violations": 0,
+      "candidate_distribution": {
+        "K=0": 0,
+        "K=1": 5,
+        "K=2": 0,
+        "K=3~5": 0,
+        "K>5": 43
+      },
+      "decision_transitions": 43,
+      "episodes": 5,
+      "mean_area_per_path": 7.4201549942979925,
+      "mean_failures": 0.0,
+      "mean_known_area_gain_m2": 514.8900409197815,
+      "mean_path_length_m": 69.39579057364149,
+      "mean_reward": 47.56622463980827,
+      "mean_terrain_cost_per_path": 0.11785978504205206,
+      "mean_terrain_cost_risk_m": 8.18898879815474,
+      "outcomes": {
+        "REACHED": 45,
+        "TRUNCATED": 3
+      },
+      "success_rate": 1.0,
+      "transitions": 48
+    },
+    "ppo_v1": {
+      "action_mask_violations": 0,
+      "candidate_distribution": {
+        "K=0": 0,
+        "K=1": 5,
+        "K=2": 0,
+        "K=3~5": 0,
+        "K>5": 67
+      },
+      "decision_transitions": 67,
+      "episodes": 5,
+      "mean_area_per_path": 8.10125524034612,
+      "mean_failures": 0.0,
+      "mean_known_area_gain_m2": 517.2300411057481,
+      "mean_path_length_m": 63.94375498956173,
+      "mean_reward": 134.08144576540116,
+      "mean_terrain_cost_per_path": 0.20576806555192553,
+      "mean_terrain_cost_risk_m": 13.156529977454468,
+      "outcomes": {
+        "CANCELLED": 3,
+        "REACHED": 65,
+        "TRUNCATED": 4
+      },
+      "success_rate": 1.0,
+      "transitions": 72
+    },
+    "ppo_v22": {
+      "action_mask_violations": 0,
+      "candidate_distribution": {
+        "K=0": 0,
+        "K=1": 5,
+        "K=2": 0,
+        "K=3~5": 0,
+        "K>5": 63
+      },
+      "decision_transitions": 63,
+      "episodes": 5,
+      "mean_area_per_path": 8.19765180135496,
+      "mean_failures": 0.0,
+      "mean_known_area_gain_m2": 540.7740429768571,
+      "mean_path_length_m": 65.80962818158997,
+      "mean_reward": 61.10666651445419,
+      "mean_terrain_cost_per_path": 0.2092689642929165,
+      "mean_terrain_cost_risk_m": 13.737230666979526,
+      "outcomes": {
+        "CANCELLED": 5,
+        "REACHED": 60,
+        "TRUNCATED": 3
+      },
+      "success_rate": 1.0,
+      "transitions": 68
+    }
+  },
+  "checkpoint_frozen": true,
+  "completed_runs": 15,
+  "completed_utc": "2026-09-26T08:09:45.799085+00:00",
+  "status": "COMPLETED",
+  "target_runs": 15
+}

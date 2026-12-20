@@ -1,0 +1,20 @@
+{
+  "version": "v31_training_task_qualification_v1",
+  "tasks": [
+    {
+      "name": "goal8_6",
+      "config": "/home/ni/SYX/LRAE/terrain_graph/config/known_goal_scene1_train_goal8_6_v1.yaml",
+      "seed": 6601,
+      "sha256": "2fdd5355af2dd1378cd837a3b253c5100a2943a5b13c61cb1cb90bcc6d18d7c9"
+    },
+    {
+      "name": "spawn12",
+      "config": "/home/ni/SYX/LRAE/terrain_graph/config/known_goal_scene1_train_spawn12_v1.yaml",
+      "seed": 6602,
+      "sha256": "1508a662ef09dfcea6dc7b600ff33c36997e018fa94e8b1ba0ca97577b09e0c5"
+    }
+  ],
+  "policy": "baseline",
+  "qualification_only": true,
+  "failure_policy": "未到达记失败，不自动重试或调任务点"
+}

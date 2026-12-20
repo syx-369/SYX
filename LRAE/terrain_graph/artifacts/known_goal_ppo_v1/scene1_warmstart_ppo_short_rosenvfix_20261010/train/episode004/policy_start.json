@@ -1,0 +1,31 @@
+{
+  "checkpoint_path": "/home/ni/SYX/LRAE/terrain_graph/artifacts/known_goal_ppo_v1/scene1_warmstart_ppo_short_rosenvfix_20261010/checkpoints/latest.pt",
+  "goal_world_xy": [
+    12.0,
+    12.0
+  ],
+  "policy_hash": "44d1bda2b1285b7daf88b2dae8a991c1ebec7bb7fe73dfd9ae0e16e1525d9e1a",
+  "ppo_config": {
+    "clip_coef": 0.2,
+    "entropy_coef": 0.01,
+    "gae_lambda": 0.95,
+    "gamma": 0.99,
+    "learning_rate": 0.0003,
+    "max_grad_norm": 1.0,
+    "minibatch_size": 8,
+    "minimum_decisions": 16,
+    "path_distance_scale": 40.0,
+    "path_integrated_risk_scale": 40.0,
+    "ppo_epochs": 4,
+    "rollout_size": 32,
+    "seed": 4781,
+    "use_terrain_features": true,
+    "value_coef": 0.5
+  },
+  "reward": "goal progress + arrival - travel - actual terrain risk - unknown terrain - failure",
+  "seed": 4781,
+  "training": true,
+  "uses_old_ppo_checkpoint": false,
+  "version": "Terrain-Graph-Goal-PPO-v1",
+  "world_truth_used_for_action_selection": false
+}

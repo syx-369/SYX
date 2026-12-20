@@ -1,0 +1,45 @@
+controller: 
+  - 
+    name: "scout_state_controller"
+    state: "running"
+    type: "joint_state_controller/JointStateController"
+    claimed_resources: 
+      - 
+        hardware_interface: "hardware_interface::JointStateInterface"
+        resources: []
+  - 
+    name: "scout_motor_fr_controller"
+    state: "running"
+    type: "velocity_controllers/JointVelocityController"
+    claimed_resources: 
+      - 
+        hardware_interface: "hardware_interface::VelocityJointInterface"
+        resources: 
+          - front_right_wheel
+  - 
+    name: "scout_motor_fl_controller"
+    state: "running"
+    type: "velocity_controllers/JointVelocityController"
+    claimed_resources: 
+      - 
+        hardware_interface: "hardware_interface::VelocityJointInterface"
+        resources: 
+          - front_left_wheel
+  - 
+    name: "scout_motor_rl_controller"
+    state: "running"
+    type: "velocity_controllers/JointVelocityController"
+    claimed_resources: 
+      - 
+        hardware_interface: "hardware_interface::VelocityJointInterface"
+        resources: 
+          - rear_left_wheel
+  - 
+    name: "scout_motor_rr_controller"
+    state: "running"
+    type: "velocity_controllers/JointVelocityController"
+    claimed_resources: 
+      - 
+        hardware_interface: "hardware_interface::VelocityJointInterface"
+        resources: 
+          - rear_right_wheel

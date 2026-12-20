@@ -1,0 +1,16 @@
+wall_timestamp,ros_timestamp,map_sequence,valid,reason,current_node_id,actual_selected_id,frontier_only_id,distance_aware_id,terrain_aware_instantaneous_id,kept_by_hysteresis,target_switched,actual_frontier_utility,actual_terrain_risk,actual_path_distance,actual_path_mean_risk,actual_path_max_risk,actual_score,frontier_frontier_utility,frontier_terrain_risk,frontier_path_distance,frontier_path_mean_risk,frontier_path_max_risk,frontier_score,distance_frontier_utility,distance_terrain_risk,distance_path_distance,distance_path_mean_risk,distance_path_max_risk,distance_score,terrain_instant_frontier_utility,terrain_instant_terrain_risk,terrain_instant_path_distance,terrain_instant_path_mean_risk,terrain_instant_path_max_risk,terrain_instant_score,actual_differs_frontier_only,actual_differs_distance_aware
+1789888049.2372115,4232.675,7,False,all candidates unreachable,3,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789888050.9258528,4233.68,8,False,all candidates unreachable,3,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789888052.6237307,4234.679,9,False,all candidates unreachable,3,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789888054.259215,4235.68,10,False,all candidates unreachable,3,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789888055.962428,4236.68,11,False,all candidates unreachable,3,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789888057.7332225,4237.677,12,False,all candidates unreachable,3,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789888059.4267304,4238.678,13,False,all candidates unreachable,3,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789888061.0529792,4239.68,14,False,all candidates unreachable,3,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789888062.7553654,4240.68,15,False,all candidates unreachable,3,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789888064.47303,4241.68,16,False,all candidates unreachable,3,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789888066.2415483,4242.68,17,False,all candidates unreachable,3,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789888067.9560757,4243.68,18,False,all candidates unreachable,3,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789888069.6502094,4244.679,19,False,all candidates unreachable,3,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789888071.2865083,4245.676,20,False,all candidates unreachable,3,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789888072.9934173,4246.679,21,False,all candidates unreachable,3,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False

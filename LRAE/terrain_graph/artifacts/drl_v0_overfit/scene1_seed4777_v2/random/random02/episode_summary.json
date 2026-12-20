@@ -1,0 +1,29 @@
+{
+  "checkpoint_path": "/home/ni/SYX/lrae_ws/src/LRAE/terrain_graph/artifacts/drl_v0/checkpoint.pt",
+  "checkpoint_updates": 0,
+  "deterministic": false,
+  "episode_index": 2,
+  "episode_reward": 5.683184552214026,
+  "episode_steps": 2,
+  "error": null,
+  "exploration_ratio": 0.8370000665187848,
+  "failure_count": 2,
+  "finish_reason": "ENV_DONE",
+  "known_area_end_m2": 146.97001168012642,
+  "known_area_gain_m2": 125.55000997781772,
+  "known_area_start_m2": 21.42000170230869,
+  "path_length_m": 1.4406541116792333,
+  "policy_mode": "random",
+  "seed": 4777,
+  "success": false,
+  "terminal": {
+    "no_candidate": false,
+    "step_limit": false,
+    "success": false,
+    "time_limit": false
+  },
+  "terrain_cost_risk_m": 0.42650136533807725,
+  "training": false,
+  "version": "Terrain-Graph-DRL-v0",
+  "wall_duration_s": 10.070951700210571
+}

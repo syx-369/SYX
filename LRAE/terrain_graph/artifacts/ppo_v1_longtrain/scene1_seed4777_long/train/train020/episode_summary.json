@@ -1,0 +1,42 @@
+{
+  "action_mask_checks": 10,
+  "action_mask_violations": 0,
+  "audit_end": {
+    "checkpoint_update_count": 140,
+    "model_parameter_sha256": "f14f9e16418d6872ecc96df897eb8bc35a45356f113846790695e643795be646",
+    "optimizer_update_count": 140
+  },
+  "audit_start": {
+    "checkpoint_update_count": 140,
+    "model_parameter_sha256": "f14f9e16418d6872ecc96df897eb8bc35a45356f113846790695e643795be646",
+    "optimizer_update_count": 140
+  },
+  "checkpoint_path": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v1_longtrain/scene1_seed4777_long/checkpoints/latest.pt",
+  "checkpoint_updates": 140,
+  "deterministic": false,
+  "episode_index": 20,
+  "episode_reward": 86.11850090565929,
+  "episode_sim_duration_s": 300.01199999999994,
+  "episode_steps": 10,
+  "error": null,
+  "exploration_ratio": 1.0,
+  "failure_count": 0,
+  "finish_reason": "HORIZON",
+  "known_area_end_m2": 537.1200426864632,
+  "known_area_gain_m2": 515.610040977002,
+  "known_area_start_m2": 21.510001709461246,
+  "path_length_m": 64.9216532338465,
+  "policy_mode": "terrain_graph_drl",
+  "seed": 4777,
+  "success": true,
+  "terminal": {
+    "no_candidate": false,
+    "step_limit": false,
+    "success": true,
+    "time_limit": true
+  },
+  "terrain_cost_risk_m": 13.33711919459434,
+  "training": true,
+  "version": "Terrain-Graph-DRL-v0",
+  "wall_duration_s": 387.569375038147
+}

@@ -1,0 +1,39 @@
+{
+  "checkpoint_sha256": "7f137508fd2464a083613b684422c40cabb9e212e6354b8445fef8ccdef16ae9",
+  "episode_runner_sha256": "94978e0f3141868b7a7ddcd62b1eea44aa233d296c71ea2a710d454355c17eb4",
+  "failure_policy": "所有无候选、超时、无效回合原样记录；不重试、不覆盖",
+  "goal_dwell_hold_sim_s": 0.0,
+  "map_fusion": "cross",
+  "methods": [
+    "baseline",
+    "after",
+    "terminal_guard"
+  ],
+  "qualification_only": true,
+  "reward_travel_per_m": 0.2,
+  "scope_note": "新种子与开发/旧资格种子不重合；Scene 2 是专用 1.5 m 图，Scene 4 进入过 PPO 训练；本批不是严格跨场景盲测。相同 Gazebo 种子不保证首次观测完全相同。",
+  "tasks": [
+    {
+      "name": "scene2",
+      "path": "/home/ni/SYX/LRAE/terrain_graph/config/known_goal_scene2_visual.yaml",
+      "seeds": [
+        7511,
+        7512
+      ],
+      "sha256": "b19e1dbee2be76a3c9f21506e907359dd3c2f348b33062f0fd4918adc5475d20"
+    },
+    {
+      "name": "scene4",
+      "path": "/home/ni/SYX/LRAE/terrain_graph/config/known_goal_scene4_v1.yaml",
+      "seeds": [
+        7501,
+        7502
+      ],
+      "sha256": "efae6f131771292b5d3b998c4fbff55831a28e01383e3de807523da7aa85a4a6"
+    }
+  ],
+  "terminal_guard_code_sha256": "bdef00bfa919d0ec7c205901ff7f64888f3e94c2d777e805fc992f83cb3c20b2",
+  "terminal_guard_node_sha256": "e8f92ecf6074fb61b44b524e013fbada0b2e2132a8fcb13ab2e68eee42b5d64d",
+  "training": false,
+  "version": "known_goal_v31_terminal_guard_qualification_v1"
+}

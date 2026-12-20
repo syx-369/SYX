@@ -1,0 +1,12 @@
+/greedy_execution_manager:
+  capture_error: 'ERROR: Parameter [/greedy_execution_manager] is not set'
+/greedy_selector:
+  capture_error: 'ERROR: Parameter [/greedy_selector] is not set'
+/informative_graph:
+  capture_error: 'ERROR: Parameter [/informative_graph] is not set'
+/localPlanner:
+  capture_error: 'ERROR: Parameter [/localPlanner] is not set'
+/pathFollower:
+  capture_error: 'ERROR: Parameter [/pathFollower] is not set'
+/terrain_graph:
+  capture_error: 'ERROR: Parameter [/terrain_graph] is not set'

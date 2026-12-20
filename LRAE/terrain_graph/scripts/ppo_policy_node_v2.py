@@ -33,6 +33,8 @@ class PPOV2PolicyNode(PPOPolicyNode):
         trainer = self.trainer_class(
             model, PPOV2Config(**values), device, self.training)
         backbone = rospy.get_param('~v2/v1_backbone_checkpoint', '')
+        if backbone and not os.path.isabs(backbone):
+            backbone = os.path.join(os.path.dirname(os.path.dirname(os.path.realpath(__file__))), backbone)
         # v2 checkpoint 优先；只在全新训练时允许显式导入 v1 backbone。
         if (backbone and not os.path.exists(self.checkpoint_path)
                 and os.path.exists(backbone)):

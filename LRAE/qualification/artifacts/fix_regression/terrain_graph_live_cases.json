@@ -1,0 +1,81 @@
+{
+  "map_sequence": 288,
+  "node_count": 18,
+  "edge_count": 79,
+  "case_1_low_risk_connected_edge": {
+    "from": 59,
+    "to": 84,
+    "from_xy": [
+      6.0,
+      4.0
+    ],
+    "to_xy": [
+      6.0,
+      6.0
+    ],
+    "distance": 2.0,
+    "mean_risk": 0.06957328385899815,
+    "max_risk": 0.25510204081632654,
+    "unknown_ratio": 0.26666666666666666,
+    "blocked": false
+  },
+  "case_2_blocked_candidate_rejected": {
+    "from": 14,
+    "to": 42,
+    "from_xy": [
+      0.0,
+      4.0
+    ],
+    "to_xy": [
+      2.0,
+      6.0
+    ],
+    "distance": 2.8284271247461903,
+    "mean_risk": 0.304552590266876,
+    "max_risk": 1.0,
+    "unknown_ratio": 0.35,
+    "blocked": true
+  },
+  "case_2_blocked_candidate_count": 1,
+  "case_3_unknown_but_retained_edge": {
+    "from": 109,
+    "to": 144,
+    "from_xy": [
+      10.0,
+      4.0
+    ],
+    "to_xy": [
+      8.0,
+      8.0
+    ],
+    "distance": 4.47213595499958,
+    "mean_risk": 0.4358600583090379,
+    "max_risk": 0.7040816326530612,
+    "unknown_ratio": 0.7741935483870968,
+    "blocked": false
+  },
+  "case_4_low_risk_node": {
+    "node_id": 36,
+    "x": 8.0,
+    "y": 0.0,
+    "terrain_risk": 0.0,
+    "terrain_known": true,
+    "neighborhood_mean_risk": 0.25034013605442174,
+    "neighborhood_max_risk": 0.5510204081632653,
+    "unknown_ratio": 0.4827586206896552,
+    "frontier_utility": 0.0,
+    "visited": false
+  },
+  "case_4_high_risk_node": {
+    "node_id": 144,
+    "x": 8.0,
+    "y": 8.0,
+    "terrain_risk": 0.7040816326530612,
+    "terrain_known": true,
+    "neighborhood_mean_risk": 0.3554421768707483,
+    "neighborhood_max_risk": 0.7040816326530612,
+    "unknown_ratio": 0.7777777777777778,
+    "frontier_utility": 0.0,
+    "visited": false
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "blocked_distance_m": 0.0,
+  "distance_m": 14.295670912216252,
+  "frame_mismatch_distance_m": 0.0,
+  "ignored_invalid_count": 0,
+  "ignored_jump_count": 0,
+  "ignored_time_count": 0,
+  "known_distance_m": 12.554604139768559,
+  "known_fraction": 0.8782102090109056,
+  "max_risk": 0.05102040816326531,
+  "risk_integral_m": 0.6405410275392132,
+  "risk_per_known_m": 0.051020408163265384,
+  "sample_count": 697,
+  "source": "online_plane_OccMap_sampled_at_odometry_pose",
+  "stale_map_distance_m": 0.0,
+  "unknown_distance_m": 1.7410667724476976
+}

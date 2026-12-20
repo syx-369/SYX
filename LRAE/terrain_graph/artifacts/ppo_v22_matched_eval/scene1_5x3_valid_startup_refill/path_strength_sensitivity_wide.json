@@ -1,0 +1,393 @@
+{
+  "interpretation_guardrail": "固定真实状态上的离线反事实；不包含动作改变后的轨迹分布变化。",
+  "k_ge_2_states": 173,
+  "source_checkpoint": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_matched_eval/scene1_5x3_valid_startup_refill/frozen_checkpoints/ppo_v22.pt",
+  "source_summary": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_matched_eval/scene1_5x3_valid_startup_refill/summary.json",
+  "variants": {
+    "0.25": {
+      "all_states": {
+        "action_flip_from_0.25": 0,
+        "mean_max_probability": 0.44776594901532796,
+        "mean_normalized_entropy": 0.44803677283583726,
+        "recorded_action_match_rate": 0.6473988439306358,
+        "selected_minimum_cost_rate": 0.1329479768786127,
+        "selected_path": {
+          "normalized_cost": 0.8350664735960134,
+          "path_distance": 8.903213962654158,
+          "path_integrated_risk": 1.4952988601032708,
+          "path_max_risk": 0.4111714071104292,
+          "path_mean_risk": 0.17477936978470932
+        },
+        "states": 173
+      },
+      "by_source_policy": {
+        "legal_random": {
+          "action_flip_from_0.25": 0,
+          "mean_max_probability": 0.5941959981654965,
+          "mean_normalized_entropy": 0.2967751541570829,
+          "recorded_action_match_rate": 0.046511627906976744,
+          "selected_minimum_cost_rate": 0,
+          "selected_path": {
+            "normalized_cost": 0.9037865635960601,
+            "path_distance": 14.928878357244093,
+            "path_integrated_risk": 1.9944260456116276,
+            "path_max_risk": 0.4639297612877779,
+            "path_mean_risk": 0.16081048727889088
+          },
+          "states": 43
+        },
+        "ppo_v1": {
+          "action_flip_from_0.25": 0,
+          "mean_max_probability": 0.4128634464829715,
+          "mean_normalized_entropy": 0.4746389790717336,
+          "recorded_action_match_rate": 0.7014925373134329,
+          "selected_minimum_cost_rate": 0.208955223880597,
+          "selected_path": {
+            "normalized_cost": 0.7455519114746086,
+            "path_distance": 6.575658837361122,
+            "path_integrated_risk": 1.172354967493598,
+            "path_max_risk": 0.38470910923249685,
+            "path_mean_risk": 0.1525452466340756
+          },
+          "states": 67
+        },
+        "ppo_v22": {
+          "action_flip_from_0.25": 0,
+          "mean_max_probability": 0.3849401641932745,
+          "mean_normalized_entropy": 0.522987594826018,
+          "recorded_action_match_rate": 1,
+          "selected_minimum_cost_rate": 0.14285714285714285,
+          "selected_path": {
+            "normalized_cost": 0.8833603115663642,
+            "path_distance": 7.265795302769495,
+            "path_integrated_risk": 1.4980730161030917,
+            "path_max_risk": 0.4033041805738494,
+            "path_mean_risk": 0.20795949992506887
+          },
+          "states": 63
+        }
+      }
+    },
+    "0.5": {
+      "all_states": {
+        "action_flip_from_0.25": 0.017341040462427744,
+        "mean_max_probability": 0.45130253376471513,
+        "mean_normalized_entropy": 0.44488256845302515,
+        "recorded_action_match_rate": 0.6358381502890174,
+        "selected_minimum_cost_rate": 0.1329479768786127,
+        "selected_path": {
+          "normalized_cost": 0.8294120863769096,
+          "path_distance": 8.978036344395896,
+          "path_integrated_risk": 1.4940192484651378,
+          "path_max_risk": 0.41069954177203205,
+          "path_mean_risk": 0.17196228646053746
+        },
+        "states": 173
+      },
+      "by_source_policy": {
+        "legal_random": {
+          "action_flip_from_0.25": 0.023255813953488372,
+          "mean_max_probability": 0.5953361899700276,
+          "mean_normalized_entropy": 0.29675759926725426,
+          "recorded_action_match_rate": 0.046511627906976744,
+          "selected_minimum_cost_rate": 0,
+          "selected_path": {
+            "normalized_cost": 0.9008964230847913,
+            "path_distance": 14.901326772778534,
+            "path_integrated_risk": 1.9691185130337499,
+            "path_max_risk": 0.463455151679904,
+            "path_mean_risk": 0.15984699326746277
+          },
+          "states": 43
+        },
+        "ppo_v1": {
+          "action_flip_from_0.25": 0,
+          "mean_max_probability": 0.4172679988750771,
+          "mean_normalized_entropy": 0.47028513455853393,
+          "recorded_action_match_rate": 0.7014925373134329,
+          "selected_minimum_cost_rate": 0.208955223880597,
+          "selected_path": {
+            "normalized_cost": 0.7455519114746086,
+            "path_distance": 6.575658837361122,
+            "path_integrated_risk": 1.172354967493598,
+            "path_max_risk": 0.38470910923249685,
+            "path_mean_risk": 0.1525452466340756
+          },
+          "states": 67
+        },
+        "ppo_v22": {
+          "action_flip_from_0.25": 0.031746031746031744,
+          "mean_max_probability": 0.3891893055230852,
+          "mean_normalized_entropy": 0.5189683104517404,
+          "recorded_action_match_rate": 0.9682539682539683,
+          "selected_minimum_cost_rate": 0.14285714285714285,
+          "selected_path": {
+            "normalized_cost": 0.8698058203454055,
+            "path_distance": 7.490064988060603,
+            "path_integrated_risk": 1.511832557173754,
+            "path_max_risk": 0.4023323632658474,
+            "path_mean_risk": 0.20088132258236538
+          },
+          "states": 63
+        }
+      }
+    },
+    "1.0": {
+      "all_states": {
+        "action_flip_from_0.25": 0.06936416184971098,
+        "mean_max_probability": 0.45863048908855186,
+        "mean_normalized_entropy": 0.43797288644277005,
+        "recorded_action_match_rate": 0.6127167630057804,
+        "selected_minimum_cost_rate": 0.14450867052023122,
+        "selected_path": {
+          "normalized_cost": 0.8121054694271845,
+          "path_distance": 8.934522679775437,
+          "path_integrated_risk": 1.46649016255049,
+          "path_max_risk": 0.40155715682689164,
+          "path_mean_risk": 0.1681882075569538
+        },
+        "states": 173
+      },
+      "by_source_policy": {
+        "legal_random": {
+          "action_flip_from_0.25": 0.06976744186046512,
+          "mean_max_probability": 0.5972321610464606,
+          "mean_normalized_entropy": 0.2963748612772954,
+          "recorded_action_match_rate": 0.046511627906976744,
+          "selected_minimum_cost_rate": 0,
+          "selected_path": {
+            "normalized_cost": 0.8937042909999227,
+            "path_distance": 14.865795052328775,
+            "path_integrated_risk": 1.9471928074290228,
+            "path_max_risk": 0.46013289274171343,
+            "path_mean_risk": 0.15816012966634102
+          },
+          "states": 43
+        },
+        "ppo_v1": {
+          "action_flip_from_0.25": 0.05970149253731343,
+          "mean_max_probability": 0.42624564313176855,
+          "mean_normalized_entropy": 0.4611210785418732,
+          "recorded_action_match_rate": 0.6865671641791045,
+          "selected_minimum_cost_rate": 0.22388059701492538,
+          "selected_path": {
+            "normalized_cost": 0.727673307950817,
+            "path_distance": 6.515957344823809,
+            "path_integrated_risk": 1.1511889090608733,
+            "path_max_risk": 0.37161133327146073,
+            "path_mean_risk": 0.15047368761757982
+          },
+          "states": 67
+        },
+        "ppo_v22": {
+          "action_flip_from_0.25": 0.07936507936507936,
+          "mean_max_probability": 0.3984703745633837,
+          "mean_normalized_entropy": 0.5100012390058731,
+          "recorded_action_match_rate": 0.9206349206349206,
+          "selected_minimum_cost_rate": 0.15873015873015872,
+          "selected_path": {
+            "normalized_cost": 0.8462039692889131,
+            "path_distance": 7.458318956314572,
+            "path_integrated_risk": 1.4737119126144171,
+            "path_max_risk": 0.3934240383169954,
+            "path_mean_risk": 0.193872020020992
+          },
+          "states": 63
+        }
+      }
+    },
+    "2.0": {
+      "all_states": {
+        "action_flip_from_0.25": 0.15606936416184972,
+        "mean_max_probability": 0.47593563032804886,
+        "mean_normalized_entropy": 0.4220135566114539,
+        "recorded_action_match_rate": 0.5780346820809249,
+        "selected_minimum_cost_rate": 0.17341040462427745,
+        "selected_path": {
+          "normalized_cost": 0.7825870919929592,
+          "path_distance": 8.950947953097392,
+          "path_integrated_risk": 1.4313552174642918,
+          "path_max_risk": 0.39153002437225654,
+          "path_mean_risk": 0.1586108505651103
+        },
+        "states": 173
+      },
+      "by_source_policy": {
+        "legal_random": {
+          "action_flip_from_0.25": 0.16279069767441862,
+          "mean_max_probability": 0.6030110455183095,
+          "mean_normalized_entropy": 0.294132266300392,
+          "recorded_action_match_rate": 0.046511627906976744,
+          "selected_minimum_cost_rate": 0.023255813953488372,
+          "selected_path": {
+            "normalized_cost": 0.8572744650896206,
+            "path_distance": 14.310247515523157,
+            "path_integrated_risk": 1.817997354717634,
+            "path_max_risk": 0.44897959467976595,
+            "path_mean_risk": 0.14806542394647126
+          },
+          "states": 43
+        },
+        "ppo_v1": {
+          "action_flip_from_0.25": 0.14925373134328357,
+          "mean_max_probability": 0.4481120814583195,
+          "mean_normalized_entropy": 0.44109584383257844,
+          "recorded_action_match_rate": 0.6716417910447762,
+          "selected_minimum_cost_rate": 0.26865671641791045,
+          "selected_path": {
+            "normalized_cost": 0.6972271556785302,
+            "path_distance": 6.588023420590074,
+            "path_integrated_risk": 1.1328933767870712,
+            "path_max_risk": 0.35729515875008566,
+            "path_mean_risk": 0.142297839978297
+          },
+          "states": 67
+        },
+        "ppo_v22": {
+          "action_flip_from_0.25": 0.15873015873015872,
+          "mean_max_probability": 0.41879174018663073,
+          "mean_normalized_entropy": 0.48900375089018905,
+          "recorded_action_match_rate": 0.8412698412698413,
+          "selected_minimum_cost_rate": 0.1746031746031746,
+          "selected_path": {
+            "normalized_cost": 0.8223896108804241,
+            "path_distance": 7.805964818076482,
+            "path_integrated_risk": 1.4848684146623883,
+            "path_max_risk": 0.38872692077642396,
+            "path_mean_risk": 0.1831572799923796
+          },
+          "states": 63
+        }
+      }
+    },
+    "4.0": {
+      "all_states": {
+        "action_flip_from_0.25": 0.28901734104046245,
+        "mean_max_probability": 0.5144623888365795,
+        "mean_normalized_entropy": 0.3854324902180843,
+        "recorded_action_match_rate": 0.4913294797687861,
+        "selected_minimum_cost_rate": 0.21965317919075145,
+        "selected_path": {
+          "normalized_cost": 0.7325344965927777,
+          "path_distance": 8.962584630602358,
+          "path_integrated_risk": 1.3277195880338035,
+          "path_max_risk": 0.3751327143282215,
+          "path_mean_risk": 0.1423945663834627
+        },
+        "states": 173
+      },
+      "by_source_policy": {
+        "legal_random": {
+          "action_flip_from_0.25": 0.3023255813953488,
+          "mean_max_probability": 0.6208532864964286,
+          "mean_normalized_entropy": 0.28489483957429573,
+          "recorded_action_match_rate": 0.046511627906976744,
+          "selected_minimum_cost_rate": 0.023255813953488372,
+          "selected_path": {
+            "normalized_cost": 0.8143543704997661,
+            "path_distance": 14.617174569950548,
+            "path_integrated_risk": 1.7399290615139307,
+            "path_max_risk": 0.43569055823392644,
+            "path_mean_risk": 0.13277867679801653
+          },
+          "states": 43
+        },
+        "ppo_v1": {
+          "action_flip_from_0.25": 0.26865671641791045,
+          "mean_max_probability": 0.49604998284311436,
+          "mean_normalized_entropy": 0.39676290733055686,
+          "recorded_action_match_rate": 0.582089552238806,
+          "selected_minimum_cost_rate": 0.34328358208955223,
+          "selected_path": {
+            "normalized_cost": 0.6433181044742909,
+            "path_distance": 6.322759254654842,
+            "path_integrated_risk": 0.9987430378703278,
+            "path_max_risk": 0.33703929597317284,
+            "path_mean_risk": 0.1271386360581255
+          },
+          "states": 67
+        },
+        "ppo_v22": {
+          "action_flip_from_0.25": 0.30158730158730157,
+          "mean_max_probability": 0.4614278269665582,
+          "mean_normalized_entropy": 0.44200361769661195,
+          "recorded_action_match_rate": 0.6984126984126984,
+          "selected_minimum_cost_rate": 0.2222222222222222,
+          "selected_path": {
+            "normalized_cost": 0.7715701107822713,
+            "path_distance": 7.910535944832696,
+            "path_integrated_risk": 1.396234215038683,
+            "path_max_risk": 0.37431163086541114,
+            "path_mean_risk": 0.16518235343063384
+          },
+          "states": 63
+        }
+      }
+    },
+    "8.0": {
+      "all_states": {
+        "action_flip_from_0.25": 0.3699421965317919,
+        "mean_max_probability": 0.5812279100965903,
+        "mean_normalized_entropy": 0.32134796847367675,
+        "recorded_action_match_rate": 0.44508670520231214,
+        "selected_minimum_cost_rate": 0.27167630057803466,
+        "selected_path": {
+          "normalized_cost": 0.703768123431142,
+          "path_distance": 8.913536762226524,
+          "path_integrated_risk": 1.2496503194680475,
+          "path_max_risk": 0.36121269550196006,
+          "path_mean_risk": 0.1356125961936213
+        },
+        "states": 173
+      },
+      "by_source_policy": {
+        "legal_random": {
+          "action_flip_from_0.25": 0.3953488372093023,
+          "mean_max_probability": 0.6411598733691282,
+          "mean_normalized_entropy": 0.26382243423000484,
+          "recorded_action_match_rate": 0.023255813953488372,
+          "selected_minimum_cost_rate": 0.023255813953488372,
+          "selected_path": {
+            "normalized_cost": 0.7559571463701337,
+            "path_distance": 14.354370776997056,
+            "path_integrated_risk": 1.5595633606201829,
+            "path_max_risk": 0.40389179195775543,
+            "path_mean_risk": 0.12142799460022513
+          },
+          "states": 43
+        },
+        "ppo_v1": {
+          "action_flip_from_0.25": 0.34328358208955223,
+          "mean_max_probability": 0.584580150113177,
+          "mean_normalized_entropy": 0.3176142357564644,
+          "recorded_action_match_rate": 0.5522388059701493,
+          "selected_minimum_cost_rate": 0.3880597014925373,
+          "selected_path": {
+            "normalized_cost": 0.6288481922264197,
+            "path_distance": 6.410844169445892,
+            "path_integrated_risk": 0.9748261544502119,
+            "path_max_risk": 0.33323180330778235,
+            "path_mean_risk": 0.12168164105292303
+          },
+          "states": 67
+        },
+        "ppo_v22": {
+          "action_flip_from_0.25": 0.38095238095238093,
+          "mean_max_probability": 0.5367568862580118,
+          "mean_normalized_entropy": 0.36458222346623426,
+          "recorded_action_match_rate": 0.6190476190476191,
+          "selected_minimum_cost_rate": 0.31746031746031744,
+          "selected_path": {
+            "normalized_cost": 0.7478237965159,
+            "path_distance": 7.861545350816515,
+            "path_integrated_risk": 1.330395689097463,
+            "path_max_risk": 0.3618399753338761,
+            "path_mean_risk": 0.16010960989112633
+          },
+          "states": 63
+        }
+      }
+    }
+  },
+  "version": "Terrain-Graph-PPO-v2.2-strength-sensitivity-v1"
+}

@@ -1,0 +1,70 @@
+{
+  "passed": true,
+  "evaluations": [
+    {
+      "run_id": "eval01",
+      "start": {
+        "checkpoint_update_count": 168,
+        "model_parameter_sha256": "83f19106e06ac20d1b7d51618099c41fc6520ee5a2dff021adda845f0316d01f",
+        "optimizer_update_count": 0
+      },
+      "end": {
+        "checkpoint_update_count": 168,
+        "model_parameter_sha256": "83f19106e06ac20d1b7d51618099c41fc6520ee5a2dff021adda845f0316d01f",
+        "optimizer_update_count": 0
+      },
+      "unchanged": true,
+      "no_updates": true,
+      "deterministic": true
+    },
+    {
+      "run_id": "eval02",
+      "start": {
+        "checkpoint_update_count": 168,
+        "model_parameter_sha256": "83f19106e06ac20d1b7d51618099c41fc6520ee5a2dff021adda845f0316d01f",
+        "optimizer_update_count": 0
+      },
+      "end": {
+        "checkpoint_update_count": 168,
+        "model_parameter_sha256": "83f19106e06ac20d1b7d51618099c41fc6520ee5a2dff021adda845f0316d01f",
+        "optimizer_update_count": 0
+      },
+      "unchanged": true,
+      "no_updates": true,
+      "deterministic": true
+    },
+    {
+      "run_id": "eval03",
+      "start": {
+        "checkpoint_update_count": 168,
+        "model_parameter_sha256": "83f19106e06ac20d1b7d51618099c41fc6520ee5a2dff021adda845f0316d01f",
+        "optimizer_update_count": 0
+      },
+      "end": {
+        "checkpoint_update_count": 168,
+        "model_parameter_sha256": "83f19106e06ac20d1b7d51618099c41fc6520ee5a2dff021adda845f0316d01f",
+        "optimizer_update_count": 0
+      },
+      "unchanged": true,
+      "no_updates": true,
+      "deterministic": true
+    }
+  ],
+  "before_eval": {
+    "file_sha256": "e7e9694ee67625c6668f5809a48681ade668c7461a24019b52ca0b69f96b3690",
+    "model_sha256": "12ff4e3294c08b98f121ae2dc5094b70dfd4ecc307b3019a75ffe6ad14ad6b7c",
+    "optimizer_sha256": "c7718d9441bbeb15e3b7d7958b0805a8ce006de33bab2b13f608655d463fd9bb",
+    "checkpoint_update_count": 168,
+    "optimizer_update_count": 168,
+    "marker": "train/train12/episode_summary.json"
+  },
+  "after_eval": {
+    "file_sha256": "e7e9694ee67625c6668f5809a48681ade668c7461a24019b52ca0b69f96b3690",
+    "model_sha256": "12ff4e3294c08b98f121ae2dc5094b70dfd4ecc307b3019a75ffe6ad14ad6b7c",
+    "optimizer_sha256": "c7718d9441bbeb15e3b7d7958b0805a8ce006de33bab2b13f608655d463fd9bb",
+    "checkpoint_update_count": 168,
+    "optimizer_update_count": 168,
+    "marker": "eval/eval03/episode_summary.json"
+  },
+  "disk_unchanged": true
+}

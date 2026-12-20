@@ -1,0 +1,305 @@
+{
+  "purpose": "PPO-v3 on-policy 离线更新强度诊断；非导航成功率评估",
+  "initial_checkpoint": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v3/paired_seed4777/pretrained_init.pt",
+  "initial_checkpoint_sha256": "84c02847e110c78693278c1063a7bc745c98362473396adc78f025b16434cffc",
+  "initial_parameter_sha256": "41ef15ed95ce05d0207cb61f3c8b39fef2c80efff437ae5181e7b9794a050290",
+  "rollouts": [
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v3/train_paired_seed4777/pretrained/train/episode001/rollout.jsonl",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v3/train_paired_seed4777/pretrained/train/episode003/rollout.jsonl",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v3/train_paired_seed4777/pretrained/train/episode004/rollout.jsonl",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v3/train_paired_seed4777/pretrained/train/episode005/rollout.jsonl"
+  ],
+  "probe_rollout": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v3/visual_scene1_pretrained_seed6101_20261011/rollout.jsonl",
+  "transitions": 35,
+  "decision_transitions": 31,
+  "trials": {
+    "original_lr3e-4_epoch4_mb8_vc05": {
+      "config": {
+        "learning_rate": 0.0003,
+        "ppo_epochs": 4,
+        "minibatch_size": 8,
+        "value_coef": 0.5
+      },
+      "update": {
+        "policy_loss": 0.04086520971225886,
+        "value_loss": 288.0954212665558,
+        "entropy": 2.4431815546937288,
+        "approx_kl": 0.8392720941454173,
+        "clip_fraction": 0.65625,
+        "total_loss": 144.06414318084717,
+        "grad_norm": 172.105814743042,
+        "explained_variance": 0.03742879247659281,
+        "learning_rate": 0.0003,
+        "rollout_return_mean": 24.574926376342773,
+        "advantage_mean": 28.45665168762207,
+        "advantage_std": 3.849109649658203,
+        "transitions": 35,
+        "decision_transitions": 31,
+        "optimizer_updates": 20,
+        "rollout_updates": 1
+      },
+      "train_states": {
+        "multi_candidate_states": 31,
+        "before_entropy_norm": 0.2995935802145839,
+        "after_entropy_norm": 0.9988262885306077,
+        "before_max_probability": 0.6040859239302654,
+        "after_max_probability": 0.03710330118691652,
+        "kl_before_to_after": 2.367285556570538,
+        "total_variation": 0.8439893238826481,
+        "argmax_changed": 17
+      },
+      "heldout_trajectory_states": {
+        "multi_candidate_states": 12,
+        "before_entropy_norm": 0.3938499767401921,
+        "after_entropy_norm": 0.999336763551191,
+        "before_max_probability": 0.5606220462649015,
+        "after_max_probability": 0.03908612232840069,
+        "kl_before_to_after": 2.098726568875233,
+        "total_variation": 0.8016552246838823,
+        "argmax_changed": 12
+      },
+      "checkpoint": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v3/offline_update_diagnostic_full_20261011/original_lr3e-4_epoch4_mb8_vc05.pt",
+      "checkpoint_sha256": "f091ef83fa08b631b29fca0fa2563d58a728ad034cff263d585d7ff361545f12"
+    },
+    "lr1e-4_epoch1_mb32_vc05": {
+      "config": {
+        "learning_rate": 0.0001,
+        "ppo_epochs": 1,
+        "minibatch_size": 32,
+        "value_coef": 0.5
+      },
+      "update": {
+        "policy_loss": 0.0969693618050466,
+        "value_loss": 395.30187582969666,
+        "entropy": 1.1300417020296059,
+        "approx_kl": 0.0001542369524637858,
+        "clip_fraction": 0.0,
+        "total_loss": 197.73660389582318,
+        "grad_norm": 315.8647766113281,
+        "explained_variance": 0.03742879247659281,
+        "learning_rate": 0.0001,
+        "rollout_return_mean": 24.574926376342773,
+        "advantage_mean": 28.45665168762207,
+        "advantage_std": 3.849109649658203,
+        "transitions": 35,
+        "decision_transitions": 31,
+        "optimizer_updates": 2,
+        "rollout_updates": 1
+      },
+      "train_states": {
+        "multi_candidate_states": 31,
+        "before_entropy_norm": 0.2995935802145839,
+        "after_entropy_norm": 0.31949164812087727,
+        "before_max_probability": 0.6040859239302654,
+        "after_max_probability": 0.583142407622375,
+        "kl_before_to_after": 0.0029809493948023506,
+        "total_variation": 0.025297306389997068,
+        "argmax_changed": 0
+      },
+      "heldout_trajectory_states": {
+        "multi_candidate_states": 12,
+        "before_entropy_norm": 0.3938499767401921,
+        "after_entropy_norm": 0.4289744450808644,
+        "before_max_probability": 0.5606220462649015,
+        "after_max_probability": 0.5231091582620612,
+        "kl_before_to_after": 0.005776230876051381,
+        "total_variation": 0.04086079465905904,
+        "argmax_changed": 0
+      },
+      "checkpoint": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v3/offline_update_diagnostic_full_20261011/lr1e-4_epoch1_mb32_vc05.pt",
+      "checkpoint_sha256": "a7ebf62583a09f3fa2c38172e8183bd938ca3b3948c6f748397cb933efc0250e"
+    },
+    "lr3e-5_epoch2_mb32_vc05": {
+      "config": {
+        "learning_rate": 3e-05,
+        "ppo_epochs": 2,
+        "minibatch_size": 32,
+        "value_coef": 0.5
+      },
+      "update": {
+        "policy_loss": 0.020487134946354978,
+        "value_loss": 404.53058071931207,
+        "entropy": 0.9636176843099141,
+        "approx_kl": 0.00010995054617524147,
+        "clip_fraction": 0.0,
+        "total_loss": 202.27614432573318,
+        "grad_norm": 319.4868469238281,
+        "explained_variance": 0.03742879247659281,
+        "learning_rate": 3e-05,
+        "rollout_return_mean": 24.574926376342773,
+        "advantage_mean": 28.45665168762207,
+        "advantage_std": 3.849109649658203,
+        "transitions": 35,
+        "decision_transitions": 31,
+        "optimizer_updates": 4,
+        "rollout_updates": 1
+      },
+      "train_states": {
+        "multi_candidate_states": 31,
+        "before_entropy_norm": 0.2995935802145839,
+        "after_entropy_norm": 0.3115220866776727,
+        "before_max_probability": 0.6040859239302654,
+        "after_max_probability": 0.591471304595398,
+        "kl_before_to_after": 0.0010961383523883515,
+        "total_variation": 0.015217015097633665,
+        "argmax_changed": 0
+      },
+      "heldout_trajectory_states": {
+        "multi_candidate_states": 12,
+        "before_entropy_norm": 0.3938499767401921,
+        "after_entropy_norm": 0.41489267376774724,
+        "before_max_probability": 0.5606220462649015,
+        "after_max_probability": 0.5377172363368116,
+        "kl_before_to_after": 0.002106547239179298,
+        "total_variation": 0.024591670633697025,
+        "argmax_changed": 0
+      },
+      "checkpoint": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v3/offline_update_diagnostic_full_20261011/lr3e-5_epoch2_mb32_vc05.pt",
+      "checkpoint_sha256": "6c7a736df794e13d4d8ce9a160a382e3e16025c9ca9adc04ef0e584847c3b1fb"
+    },
+    "lr3e-5_epoch1_mb35_vc05": {
+      "config": {
+        "learning_rate": 3e-05,
+        "ppo_epochs": 1,
+        "minibatch_size": 35,
+        "value_coef": 0.5
+      },
+      "update": {
+        "policy_loss": 9.792191641671317e-09,
+        "value_loss": 412.29833330426897,
+        "entropy": 0.9197238223893301,
+        "approx_kl": 0.0,
+        "clip_fraction": 0.0,
+        "total_loss": 206.1399680001395,
+        "grad_norm": 325.2880859375,
+        "explained_variance": 0.03742879247659281,
+        "learning_rate": 3e-05,
+        "rollout_return_mean": 24.574926376342773,
+        "advantage_mean": 28.45665168762207,
+        "advantage_std": 3.849109649658203,
+        "transitions": 35,
+        "decision_transitions": 31,
+        "optimizer_updates": 1,
+        "rollout_updates": 1
+      },
+      "train_states": {
+        "multi_candidate_states": 31,
+        "before_entropy_norm": 0.2995935802145839,
+        "after_entropy_norm": 0.3024711615072443,
+        "before_max_probability": 0.6040859239302654,
+        "after_max_probability": 0.6012622925235613,
+        "kl_before_to_after": 7.33235807284367e-05,
+        "total_variation": 0.003986328793371712,
+        "argmax_changed": 0
+      },
+      "heldout_trajectory_states": {
+        "multi_candidate_states": 12,
+        "before_entropy_norm": 0.3938499767401921,
+        "after_entropy_norm": 0.3992158901297223,
+        "before_max_probability": 0.5606220462649015,
+        "after_max_probability": 0.5546051324868521,
+        "kl_before_to_after": 0.00014448681350369432,
+        "total_variation": 0.0064467552757150465,
+        "argmax_changed": 0
+      },
+      "checkpoint": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v3/offline_update_diagnostic_full_20261011/lr3e-5_epoch1_mb35_vc05.pt",
+      "checkpoint_sha256": "1756f48822c85cffb1c181804f85ab3174049bdcf435708607546ddca162cc2d"
+    },
+    "lr1e-4_epoch2_mb16_vc01": {
+      "config": {
+        "learning_rate": 0.0001,
+        "ppo_epochs": 2,
+        "minibatch_size": 16,
+        "value_coef": 0.01
+      },
+      "update": {
+        "policy_loss": -0.0010653072968125343,
+        "value_loss": 392.8562967512343,
+        "entropy": 0.9587059802530954,
+        "approx_kl": 0.005545836355951097,
+        "clip_fraction": 0.052083333333333336,
+        "total_loss": 3.917910520401266,
+        "grad_norm": 6.69097638130188,
+        "explained_variance": 0.03742879247659281,
+        "learning_rate": 0.0001,
+        "rollout_return_mean": 24.574926376342773,
+        "advantage_mean": 28.45665168762207,
+        "advantage_std": 3.849109649658203,
+        "transitions": 35,
+        "decision_transitions": 31,
+        "optimizer_updates": 6,
+        "rollout_updates": 1
+      },
+      "train_states": {
+        "multi_candidate_states": 31,
+        "before_entropy_norm": 0.2995935802145839,
+        "after_entropy_norm": 0.3385604628793798,
+        "before_max_probability": 0.6040859239302654,
+        "after_max_probability": 0.5736030066342178,
+        "kl_before_to_after": 0.019443256109995283,
+        "total_variation": 0.06294034046606435,
+        "argmax_changed": 1
+      },
+      "heldout_trajectory_states": {
+        "multi_candidate_states": 12,
+        "before_entropy_norm": 0.3938499767401921,
+        "after_entropy_norm": 0.4749234040677202,
+        "before_max_probability": 0.5606220462649015,
+        "after_max_probability": 0.46643651236452394,
+        "kl_before_to_after": 0.05854470484771548,
+        "total_variation": 0.1335722387350083,
+        "argmax_changed": 2
+      },
+      "checkpoint": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v3/offline_update_diagnostic_full_20261011/lr1e-4_epoch2_mb16_vc01.pt",
+      "checkpoint_sha256": "260610606df1b03d74afd59f125734cb9e1e644a3d64d7f0aa3f2f4b73ba7d9d"
+    },
+    "lr1e-4_epoch1_mb16_vc02": {
+      "config": {
+        "learning_rate": 0.0001,
+        "ppo_epochs": 1,
+        "minibatch_size": 16,
+        "value_coef": 0.02
+      },
+      "update": {
+        "policy_loss": 0.056919363120363824,
+        "value_loss": 397.13178941938617,
+        "entropy": 1.0407295567500923,
+        "approx_kl": 0.0008698867426978218,
+        "clip_fraction": 0.0,
+        "total_loss": 7.98914772603247,
+        "grad_norm": 13.217154184977213,
+        "explained_variance": 0.03742879247659281,
+        "learning_rate": 0.0001,
+        "rollout_return_mean": 24.574926376342773,
+        "advantage_mean": 28.45665168762207,
+        "advantage_std": 3.849109649658203,
+        "transitions": 35,
+        "decision_transitions": 31,
+        "optimizer_updates": 3,
+        "rollout_updates": 1
+      },
+      "train_states": {
+        "multi_candidate_states": 31,
+        "before_entropy_norm": 0.2995935802145839,
+        "after_entropy_norm": 0.3181629637065486,
+        "before_max_probability": 0.6040859239302654,
+        "after_max_probability": 0.5922698851799748,
+        "kl_before_to_after": 0.006336210802040605,
+        "total_variation": 0.035945035337476054,
+        "argmax_changed": 1
+      },
+      "heldout_trajectory_states": {
+        "multi_candidate_states": 12,
+        "before_entropy_norm": 0.3938499767401921,
+        "after_entropy_norm": 0.4358658506652353,
+        "before_max_probability": 0.5606220462649015,
+        "after_max_probability": 0.5106499749456529,
+        "kl_before_to_after": 0.017408134048670545,
+        "total_variation": 0.0719916240453707,
+        "argmax_changed": 2
+      },
+      "checkpoint": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v3/offline_update_diagnostic_full_20261011/lr1e-4_epoch1_mb16_vc02.pt",
+      "checkpoint_sha256": "8fd1c28c0bf9fb84f0b5ebd50fdadc803f5db42095aff513186ca2ba97411aa3"
+    }
+  }
+}

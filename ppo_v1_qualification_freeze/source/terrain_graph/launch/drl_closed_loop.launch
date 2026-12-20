@@ -1,0 +1,77 @@
+<launch>
+  <arg name="policy_mode" default="terrain_graph_drl"/>
+  <arg name="policy_script" default="drl_policy_node.py"/>
+  <arg name="training" default="false"/>
+  <arg name="deterministic" default="true"/>
+  <arg name="seed" default="4777"/>
+  <arg name="episode_index" default="0"/>
+  <arg name="checkpoint_path"
+       default="$(find terrain_graph)/artifacts/drl_v0/checkpoint.pt"/>
+  <arg name="output_dir"
+       default="$(find terrain_graph)/artifacts/drl_v0/current"/>
+  <arg name="enable_execution" default="false"/>
+  <arg name="rviz" default="false"/>
+  <arg name="config_file"
+       default="$(find terrain_graph)/config/terrain_graph_drl_v0.yaml"/>
+  <arg name="max_episode_steps" default="8"/>
+  <arg name="max_episode_sim_time" default="180.0"/>
+  <arg name="success_known_area_gain" default="150.0"/>
+
+  <!-- 只启动 Graph 前端，不启动 Greedy selector；二者不会争用 target topic。 -->
+  <include file="$(find terrain_graph)/launch/informative_graph.launch">
+    <arg name="rviz" value="false"/>
+    <arg name="terrain_metrics_csv" value="$(arg output_dir)/terrain_graph_runtime.csv"/>
+    <arg name="informative_metrics_csv" value="$(arg output_dir)/informative_runtime.csv"/>
+  </include>
+
+  <group>
+    <remap from="/state_estimation" to="/laser_odom_init"/>
+    <include file="$(find local_planner)/launch/local_planner.launch">
+      <arg name="maxSpeed" value="0.25"/>
+      <arg name="autonomySpeed" value="0.25"/>
+      <arg name="autonomyMode" value="true"/>
+    </include>
+  </group>
+
+  <!-- 原执行管理器保持不变；DRL 策略复用其既有 GreedyTarget 消息接口。 -->
+  <node pkg="terrain_graph" type="greedy_execution_manager_node.py"
+        name="greedy_execution_manager" output="screen" required="true">
+    <param name="enable_execution" value="$(arg enable_execution)"/>
+    <param name="max_robot_node_distance" value="3.0"/>
+    <param name="max_target_terrain_risk" value="0.8"/>
+    <param name="waypoint_lookahead_distance" value="3.0"/>
+    <param name="goal_tolerance" value="1.5"/>
+    <param name="base_timeout" value="20.0"/>
+    <param name="timeout_per_meter" value="8.0"/>
+    <param name="stale_timeout" value="5.0"/>
+    <param name="planner_grace_time" value="5.0"/>
+    <param name="planner_failure_timeout" value="5.0"/>
+    <param name="terminal_hold_time" value="1.0"/>
+    <param name="max_target_failures" value="2"/>
+    <param name="blacklist_duration" value="30.0"/>
+    <param name="max_odom_jump" value="2.0"/>
+    <param name="goal_cycles_csv" value="$(arg output_dir)/goal_cycles.csv"/>
+    <param name="runtime_csv" value="$(arg output_dir)/runtime.csv"/>
+  </node>
+
+  <node pkg="terrain_graph" type="$(arg policy_script)"
+        name="terrain_graph_drl_policy" output="screen" required="true"
+        launch-prefix="/home/ni/anaconda3/bin/conda run --no-capture-output -n PTV3 python">
+    <rosparam command="load" file="$(arg config_file)"/>
+    <param name="policy_mode" value="$(arg policy_mode)"/>
+    <param name="training" value="$(arg training)"/>
+    <param name="deterministic" value="$(arg deterministic)"/>
+    <param name="seed" value="$(arg seed)"/>
+    <param name="episode_index" value="$(arg episode_index)"/>
+    <param name="checkpoint_path" value="$(arg checkpoint_path)"/>
+    <param name="output_dir" value="$(arg output_dir)"/>
+    <param name="episode/max_steps" value="$(arg max_episode_steps)"/>
+    <param name="episode/max_sim_time_s" value="$(arg max_episode_sim_time)"/>
+    <param name="episode/success_known_area_gain_m2"
+           value="$(arg success_known_area_gain)"/>
+  </node>
+
+  <node if="$(arg rviz)" pkg="rviz" type="rviz"
+        name="drl_closed_loop_rviz"
+        args="-d $(find terrain_graph)/config/greedy_closed_loop.rviz"/>
+</launch>

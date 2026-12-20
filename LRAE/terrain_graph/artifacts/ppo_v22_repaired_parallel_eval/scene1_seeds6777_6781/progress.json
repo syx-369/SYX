@@ -1,0 +1,33 @@
+{
+  "checkpoint_frozen": true,
+  "completed_runs": 15,
+  "completed_utc": "2026-09-28T10:06:00.758306+00:00",
+  "means": {
+    "legal_random": {
+      "area_per_path": 4.660778315845246,
+      "failures": 5.6,
+      "known_area_gain_m2": 671.7600533866894,
+      "path_length_m": 151.17321144916002,
+      "terrain_cost_per_path": 0.1955769698730002,
+      "terrain_cost_risk_m": 28.79938156758926
+    },
+    "ppo_v1": {
+      "area_per_path": 5.6329076986971245,
+      "failures": 4.8,
+      "known_area_gain_m2": 935.4600743436828,
+      "path_length_m": 166.2756083022859,
+      "terrain_cost_per_path": 0.24042313913421628,
+      "terrain_cost_risk_m": 39.92288509938869
+    },
+    "ppo_v22": {
+      "area_per_path": 5.45838021886234,
+      "failures": 3.6,
+      "known_area_gain_m2": 896.1660712208762,
+      "path_length_m": 164.18281284030522,
+      "terrain_cost_per_path": 0.2061247944515406,
+      "terrain_cost_risk_m": 33.78122306300292
+    }
+  },
+  "status": "COMPLETED",
+  "target_runs": 15
+}

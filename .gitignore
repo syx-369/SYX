@@ -11,3 +11,6 @@ TRG-planner/local/
 *.xwd
 *.pt
 *.pth
+.ptv3/
+reproduction_runs/
+/run-*/

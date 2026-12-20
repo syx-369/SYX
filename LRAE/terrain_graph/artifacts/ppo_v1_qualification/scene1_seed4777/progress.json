@@ -1,0 +1,9 @@
+{
+  "episodes": 15,
+  "transitions": 130,
+  "decision_transitions": 116,
+  "rollout_updates": 2,
+  "optimizer_updates": 72,
+  "pending_transitions": 0,
+  "pending_decisions": 0
+}

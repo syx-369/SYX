@@ -1,0 +1,3 @@
+reason,count,failure_flag,mean_reward
+execution-safe path disappeared,1,True,-1.7875225019473557
+goal tolerance reached,1,False,24.550276125444178

@@ -1,0 +1,337 @@
+{
+  "verdict": "FAIL",
+  "gates": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": true,
+    "E": true,
+    "F": true,
+    "G": false,
+    "H": false,
+    "I": true,
+    "J": false
+  },
+  "phases": {
+    "train": {
+      "episodes": 15,
+      "reward": 75.32307154530699,
+      "known_area_gain": 415.0440329847342,
+      "distance": 53.96159266760417,
+      "terrain_cost": 12.019609382147939,
+      "success_proxy": 0.8,
+      "transitions": 130,
+      "decisions": 116
+    },
+    "eval": {
+      "episodes": 5,
+      "reward": 50.21403767289707,
+      "known_area_gain": 279.5580222172742,
+      "distance": 32.925162691019196,
+      "terrain_cost": 6.2917127419124315,
+      "success_proxy": 0.6,
+      "transitions": 29,
+      "decisions": 26
+    },
+    "random": {
+      "episodes": 5,
+      "reward": 54.42674300665209,
+      "known_area_gain": 293.7780233473782,
+      "distance": 41.57310142323893,
+      "terrain_cost": 7.081012521254811,
+      "success_proxy": 0.6,
+      "transitions": 32,
+      "decisions": 28
+    }
+  },
+  "candidate_distribution": {
+    "eval": {
+      "K=0": 2,
+      "K=1": 3,
+      "K=2": 0,
+      "K=3~5": 1,
+      "K>5": 25
+    },
+    "random": {
+      "K=0": 2,
+      "K=1": 4,
+      "K=2": 0,
+      "K=3~5": 1,
+      "K>5": 27
+    },
+    "train": {
+      "K=0": 3,
+      "K=1": 14,
+      "K=2": 0,
+      "K=3~5": 2,
+      "K>5": 114
+    }
+  },
+  "rollout_updates": 2,
+  "reward_max_error": 0.0,
+  "mask_errors": [],
+  "eval_frozen": true,
+  "preferences": [
+    {
+      "run_id": "eval03",
+      "step": 2,
+      "candidate_count": 18,
+      "node_id": 63,
+      "probability": 0.07691391557455063,
+      "uniform": 0.05555555555555555,
+      "entropy": 2.8781735493206053,
+      "nonuniform": false
+    },
+    {
+      "run_id": "eval03",
+      "step": 3,
+      "candidate_count": 23,
+      "node_id": 88,
+      "probability": 0.0682077631354332,
+      "uniform": 0.043478260869565216,
+      "entropy": 3.106858337234546,
+      "nonuniform": false
+    },
+    {
+      "run_id": "eval03",
+      "step": 4,
+      "candidate_count": 46,
+      "node_id": 316,
+      "probability": 0.038225091993808746,
+      "uniform": 0.021739130434782608,
+      "entropy": 3.7607523548804545,
+      "nonuniform": false
+    },
+    {
+      "run_id": "eval03",
+      "step": 5,
+      "candidate_count": 52,
+      "node_id": 375,
+      "probability": 0.041476234793663025,
+      "uniform": 0.019230769230769232,
+      "entropy": 3.8434485311484092,
+      "nonuniform": false
+    },
+    {
+      "run_id": "eval03",
+      "step": 6,
+      "candidate_count": 58,
+      "node_id": 487,
+      "probability": 0.03923653066158295,
+      "uniform": 0.017241379310344827,
+      "entropy": 3.87787121437348,
+      "nonuniform": false
+    },
+    {
+      "run_id": "eval03",
+      "step": 7,
+      "candidate_count": 55,
+      "node_id": 324,
+      "probability": 0.03985981270670891,
+      "uniform": 0.01818181818181818,
+      "entropy": 3.847205085911462,
+      "nonuniform": false
+    },
+    {
+      "run_id": "eval01",
+      "step": 2,
+      "candidate_count": 5,
+      "node_id": 25,
+      "probability": 0.21986080706119537,
+      "uniform": 0.2,
+      "entropy": 1.6067151487644726,
+      "nonuniform": false
+    },
+    {
+      "run_id": "eval01",
+      "step": 3,
+      "candidate_count": 24,
+      "node_id": 183,
+      "probability": 0.06822077184915543,
+      "uniform": 0.041666666666666664,
+      "entropy": 3.141709605534373,
+      "nonuniform": false
+    },
+    {
+      "run_id": "eval01",
+      "step": 4,
+      "candidate_count": 51,
+      "node_id": 267,
+      "probability": 0.03392832726240158,
+      "uniform": 0.0196078431372549,
+      "entropy": 3.845400065406188,
+      "nonuniform": false
+    },
+    {
+      "run_id": "eval01",
+      "step": 5,
+      "candidate_count": 53,
+      "node_id": 369,
+      "probability": 0.03490361198782921,
+      "uniform": 0.018867924528301886,
+      "entropy": 3.8695199671638596,
+      "nonuniform": false
+    },
+    {
+      "run_id": "eval01",
+      "step": 6,
+      "candidate_count": 58,
+      "node_id": 487,
+      "probability": 0.04496050998568535,
+      "uniform": 0.017241379310344827,
+      "entropy": 3.908478211867137,
+      "nonuniform": false
+    },
+    {
+      "run_id": "eval01",
+      "step": 7,
+      "candidate_count": 54,
+      "node_id": 371,
+      "probability": 0.041806139051914215,
+      "uniform": 0.018518518518518517,
+      "entropy": 3.883651444347759,
+      "nonuniform": false
+    },
+    {
+      "run_id": "eval01",
+      "step": 8,
+      "candidate_count": 54,
+      "node_id": 428,
+      "probability": 0.043672963976860046,
+      "uniform": 0.018518518518518517,
+      "entropy": 3.858653284980863,
+      "nonuniform": false
+    },
+    {
+      "run_id": "eval01",
+      "step": 9,
+      "candidate_count": 53,
+      "node_id": 550,
+      "probability": 0.04030001908540726,
+      "uniform": 0.018867924528301886,
+      "entropy": 3.8509187558331903,
+      "nonuniform": false
+    },
+    {
+      "run_id": "eval01",
+      "step": 10,
+      "candidate_count": 52,
+      "node_id": 617,
+      "probability": 0.04217233508825302,
+      "uniform": 0.019230769230769232,
+      "entropy": 3.8332738133375894,
+      "nonuniform": false
+    },
+    {
+      "run_id": "eval01",
+      "step": 11,
+      "candidate_count": 48,
+      "node_id": 688,
+      "probability": 0.0536407046020031,
+      "uniform": 0.020833333333333332,
+      "entropy": 3.7443080867297063,
+      "nonuniform": false
+    },
+    {
+      "run_id": "eval01",
+      "step": 12,
+      "candidate_count": 48,
+      "node_id": 615,
+      "probability": 0.046470921486616135,
+      "uniform": 0.020833333333333332,
+      "entropy": 3.745478087580688,
+      "nonuniform": false
+    },
+    {
+      "run_id": "eval01",
+      "step": 13,
+      "candidate_count": 47,
+      "node_id": 548,
+      "probability": 0.04364141821861267,
+      "uniform": 0.02127659574468085,
+      "entropy": 3.731573029756617,
+      "nonuniform": false
+    },
+    {
+      "run_id": "eval01",
+      "step": 14,
+      "candidate_count": 46,
+      "node_id": 318,
+      "probability": 0.042105309665203094,
+      "uniform": 0.021739130434782608,
+      "entropy": 3.714612134730247,
+      "nonuniform": false
+    },
+    {
+      "run_id": "eval01",
+      "step": 15,
+      "candidate_count": 48,
+      "node_id": 152,
+      "probability": 0.037223584949970245,
+      "uniform": 0.020833333333333332,
+      "entropy": 3.75660745413611,
+      "nonuniform": false
+    },
+    {
+      "run_id": "eval01",
+      "step": 16,
+      "candidate_count": 47,
+      "node_id": 189,
+      "probability": 0.042540293186903,
+      "uniform": 0.02127659574468085,
+      "entropy": 3.764694887302105,
+      "nonuniform": false
+    },
+    {
+      "run_id": "eval02",
+      "step": 2,
+      "candidate_count": 20,
+      "node_id": 179,
+      "probability": 0.06953117251396179,
+      "uniform": 0.05,
+      "entropy": 2.9841641531587926,
+      "nonuniform": false
+    },
+    {
+      "run_id": "eval02",
+      "step": 3,
+      "candidate_count": 22,
+      "node_id": 88,
+      "probability": 0.0656951442360878,
+      "uniform": 0.045454545454545456,
+      "entropy": 3.0640396764929454,
+      "nonuniform": false
+    },
+    {
+      "run_id": "eval02",
+      "step": 4,
+      "candidate_count": 51,
+      "node_id": 316,
+      "probability": 0.03515905514359474,
+      "uniform": 0.0196078431372549,
+      "entropy": 3.8740404628186447,
+      "nonuniform": false
+    },
+    {
+      "run_id": "eval02",
+      "step": 5,
+      "candidate_count": 66,
+      "node_id": 487,
+      "probability": 0.037441086024045944,
+      "uniform": 0.015151515151515152,
+      "entropy": 4.038426940926701,
+      "nonuniform": false
+    },
+    {
+      "run_id": "eval02",
+      "step": 6,
+      "candidate_count": 63,
+      "node_id": 324,
+      "probability": 0.03761916607618332,
+      "uniform": 0.015873015873015872,
+      "entropy": 4.002339308421731,
+      "nonuniform": false
+    }
+  ],
+  "note": "J预定为至少2个多候选状态的最大概率超过均匀概率0.05；所有A-J通过才宣布资格通过；不宣称统计显著。"
+}

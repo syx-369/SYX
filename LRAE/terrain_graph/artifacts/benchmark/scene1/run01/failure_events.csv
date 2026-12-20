@@ -1,0 +1,2 @@
+ros_timestamp,source,event_type,target_id,reason
+1738.545,goal_cycle,CANCELLED,23,target disappeared

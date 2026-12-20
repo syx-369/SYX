@@ -1,0 +1,3 @@
+target_sequence,target_id,selected_time,accepted_time,finished_time,target_x,target_y,initial_score,initial_frontier_utility,initial_path_distance,initial_path_risk,result,actual_travel_distance,execution_duration,cancel_reason
+1,5,1734.808,1734.845,1736.445,0.0,2.0,1.0,0.9876543283462524,2.8284270763397217,0.23265306651592255,CANCELLED,0.31264220759374367,1.599999999999909,target disappeared
+2,38,1737.604,1737.645,1742.645,6.0,2.0,0.16659322381019592,0.9627507328987122,4.4721360206604,0.3170554041862488,CANCELLED,1.1316353025985892,5.0,greedy target stale

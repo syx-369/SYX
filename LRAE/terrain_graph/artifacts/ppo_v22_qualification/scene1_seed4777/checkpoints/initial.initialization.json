@@ -1,0 +1,29 @@
+{
+  "audit": {
+    "checkpoint_update_count": 0,
+    "model_parameter_sha256": "f1d8d5f9b91b0de47fe681c10c2c47528a9337446e8a310d8cdeb255e1f01b64",
+    "optimizer_update_count": 0
+  },
+  "checkpoint": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_qualification/scene1_seed4777/checkpoints/initial.pt",
+  "checkpoint_sha256": "2ad1464a41891ab2e6886c143c6580745f3efebea55e4d8713d718e33c435911",
+  "metadata": {
+    "compatible_tensor_count": 52,
+    "consumed_training_episodes": [],
+    "initialized_from": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v21_qualification/scene1_seed4777/checkpoints/latest.pt",
+    "new_v22_tensors": [
+      "path_cost_strength",
+      "path_cost_weights"
+    ],
+    "optimizer_initialization": "fresh_for_v22_actor",
+    "path_cost_strength": 0.25,
+    "path_cost_weights": [
+      0.25,
+      2.0,
+      1.0,
+      0.5
+    ],
+    "trained_decision_transitions": 0,
+    "trained_transitions": 0,
+    "v21_checkpoint_sha256": "56a62aca5fea0c2f631dcea720394933c774d86a7c43301d65bf81a69d19066a"
+  }
+}

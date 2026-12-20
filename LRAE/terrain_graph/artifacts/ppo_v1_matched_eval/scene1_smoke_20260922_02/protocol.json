@@ -1,0 +1,34 @@
+{
+  "base_seed": 4777,
+  "block_order": "odd: PPO->Random; even: Random->PPO",
+  "checkpoint": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v1_longtrain/scene1_seed4777_long/checkpoints/final.pt",
+  "checkpoint_sha256": "4c104f914ac9582470a3184b8bfe3bab72220a37b4f0bd6dc623ccfb9fb87540",
+  "declared_spawn_xyz": [
+    -14.0,
+    -14.0,
+    0.3
+  ],
+  "episode_horizon": {
+    "max_sim_time_s": 300.0,
+    "max_steps": 16,
+    "success_known_area_gain_m2": 150.0
+  },
+  "episodes_per_policy": 1,
+  "experiment": "Terrain-Graph-PPO-v1 Scene1 Block-Matched Evaluation",
+  "limitations": [
+    "每个 run 独立重启 Gazebo，不是同一仿真状态的快照复放",
+    "block 配对只平衡运行顺序和时间漂移，不保证初始图逐节点相同",
+    "conditional 结果用于策略诊断，不能替代 unconditional 系统结果"
+  ],
+  "policies": [
+    "ppo_deterministic",
+    "legal_random"
+  ],
+  "scene": 1,
+  "strata": {
+    "conditional_entered_k_ge_2": "至少发生一次 K>=2 的真实策略决策",
+    "prepolicy_k0": "transition=0 且以 K=0 终止",
+    "unconditional": "保留全部启动，包括动作前 K=0"
+  },
+  "training_updates_during_evaluation": 0
+}

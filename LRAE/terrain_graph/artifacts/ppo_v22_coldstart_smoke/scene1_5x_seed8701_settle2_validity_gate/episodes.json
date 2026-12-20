@@ -1,0 +1,122 @@
+[
+  {
+    "action_mask_violations": 0,
+    "candidate_distribution": {
+      "K=0": 0,
+      "K=1": 1,
+      "K=2": 0,
+      "K=3~5": 0,
+      "K>5": 0
+    },
+    "failure_reasons": [],
+    "finish_reason": "HORIZON",
+    "first_execution_duration_s": 4.899999999999864,
+    "first_outcome": "REACHED",
+    "first_outcome_reason": "goal tolerance reached",
+    "index": 1,
+    "known_area_gain_m2": 135.27001075029392,
+    "maximum_graph_nodes": 20,
+    "passed": true,
+    "path_length_m": 1.0266597763257956,
+    "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_coldstart_smoke/scene1_5x_seed8701_settle2_validity_gate/episodes/cold01",
+    "seed": 8701,
+    "spawn_warning": false,
+    "transitions": 1
+  },
+  {
+    "action_mask_violations": 0,
+    "candidate_distribution": {
+      "K=0": 0,
+      "K=1": 1,
+      "K=2": 0,
+      "K=3~5": 0,
+      "K>5": 0
+    },
+    "failure_reasons": [],
+    "finish_reason": "HORIZON",
+    "first_execution_duration_s": 4.2000000000000455,
+    "first_outcome": "REACHED",
+    "first_outcome_reason": "goal tolerance reached",
+    "index": 2,
+    "known_area_gain_m2": 106.83000849008576,
+    "maximum_graph_nodes": 16,
+    "passed": true,
+    "path_length_m": 0.875485212723378,
+    "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_coldstart_smoke/scene1_5x_seed8701_settle2_validity_gate/episodes/cold02",
+    "seed": 8702,
+    "spawn_warning": true,
+    "transitions": 1
+  },
+  {
+    "action_mask_violations": 0,
+    "candidate_distribution": {
+      "K=0": 0,
+      "K=1": 1,
+      "K=2": 0,
+      "K=3~5": 0,
+      "K>5": 0
+    },
+    "failure_reasons": [],
+    "finish_reason": "HORIZON",
+    "first_execution_duration_s": 4.2999999999999545,
+    "first_outcome": "REACHED",
+    "first_outcome_reason": "goal tolerance reached",
+    "index": 3,
+    "known_area_gain_m2": 112.14000891208667,
+    "maximum_graph_nodes": 18,
+    "passed": true,
+    "path_length_m": 0.8660561746718011,
+    "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_coldstart_smoke/scene1_5x_seed8701_settle2_validity_gate/episodes/cold03",
+    "seed": 8703,
+    "spawn_warning": false,
+    "transitions": 1
+  },
+  {
+    "action_mask_violations": 0,
+    "candidate_distribution": {
+      "K=0": 0,
+      "K=1": 1,
+      "K=2": 0,
+      "K=3~5": 0,
+      "K>5": 0
+    },
+    "failure_reasons": [],
+    "finish_reason": "HORIZON",
+    "first_execution_duration_s": 4.2999999999999545,
+    "first_outcome": "REACHED",
+    "first_outcome_reason": "goal tolerance reached",
+    "index": 4,
+    "known_area_gain_m2": 107.0100085043909,
+    "maximum_graph_nodes": 21,
+    "passed": true,
+    "path_length_m": 0.8323725469270236,
+    "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_coldstart_smoke/scene1_5x_seed8701_settle2_validity_gate/episodes/cold04",
+    "seed": 8704,
+    "spawn_warning": true,
+    "transitions": 1
+  },
+  {
+    "action_mask_violations": 0,
+    "candidate_distribution": {
+      "K=0": 0,
+      "K=1": 1,
+      "K=2": 0,
+      "K=3~5": 0,
+      "K>5": 0
+    },
+    "failure_reasons": [],
+    "finish_reason": "HORIZON",
+    "first_execution_duration_s": 4.099999999999909,
+    "first_outcome": "REACHED",
+    "first_outcome_reason": "goal tolerance reached",
+    "index": 5,
+    "known_area_gain_m2": 90.00000715255752,
+    "maximum_graph_nodes": 18,
+    "passed": true,
+    "path_length_m": 0.9260050012469443,
+    "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_coldstart_smoke/scene1_5x_seed8701_settle2_validity_gate/episodes/cold05",
+    "seed": 8705,
+    "spawn_warning": true,
+    "transitions": 1
+  }
+]

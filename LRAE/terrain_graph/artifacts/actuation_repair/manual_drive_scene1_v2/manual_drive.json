@@ -1,0 +1,31 @@
+{
+  "scene": 1,
+  "commanded_linear": 0.25,
+  "drive_seconds": 20.0,
+  "startup_timeout_wall": 240.0,
+  "controllers": "controller: \n  - \n    name: \"scout_state_controller\"\n    state: \"running\"\n    type: \"joint_state_controller/JointStateController\"\n    claimed_resources: \n      - \n        hardware_interface: \"hardware_interface::JointStateInterface\"\n        resources: []\n  - \n    name: \"scout_motor_fr_controller\"\n    state: \"running\"\n    type: \"velocity_controllers/JointVelocityController\"\n    claimed_resources: \n      - \n        hardware_interface: \"hardware_interface::VelocityJointInterface\"\n        resources: \n          - front_right_wheel\n  - \n    name: \"scout_motor_fl_controller\"\n    state: \"running\"\n    type: \"velocity_controllers/JointVelocityController\"\n    claimed_resources: \n      - \n        hardware_interface: \"hardware_interface::VelocityJointInterface\"\n        resources: \n          - front_left_wheel\n  - \n    name: \"scout_motor_rl_controller\"\n    state: \"running\"\n    type: \"velocity_controllers/JointVelocityController\"\n    claimed_resources: \n      - \n        hardware_interface: \"hardware_interface::VelocityJointInterface\"\n        resources: \n          - rear_left_wheel\n  - \n    name: \"scout_motor_rr_controller\"\n    state: \"running\"\n    type: \"velocity_controllers/JointVelocityController\"\n    claimed_resources: \n      - \n        hardware_interface: \"hardware_interface::VelocityJointInterface\"\n        resources: \n          - rear_right_wheel\n",
+  "controller_states": {
+    "scout_state_controller": "running",
+    "scout_motor_fr_controller": "running",
+    "scout_motor_fl_controller": "running",
+    "scout_motor_rl_controller": "running",
+    "scout_motor_rr_controller": "running"
+  },
+  "controllers_running": true,
+  "cmd_vel_info_before": "Type: geometry_msgs/Twist\n\nPublishers: None\n\nSubscribers: \n * /scout_skid_steer_controller (http://localhost:36191/)\n * /gazebo (http://localhost:43577/)\n\n\n",
+  "pose_before": {
+    "x": -0.0003554371501621745,
+    "y": -0.0008152033870736375,
+    "yaw": 0.00014725971048023149
+  },
+  "pose_after": {
+    "x": 4.2225885435539805,
+    "y": 0.4565736444387234,
+    "yaw": 0.2239188904127315
+  },
+  "displacement_m": 4.2476417483446935,
+  "yaw_change_rad": 0.22377163070225126,
+  "expected_displacement_m": 5.0,
+  "min_displacement_m": 2.5,
+  "actuation_works": true
+}

@@ -1,0 +1,2 @@
+ros_timestamp,source,event_type,failure_class,counts_as_failure,target_id,reason
+,runner,INFRASTRUCTURE_ERROR,INFRASTRUCTURE_ERROR,True,,RuntimeError('仿真 roslaunch 在 ROS master 就绪前退出')

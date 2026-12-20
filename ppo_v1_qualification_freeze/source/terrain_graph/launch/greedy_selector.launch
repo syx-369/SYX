@@ -1,0 +1,41 @@
+<launch>
+  <arg name="max_robot_node_distance" default="3.0"/>
+  <arg name="min_frontier_utility" default="0.1"/>
+  <arg name="max_target_terrain_risk" default="0.8"/>
+  <arg name="w_info" default="1.0"/>
+  <arg name="w_dist" default="0.3"/>
+  <arg name="w_risk" default="0.5"/>
+  <arg name="target_switch_margin" default="0.1"/>
+  <arg name="metrics_csv" default="$(find terrain_graph)/artifacts/greedy/greedy_runtime.csv"/>
+  <arg name="ranking_jsonl" default="$(find terrain_graph)/artifacts/greedy/candidate_rankings.jsonl"/>
+  <arg name="terrain_metrics_csv" default="$(find terrain_graph)/artifacts/runtime_metrics.csv"/>
+  <arg name="informative_metrics_csv" default="$(find terrain_graph)/artifacts/informative_runtime_metrics.csv"/>
+  <arg name="rviz" default="false"/>
+
+  <include file="$(find terrain_graph)/launch/informative_graph.launch">
+    <arg name="rviz" value="false"/>
+    <arg name="terrain_metrics_csv" value="$(arg terrain_metrics_csv)"/>
+    <arg name="informative_metrics_csv" value="$(arg informative_metrics_csv)"/>
+  </include>
+
+  <node pkg="terrain_graph" type="greedy_selector_node.py" name="greedy_selector" output="screen">
+    <param name="max_robot_node_distance" value="$(arg max_robot_node_distance)"/>
+    <param name="min_frontier_utility" value="$(arg min_frontier_utility)"/>
+    <param name="max_target_terrain_risk" value="$(arg max_target_terrain_risk)"/>
+    <param name="w_info" value="$(arg w_info)"/>
+    <param name="w_dist" value="$(arg w_dist)"/>
+    <param name="w_risk" value="$(arg w_risk)"/>
+    <param name="target_switch_margin" value="$(arg target_switch_margin)"/>
+    <param name="metrics_csv" value="$(arg metrics_csv)"/>
+    <param name="ranking_jsonl" value="$(arg ranking_jsonl)"/>
+    <remap from="greedy_target" to="/terrain_graph/greedy_target"/>
+    <remap from="greedy_target_marker" to="/terrain_graph/greedy_target_marker"/>
+    <remap from="greedy_current_node" to="/terrain_graph/greedy_current_node"/>
+    <remap from="greedy_path" to="/terrain_graph/greedy_path"/>
+    <remap from="greedy_ranking" to="/terrain_graph/greedy_ranking"/>
+    <remap from="greedy_metrics" to="/terrain_graph/greedy_metrics"/>
+  </node>
+
+  <node if="$(arg rviz)" pkg="rviz" type="rviz" name="greedy_selector_rviz"
+        args="-d $(find terrain_graph)/config/greedy_selector.rviz"/>
+</launch>

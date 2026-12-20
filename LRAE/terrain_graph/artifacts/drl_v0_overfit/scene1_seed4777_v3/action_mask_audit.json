@@ -1,0 +1,432 @@
+{
+  "checks": 30,
+  "violations": 0,
+  "actions": [
+    {
+      "phase": "eval",
+      "run_id": "eval01",
+      "step": 1,
+      "valid": true,
+      "random_uniform": null,
+      "argmax": true
+    },
+    {
+      "phase": "eval",
+      "run_id": "eval01",
+      "step": 2,
+      "valid": true,
+      "random_uniform": null,
+      "argmax": true
+    },
+    {
+      "phase": "eval",
+      "run_id": "eval02",
+      "step": 1,
+      "valid": true,
+      "random_uniform": null,
+      "argmax": true
+    },
+    {
+      "phase": "eval",
+      "run_id": "eval02",
+      "step": 2,
+      "valid": true,
+      "random_uniform": null,
+      "argmax": true
+    },
+    {
+      "phase": "eval",
+      "run_id": "eval02",
+      "step": 3,
+      "valid": true,
+      "random_uniform": null,
+      "argmax": true
+    },
+    {
+      "phase": "eval",
+      "run_id": "eval03",
+      "step": 1,
+      "valid": true,
+      "random_uniform": null,
+      "argmax": true
+    },
+    {
+      "phase": "eval",
+      "run_id": "eval03",
+      "step": 2,
+      "valid": true,
+      "random_uniform": null,
+      "argmax": true
+    },
+    {
+      "phase": "random",
+      "run_id": "random01",
+      "step": 1,
+      "valid": true,
+      "random_uniform": true,
+      "argmax": null
+    },
+    {
+      "phase": "random",
+      "run_id": "random01",
+      "step": 2,
+      "valid": true,
+      "random_uniform": true,
+      "argmax": null
+    },
+    {
+      "phase": "train",
+      "run_id": "train01",
+      "step": 1,
+      "valid": true,
+      "random_uniform": null,
+      "argmax": null
+    },
+    {
+      "phase": "train",
+      "run_id": "train01",
+      "step": 2,
+      "valid": true,
+      "random_uniform": null,
+      "argmax": null
+    },
+    {
+      "phase": "train",
+      "run_id": "train01",
+      "step": 3,
+      "valid": true,
+      "random_uniform": null,
+      "argmax": null
+    },
+    {
+      "phase": "train",
+      "run_id": "train01",
+      "step": 4,
+      "valid": true,
+      "random_uniform": null,
+      "argmax": null
+    },
+    {
+      "phase": "train",
+      "run_id": "train02",
+      "step": 1,
+      "valid": true,
+      "random_uniform": null,
+      "argmax": null
+    },
+    {
+      "phase": "train",
+      "run_id": "train02",
+      "step": 2,
+      "valid": true,
+      "random_uniform": null,
+      "argmax": null
+    },
+    {
+      "phase": "train",
+      "run_id": "train03",
+      "step": 1,
+      "valid": true,
+      "random_uniform": null,
+      "argmax": null
+    },
+    {
+      "phase": "train",
+      "run_id": "train03",
+      "step": 2,
+      "valid": true,
+      "random_uniform": null,
+      "argmax": null
+    },
+    {
+      "phase": "train",
+      "run_id": "train04",
+      "step": 1,
+      "valid": true,
+      "random_uniform": null,
+      "argmax": null
+    },
+    {
+      "phase": "train",
+      "run_id": "train04",
+      "step": 2,
+      "valid": true,
+      "random_uniform": null,
+      "argmax": null
+    },
+    {
+      "phase": "train",
+      "run_id": "train05",
+      "step": 1,
+      "valid": true,
+      "random_uniform": null,
+      "argmax": null
+    },
+    {
+      "phase": "train",
+      "run_id": "train05",
+      "step": 2,
+      "valid": true,
+      "random_uniform": null,
+      "argmax": null
+    },
+    {
+      "phase": "train",
+      "run_id": "train07",
+      "step": 1,
+      "valid": true,
+      "random_uniform": null,
+      "argmax": null
+    },
+    {
+      "phase": "train",
+      "run_id": "train07",
+      "step": 2,
+      "valid": true,
+      "random_uniform": null,
+      "argmax": null
+    },
+    {
+      "phase": "train",
+      "run_id": "train08",
+      "step": 1,
+      "valid": true,
+      "random_uniform": null,
+      "argmax": null
+    },
+    {
+      "phase": "train",
+      "run_id": "train08",
+      "step": 2,
+      "valid": true,
+      "random_uniform": null,
+      "argmax": null
+    },
+    {
+      "phase": "train",
+      "run_id": "train08",
+      "step": 3,
+      "valid": true,
+      "random_uniform": null,
+      "argmax": null
+    },
+    {
+      "phase": "train",
+      "run_id": "train09",
+      "step": 1,
+      "valid": true,
+      "random_uniform": null,
+      "argmax": null
+    },
+    {
+      "phase": "train",
+      "run_id": "train09",
+      "step": 2,
+      "valid": true,
+      "random_uniform": null,
+      "argmax": null
+    },
+    {
+      "phase": "train",
+      "run_id": "train11",
+      "step": 1,
+      "valid": true,
+      "random_uniform": null,
+      "argmax": null
+    },
+    {
+      "phase": "train",
+      "run_id": "train11",
+      "step": 2,
+      "valid": true,
+      "random_uniform": null,
+      "argmax": null
+    }
+  ],
+  "independent_graph_checks": [
+    {
+      "run_id": "random01",
+      "step": 1,
+      "reachable_and_thresholds": true,
+      "stable_id_mapping": true
+    },
+    {
+      "run_id": "random01",
+      "step": 2,
+      "reachable_and_thresholds": true,
+      "stable_id_mapping": true
+    },
+    {
+      "run_id": "eval03",
+      "step": 1,
+      "reachable_and_thresholds": true,
+      "stable_id_mapping": true
+    },
+    {
+      "run_id": "eval03",
+      "step": 2,
+      "reachable_and_thresholds": true,
+      "stable_id_mapping": true
+    },
+    {
+      "run_id": "eval01",
+      "step": 1,
+      "reachable_and_thresholds": true,
+      "stable_id_mapping": true
+    },
+    {
+      "run_id": "eval01",
+      "step": 2,
+      "reachable_and_thresholds": true,
+      "stable_id_mapping": true
+    },
+    {
+      "run_id": "eval02",
+      "step": 1,
+      "reachable_and_thresholds": true,
+      "stable_id_mapping": true
+    },
+    {
+      "run_id": "eval02",
+      "step": 2,
+      "reachable_and_thresholds": true,
+      "stable_id_mapping": true
+    },
+    {
+      "run_id": "eval02",
+      "step": 3,
+      "reachable_and_thresholds": true,
+      "stable_id_mapping": true
+    },
+    {
+      "run_id": "train05",
+      "step": 1,
+      "reachable_and_thresholds": true,
+      "stable_id_mapping": true
+    },
+    {
+      "run_id": "train05",
+      "step": 2,
+      "reachable_and_thresholds": true,
+      "stable_id_mapping": true
+    },
+    {
+      "run_id": "train04",
+      "step": 1,
+      "reachable_and_thresholds": true,
+      "stable_id_mapping": true
+    },
+    {
+      "run_id": "train04",
+      "step": 2,
+      "reachable_and_thresholds": true,
+      "stable_id_mapping": true
+    },
+    {
+      "run_id": "train02",
+      "step": 1,
+      "reachable_and_thresholds": true,
+      "stable_id_mapping": true
+    },
+    {
+      "run_id": "train02",
+      "step": 2,
+      "reachable_and_thresholds": true,
+      "stable_id_mapping": true
+    },
+    {
+      "run_id": "train01",
+      "step": 1,
+      "reachable_and_thresholds": true,
+      "stable_id_mapping": true
+    },
+    {
+      "run_id": "train01",
+      "step": 2,
+      "reachable_and_thresholds": true,
+      "stable_id_mapping": true
+    },
+    {
+      "run_id": "train01",
+      "step": 3,
+      "reachable_and_thresholds": true,
+      "stable_id_mapping": true
+    },
+    {
+      "run_id": "train01",
+      "step": 4,
+      "reachable_and_thresholds": true,
+      "stable_id_mapping": true
+    },
+    {
+      "run_id": "train08",
+      "step": 1,
+      "reachable_and_thresholds": true,
+      "stable_id_mapping": true
+    },
+    {
+      "run_id": "train08",
+      "step": 2,
+      "reachable_and_thresholds": true,
+      "stable_id_mapping": true
+    },
+    {
+      "run_id": "train08",
+      "step": 3,
+      "reachable_and_thresholds": true,
+      "stable_id_mapping": true
+    },
+    {
+      "run_id": "train03",
+      "step": 1,
+      "reachable_and_thresholds": true,
+      "stable_id_mapping": true
+    },
+    {
+      "run_id": "train03",
+      "step": 2,
+      "reachable_and_thresholds": true,
+      "stable_id_mapping": true
+    },
+    {
+      "run_id": "train07",
+      "step": 1,
+      "reachable_and_thresholds": true,
+      "stable_id_mapping": true
+    },
+    {
+      "run_id": "train07",
+      "step": 2,
+      "reachable_and_thresholds": true,
+      "stable_id_mapping": true
+    },
+    {
+      "run_id": "train09",
+      "step": 1,
+      "reachable_and_thresholds": true,
+      "stable_id_mapping": true
+    },
+    {
+      "run_id": "train09",
+      "step": 2,
+      "reachable_and_thresholds": true,
+      "stable_id_mapping": true
+    },
+    {
+      "run_id": "train11",
+      "step": 1,
+      "reachable_and_thresholds": true,
+      "stable_id_mapping": true
+    },
+    {
+      "run_id": "train11",
+      "step": 2,
+      "reachable_and_thresholds": true,
+      "stable_id_mapping": true
+    }
+  ],
+  "independent_passed": true,
+  "online_violations": 0,
+  "online_checks": 30,
+  "counts_match": true
+}

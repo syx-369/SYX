@@ -1,0 +1,77 @@
+{
+  "baseline_name": "Greedy-Terrain-v1",
+  "benchmark_start_ros_s": 1737.121,
+  "benchmark_start_runtime_row": {
+    "active_target_id": "5",
+    "cmd_angular_z": "1.570796251296997",
+    "cmd_linear_x": "0.0",
+    "fitplane_cpu": "5.5",
+    "frontier_cells": "94",
+    "frontier_clusters": "7",
+    "gazebo_rtf": "0.7925058271542768",
+    "greedy_hz_sim": "1.0",
+    "informative_graph_hz_sim": "1.0",
+    "known_area_m2": "36.90000293254858",
+    "known_cells": "410",
+    "local_planner_hz_sim": "2.0",
+    "plane_hz_sim": "5.0",
+    "registered_hz_sim": "5.0",
+    "ros_timestamp": "1737.121",
+    "sensor_conversion_cpu": "7.9",
+    "state": "EXECUTING",
+    "state_reason": "target locked and executing",
+    "target_sequence": "1",
+    "travelled_distance_m": "0.05390355610166433",
+    "velodyne_hz_sim": "10.0",
+    "visited_nodes": "1",
+    "wall_timestamp": "1789808278.4878109"
+  },
+  "benchmark_start_wall_unix_s": 1789808278.4878109,
+  "declared_start_pose_xyz": [
+    -14.0,
+    -14.0,
+    0.3
+  ],
+  "fixed_duration_requested_sim_s": 300.0,
+  "git_commit": "f67da56234fcde73314f7bf8c8b77995f1153b5b",
+  "git_worktree_status_at_start": [
+    " M terrain_graph/scripts/aggregate_cross_scene_benchmark.py",
+    " M terrain_graph/scripts/summarize_greedy_benchmark.py"
+  ],
+  "launch_commands": {
+    "closed_loop": [
+      "roslaunch",
+      "terrain_graph",
+      "greedy_closed_loop.launch",
+      "enable_execution:=true",
+      "rviz:=false",
+      "goal_cycles_csv:=/home/ni/SYX/LRAE/terrain_graph/artifacts/cross_scene_benchmark/scene1/run03/goal_cycles_raw.csv",
+      "runtime_csv:=/home/ni/SYX/LRAE/terrain_graph/artifacts/cross_scene_benchmark/scene1/run03/runtime_raw.csv",
+      "terrain_metrics_csv:=/home/ni/SYX/LRAE/terrain_graph/artifacts/cross_scene_benchmark/scene1/run03/terrain_graph_runtime.csv",
+      "informative_metrics_csv:=/home/ni/SYX/LRAE/terrain_graph/artifacts/cross_scene_benchmark/scene1/run03/informative_runtime.csv",
+      "greedy_metrics_csv:=/home/ni/SYX/LRAE/terrain_graph/artifacts/cross_scene_benchmark/scene1/run03/greedy_runtime.csv",
+      "ranking_jsonl:=/home/ni/SYX/LRAE/terrain_graph/artifacts/cross_scene_benchmark/scene1/run03/candidate_rankings.jsonl"
+    ],
+    "simulation": [
+      "roslaunch",
+      "terrain_graph",
+      "benchmark_scene.launch",
+      "scene_id:=1",
+      "spawn_x:=-14.0",
+      "spawn_y:=-14.0",
+      "spawn_z:=0.3"
+    ]
+  },
+  "manifest_sha256": "67419089cac38c10620ae633b15c65310f5602d213f6fa02a699f7b9eaf38fc2",
+  "manifest_version": 1,
+  "mode": "full",
+  "process_shutdown": [],
+  "random_seed": null,
+  "random_seed_supported": false,
+  "run_id": "run03",
+  "scene_id": 1,
+  "started_utc": "2026-09-19T08:57:47.105871+00:00",
+  "status": "RUNNING",
+  "termination_reason": null,
+  "world_name": "scene_1"
+}

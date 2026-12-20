@@ -1,0 +1,477 @@
+[
+  {
+    "run_id": "eval01",
+    "phase": "eval",
+    "passed": true,
+    "controllers": {
+      "scout_motor_fl_controller": "running",
+      "scout_motor_fr_controller": "running",
+      "scout_motor_rl_controller": "running",
+      "scout_motor_rr_controller": "running",
+      "scout_state_controller": "running"
+    },
+    "topic_rates": {
+      "velodyne_hz_sim": 11.0,
+      "plane_hz_sim": 7.0,
+      "informative_graph_hz_sim": 2.0,
+      "local_planner_hz_sim": 6.0
+    },
+    "stale": false
+  },
+  {
+    "run_id": "eval02",
+    "phase": "eval",
+    "passed": true,
+    "controllers": {
+      "scout_motor_fl_controller": "running",
+      "scout_motor_fr_controller": "running",
+      "scout_motor_rl_controller": "running",
+      "scout_motor_rr_controller": "running",
+      "scout_state_controller": "running"
+    },
+    "topic_rates": {
+      "velodyne_hz_sim": 142.8571428558807,
+      "plane_hz_sim": 6.0,
+      "informative_graph_hz_sim": 1.0,
+      "local_planner_hz_sim": 5.0
+    },
+    "stale": false
+  },
+  {
+    "run_id": "eval03",
+    "phase": "eval",
+    "passed": true,
+    "controllers": {
+      "scout_motor_fl_controller": "running",
+      "scout_motor_fr_controller": "running",
+      "scout_motor_rl_controller": "running",
+      "scout_motor_rr_controller": "running",
+      "scout_state_controller": "running"
+    },
+    "topic_rates": {
+      "velodyne_hz_sim": 10.010010010009774,
+      "plane_hz_sim": 7.0,
+      "informative_graph_hz_sim": 2.0,
+      "local_planner_hz_sim": 7.0
+    },
+    "stale": false
+  },
+  {
+    "run_id": "eval04",
+    "phase": "eval",
+    "passed": true,
+    "controllers": {
+      "scout_motor_fl_controller": "running",
+      "scout_motor_fr_controller": "running",
+      "scout_motor_rl_controller": "running",
+      "scout_motor_rr_controller": "running",
+      "scout_state_controller": "running"
+    },
+    "topic_rates": {
+      "velodyne_hz_sim": 10.0,
+      "plane_hz_sim": 5.0,
+      "informative_graph_hz_sim": 1.0,
+      "local_planner_hz_sim": 4.0
+    },
+    "stale": false
+  },
+  {
+    "run_id": "eval05",
+    "phase": "eval",
+    "passed": true,
+    "controllers": {
+      "scout_motor_fl_controller": "running",
+      "scout_motor_fr_controller": "running",
+      "scout_motor_rl_controller": "running",
+      "scout_motor_rr_controller": "running",
+      "scout_state_controller": "running"
+    },
+    "topic_rates": {
+      "velodyne_hz_sim": 10.0,
+      "plane_hz_sim": 5.0,
+      "informative_graph_hz_sim": 1.0,
+      "local_planner_hz_sim": 5.0
+    },
+    "stale": false
+  },
+  {
+    "run_id": "random01",
+    "phase": "random",
+    "passed": true,
+    "controllers": {
+      "scout_motor_fl_controller": "running",
+      "scout_motor_fr_controller": "running",
+      "scout_motor_rl_controller": "running",
+      "scout_motor_rr_controller": "running",
+      "scout_state_controller": "running"
+    },
+    "topic_rates": {
+      "velodyne_hz_sim": 10.070493454179882,
+      "plane_hz_sim": 6.0,
+      "informative_graph_hz_sim": 2.0,
+      "local_planner_hz_sim": 6.0
+    },
+    "stale": false
+  },
+  {
+    "run_id": "random02",
+    "phase": "random",
+    "passed": true,
+    "controllers": {
+      "scout_motor_fl_controller": "running",
+      "scout_motor_fr_controller": "running",
+      "scout_motor_rl_controller": "running",
+      "scout_motor_rr_controller": "running",
+      "scout_state_controller": "running"
+    },
+    "topic_rates": {
+      "velodyne_hz_sim": 10.0,
+      "plane_hz_sim": 6.0,
+      "informative_graph_hz_sim": 1.0,
+      "local_planner_hz_sim": 6.0
+    },
+    "stale": false
+  },
+  {
+    "run_id": "random03",
+    "phase": "random",
+    "passed": true,
+    "controllers": {
+      "scout_motor_fl_controller": "running",
+      "scout_motor_fr_controller": "running",
+      "scout_motor_rl_controller": "running",
+      "scout_motor_rr_controller": "running",
+      "scout_state_controller": "running"
+    },
+    "topic_rates": {
+      "velodyne_hz_sim": 10.010010010009774,
+      "plane_hz_sim": 6.0,
+      "informative_graph_hz_sim": 2.0,
+      "local_planner_hz_sim": 6.0
+    },
+    "stale": false
+  },
+  {
+    "run_id": "random04",
+    "phase": "random",
+    "passed": true,
+    "controllers": {
+      "scout_motor_fl_controller": "running",
+      "scout_motor_fr_controller": "running",
+      "scout_motor_rl_controller": "running",
+      "scout_motor_rr_controller": "running",
+      "scout_state_controller": "running"
+    },
+    "topic_rates": {
+      "velodyne_hz_sim": 10.0,
+      "plane_hz_sim": 5.0,
+      "informative_graph_hz_sim": 1.0,
+      "local_planner_hz_sim": 2.0
+    },
+    "stale": false
+  },
+  {
+    "run_id": "random05",
+    "phase": "random",
+    "passed": true,
+    "controllers": {
+      "scout_motor_fl_controller": "running",
+      "scout_motor_fr_controller": "running",
+      "scout_motor_rl_controller": "running",
+      "scout_motor_rr_controller": "running",
+      "scout_state_controller": "running"
+    },
+    "topic_rates": {
+      "velodyne_hz_sim": 10.0,
+      "plane_hz_sim": 5.0,
+      "informative_graph_hz_sim": 1.0,
+      "local_planner_hz_sim": 2.0
+    },
+    "stale": false
+  },
+  {
+    "run_id": "train01",
+    "phase": "train",
+    "passed": true,
+    "controllers": {
+      "scout_motor_fl_controller": "running",
+      "scout_motor_fr_controller": "running",
+      "scout_motor_rl_controller": "running",
+      "scout_motor_rr_controller": "running",
+      "scout_state_controller": "running"
+    },
+    "topic_rates": {
+      "velodyne_hz_sim": 10.0,
+      "plane_hz_sim": 5.0,
+      "informative_graph_hz_sim": 1.0,
+      "local_planner_hz_sim": 5.0
+    },
+    "stale": false
+  },
+  {
+    "run_id": "train02",
+    "phase": "train",
+    "passed": true,
+    "controllers": {
+      "scout_motor_fl_controller": "running",
+      "scout_motor_fr_controller": "running",
+      "scout_motor_rl_controller": "running",
+      "scout_motor_rr_controller": "running",
+      "scout_state_controller": "running"
+    },
+    "topic_rates": {
+      "velodyne_hz_sim": 10.0,
+      "plane_hz_sim": 6.0,
+      "informative_graph_hz_sim": 1.0,
+      "local_planner_hz_sim": 6.0
+    },
+    "stale": false
+  },
+  {
+    "run_id": "train03",
+    "phase": "train",
+    "passed": true,
+    "controllers": {
+      "scout_motor_fl_controller": "running",
+      "scout_motor_fr_controller": "running",
+      "scout_motor_rl_controller": "running",
+      "scout_motor_rr_controller": "running",
+      "scout_state_controller": "running"
+    },
+    "topic_rates": {
+      "velodyne_hz_sim": 10.0,
+      "plane_hz_sim": 5.0,
+      "informative_graph_hz_sim": 500.00000001182343,
+      "local_planner_hz_sim": 4.0
+    },
+    "stale": false
+  },
+  {
+    "run_id": "train04",
+    "phase": "train",
+    "passed": true,
+    "controllers": {
+      "scout_motor_fl_controller": "running",
+      "scout_motor_fr_controller": "running",
+      "scout_motor_rl_controller": "running",
+      "scout_motor_rr_controller": "running",
+      "scout_state_controller": "running"
+    },
+    "topic_rates": {
+      "velodyne_hz_sim": 10.010010010009774,
+      "plane_hz_sim": 7.0,
+      "informative_graph_hz_sim": 1.0010010010009773,
+      "local_planner_hz_sim": 7.0
+    },
+    "stale": false
+  },
+  {
+    "run_id": "train05",
+    "phase": "train",
+    "passed": true,
+    "controllers": {
+      "scout_motor_fl_controller": "running",
+      "scout_motor_fr_controller": "running",
+      "scout_motor_rl_controller": "running",
+      "scout_motor_rr_controller": "running",
+      "scout_state_controller": "running"
+    },
+    "topic_rates": {
+      "velodyne_hz_sim": 11.0,
+      "plane_hz_sim": 7.0,
+      "informative_graph_hz_sim": 2.0,
+      "local_planner_hz_sim": 6.0
+    },
+    "stale": false
+  },
+  {
+    "run_id": "train06",
+    "phase": "train",
+    "passed": true,
+    "controllers": {
+      "scout_motor_fl_controller": "running",
+      "scout_motor_fr_controller": "running",
+      "scout_motor_rl_controller": "running",
+      "scout_motor_rr_controller": "running",
+      "scout_state_controller": "running"
+    },
+    "topic_rates": {
+      "velodyne_hz_sim": 10.0,
+      "plane_hz_sim": 5.0,
+      "informative_graph_hz_sim": 2.0,
+      "local_planner_hz_sim": 2.9732408325073902
+    },
+    "stale": false
+  },
+  {
+    "run_id": "train07",
+    "phase": "train",
+    "passed": true,
+    "controllers": {
+      "scout_motor_fl_controller": "running",
+      "scout_motor_fr_controller": "running",
+      "scout_motor_rl_controller": "running",
+      "scout_motor_rr_controller": "running",
+      "scout_state_controller": "running"
+    },
+    "topic_rates": {
+      "velodyne_hz_sim": 10.0,
+      "plane_hz_sim": 6.0,
+      "informative_graph_hz_sim": 2.0,
+      "local_planner_hz_sim": 6.0
+    },
+    "stale": false
+  },
+  {
+    "run_id": "train08",
+    "phase": "train",
+    "passed": true,
+    "controllers": {
+      "scout_motor_fl_controller": "running",
+      "scout_motor_fr_controller": "running",
+      "scout_motor_rl_controller": "running",
+      "scout_motor_rr_controller": "running",
+      "scout_state_controller": "running"
+    },
+    "topic_rates": {
+      "velodyne_hz_sim": 10.010010010009774,
+      "plane_hz_sim": 6.0,
+      "informative_graph_hz_sim": 2.0,
+      "local_planner_hz_sim": 6.0
+    },
+    "stale": false
+  },
+  {
+    "run_id": "train09",
+    "phase": "train",
+    "passed": true,
+    "controllers": {
+      "scout_motor_fl_controller": "running",
+      "scout_motor_fr_controller": "running",
+      "scout_motor_rl_controller": "running",
+      "scout_motor_rr_controller": "running",
+      "scout_state_controller": "running"
+    },
+    "topic_rates": {
+      "velodyne_hz_sim": 10.010010010009774,
+      "plane_hz_sim": 6.0,
+      "informative_graph_hz_sim": 1.0010010010009773,
+      "local_planner_hz_sim": 7.0
+    },
+    "stale": false
+  },
+  {
+    "run_id": "train10",
+    "phase": "train",
+    "passed": true,
+    "controllers": {
+      "scout_motor_fl_controller": "running",
+      "scout_motor_fr_controller": "running",
+      "scout_motor_rl_controller": "running",
+      "scout_motor_rr_controller": "running",
+      "scout_state_controller": "running"
+    },
+    "topic_rates": {
+      "velodyne_hz_sim": 11.0,
+      "plane_hz_sim": 6.0,
+      "informative_graph_hz_sim": 2.0,
+      "local_planner_hz_sim": 6.0
+    },
+    "stale": false
+  },
+  {
+    "run_id": "train11",
+    "phase": "train",
+    "passed": true,
+    "controllers": {
+      "scout_motor_fl_controller": "running",
+      "scout_motor_fr_controller": "running",
+      "scout_motor_rl_controller": "running",
+      "scout_motor_rr_controller": "running",
+      "scout_state_controller": "running"
+    },
+    "topic_rates": {
+      "velodyne_hz_sim": 11.0,
+      "plane_hz_sim": 6.0,
+      "informative_graph_hz_sim": 1.0,
+      "local_planner_hz_sim": 6.0
+    },
+    "stale": false
+  },
+  {
+    "run_id": "train12",
+    "phase": "train",
+    "passed": true,
+    "controllers": {
+      "scout_motor_fl_controller": "running",
+      "scout_motor_fr_controller": "running",
+      "scout_motor_rl_controller": "running",
+      "scout_motor_rr_controller": "running",
+      "scout_state_controller": "running"
+    },
+    "topic_rates": {
+      "velodyne_hz_sim": 10.010010010009774,
+      "plane_hz_sim": 6.0,
+      "informative_graph_hz_sim": 2.0,
+      "local_planner_hz_sim": 6.0
+    },
+    "stale": false
+  },
+  {
+    "run_id": "train13",
+    "phase": "train",
+    "passed": true,
+    "controllers": {
+      "scout_motor_fl_controller": "running",
+      "scout_motor_fr_controller": "running",
+      "scout_motor_rl_controller": "running",
+      "scout_motor_rr_controller": "running",
+      "scout_state_controller": "running"
+    },
+    "topic_rates": {
+      "velodyne_hz_sim": 10.010010010012051,
+      "plane_hz_sim": 6.0,
+      "informative_graph_hz_sim": 2.0,
+      "local_planner_hz_sim": 6.0
+    },
+    "stale": false
+  },
+  {
+    "run_id": "train14",
+    "phase": "train",
+    "passed": true,
+    "controllers": {
+      "scout_motor_fl_controller": "running",
+      "scout_motor_fr_controller": "running",
+      "scout_motor_rl_controller": "running",
+      "scout_motor_rr_controller": "running",
+      "scout_state_controller": "running"
+    },
+    "topic_rates": {
+      "velodyne_hz_sim": 10.020040080159847,
+      "plane_hz_sim": 6.0,
+      "informative_graph_hz_sim": 2.0,
+      "local_planner_hz_sim": 6.0
+    },
+    "stale": false
+  },
+  {
+    "run_id": "train15",
+    "phase": "train",
+    "passed": true,
+    "controllers": {
+      "scout_motor_fl_controller": "running",
+      "scout_motor_fr_controller": "running",
+      "scout_motor_rl_controller": "running",
+      "scout_motor_rr_controller": "running",
+      "scout_state_controller": "running"
+    },
+    "topic_rates": {
+      "velodyne_hz_sim": 10.0,
+      "plane_hz_sim": 6.0,
+      "informative_graph_hz_sim": 2.0,
+      "local_planner_hz_sim": 6.0
+    },
+    "stale": false
+  }
+]

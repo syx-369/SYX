@@ -1,0 +1,46 @@
+{
+  "checkpoint_sha256": {
+    "after": "7f137508fd2464a083613b684422c40cabb9e212e6354b8445fef8ccdef16ae9",
+    "before": "5d672e48434d85b881b1a4b5e92726e6e8b3d38115ce5c6c90e96fa154b63ce3"
+  },
+  "dwell_node_sha256": "3d4fe7ee3227f9f9368057590d5959e3e048e069b06325ae0f0d3da3d78b7de7",
+  "failure_policy": "无候选、超时和无效回合均保留；不自动重试或覆盖",
+  "guard_code_sha256": "f0507f242816af301a3ac848bdc65bb45aa9732913845cb7057fce809be64e64",
+  "guard_hold_sim_s": 2.5,
+  "guard_node_sha256": "0ff5b4bd1ed20ef80df30c5a64f0d567d0bfb5061529821a74be99b2a5612bf5",
+  "initial_settle_sim_s": null,
+  "map_fusion": "cross",
+  "methods": [
+    "baseline",
+    "before",
+    "after",
+    "after_guard_hold"
+  ],
+  "qualification_only": true,
+  "reward_travel_per_m": 0.2,
+  "scope_note": "开发种子 7301/7311 不在本批。Scene 2 为专用 1.5 m 图和既有可视化目标资格任务；Scene 4 已用于 PPO 训练与守护开发。同 Gazebo 种子不保证首帧观测一致，本批不是盲测。",
+  "tasks": [
+    {
+      "name": "scene2",
+      "path": "/home/ni/SYX/LRAE/terrain_graph/config/known_goal_scene2_visual.yaml",
+      "seeds": [
+        7411,
+        7412,
+        7413
+      ],
+      "sha256": "b19e1dbee2be76a3c9f21506e907359dd3c2f348b33062f0fd4918adc5475d20"
+    },
+    {
+      "name": "scene4",
+      "path": "/home/ni/SYX/LRAE/terrain_graph/config/known_goal_scene4_v1.yaml",
+      "seeds": [
+        7401,
+        7402,
+        7403
+      ],
+      "sha256": "efae6f131771292b5d3b998c4fbff55831a28e01383e3de807523da7aa85a4a6"
+    }
+  ],
+  "training": false,
+  "version": "known_goal_v31_guard_hold_qualification_v1"
+}

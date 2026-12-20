@@ -1,0 +1,41 @@
+{
+  "checkpoint": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v21_qualification/scene1_seed4777/checkpoints/update_003.pt",
+  "checkpoint_sha256": "d2bff116b0c24dc6cb969f850dad9341b92bfc9baea4ab05c734034871f53253",
+  "consumed_episodes": [
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v21_qualification/scene1_seed4777/train/train001",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v21_qualification/scene1_seed4777/train/train002",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v21_qualification/scene1_seed4777/train/train003",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v21_qualification/scene1_seed4777/train/train004",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v21_qualification/scene1_seed4777/train/train005",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v21_qualification/scene1_seed4777/train/train006",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v21_qualification/scene1_seed4777/train/train007",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v21_qualification/scene1_seed4777/train/train008",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v21_qualification/scene1_seed4777/train/train009",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v21_qualification/scene1_seed4777/train/train010",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v21_qualification/scene1_seed4777/train/train011",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v21_qualification/scene1_seed4777/train/train012",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v21_qualification/scene1_seed4777/train/train013",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v21_qualification/scene1_seed4777/train/train014",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v21_qualification/scene1_seed4777/train/train015"
+  ],
+  "created_utc": "2026-09-23T13:04:55.702052+00:00",
+  "metrics": {
+    "advantage_mean": 0.27622103691101074,
+    "advantage_std": 9.11729621887207,
+    "approx_kl": 0.0370742104947567,
+    "clip_fraction": 0.24375,
+    "decision_transitions": 70,
+    "entropy": 0.871724324547597,
+    "explained_variance": 0.6828296902025393,
+    "grad_norm": 376.01850786209104,
+    "learning_rate": 0.0003,
+    "optimizer_updates": 116,
+    "path_encoder_parameter_delta_l2": 0.052365370094776154,
+    "policy_loss": 0.04854722551535815,
+    "rollout_return_mean": 53.679588317871094,
+    "rollout_updates": 3,
+    "total_loss": 20.498389373678947,
+    "transitions": 76,
+    "value_loss": 40.91711881570482
+  }
+}

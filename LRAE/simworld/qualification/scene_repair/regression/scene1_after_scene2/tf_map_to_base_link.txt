@@ -1,0 +1,44 @@
+Failure at 1734.396000000
+Exception thrown:"map" passed to lookupTransform argument target_frame does not exist. 
+The current list of frames is:
+Frame a_link exists with parent base_link.
+Frame inertial_link exists with parent base_link.
+Frame velodyne_base_link exists with parent base_link.
+Frame velodyne exists with parent velodyne_base_link.
+Frame front_left_wheel_link exists with parent base_link.
+Frame front_right_wheel_link exists with parent base_link.
+Frame rear_left_wheel_link exists with parent base_link.
+Frame rear_right_wheel_link exists with parent base_link.
+
+Failure at 1734.396000000
+Exception thrown:"map" passed to lookupTransform argument target_frame does not exist. 
+The current list of frames is:
+Frame a_link exists with parent base_link.
+Frame inertial_link exists with parent base_link.
+Frame velodyne_base_link exists with parent base_link.
+Frame velodyne exists with parent velodyne_base_link.
+Frame front_left_wheel_link exists with parent base_link.
+Frame front_right_wheel_link exists with parent base_link.
+Frame rear_left_wheel_link exists with parent base_link.
+Frame rear_right_wheel_link exists with parent base_link.
+
+At time 1735.309
+- Translation: [-0.001, -0.003, -0.300]
+- Rotation: in Quaternion [0.000, -0.000, 0.000, 1.000]
+            in RPY (radian) [0.000, -0.000, 0.000]
+            in RPY (degree) [0.000, -0.000, 0.027]
+At time 1736.310
+- Translation: [-0.001, -0.003, -0.300]
+- Rotation: in Quaternion [0.000, -0.000, 0.000, 1.000]
+            in RPY (radian) [0.000, -0.000, 0.001]
+            in RPY (degree) [0.000, -0.000, 0.033]
+At time 1737.309
+- Translation: [-0.002, -0.004, -0.300]
+- Rotation: in Quaternion [0.000, -0.000, 0.000, 1.000]
+            in RPY (radian) [0.000, -0.000, 0.001]
+            in RPY (degree) [0.000, -0.000, 0.038]
+At time 1738.309
+- Translation: [-0.002, -0.004, -0.300]
+- Rotation: in Quaternion [0.000, -0.000, 0.000, 1.000]
+            in RPY (radian) [0.000, -0.000, 0.001]
+            in RPY (degree) [0.000, -0.000, 0.044]

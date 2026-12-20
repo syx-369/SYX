@@ -1,0 +1,7 @@
+ros_timestamp,source,event_type,failure_class,counts_as_failure,target_id,reason
+1776.709,goal_cycle,TIMEOUT,TIMEOUT,True,5,execution timeout
+1820.509,goal_cycle,TIMEOUT,TIMEOUT,True,23,execution timeout
+1857.109,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,40,target disappeared
+1936.709,goal_cycle,TIMEOUT,TIMEOUT,True,84,execution timeout
+2009.609,goal_cycle,TIMEOUT,TIMEOUT,True,84,execution timeout
+2038.009,benchmark,TIME_LIMIT_ACTIVE_TARGET,TIME_LIMIT,False,222,固定时长结束；不计为取消或失败

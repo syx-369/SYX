@@ -1,0 +1,107 @@
+{
+  "audit": {
+    "checkpoint_update_count": 0,
+    "model_parameter_sha256": "f1d8d5f9b91b0de47fe681c10c2c47528a9337446e8a310d8cdeb255e1f01b64",
+    "optimizer_update_count": 0
+  },
+  "episode_config": {
+    "max_sim_time_s": 180.0,
+    "max_steps": 6,
+    "success_known_area_gain_m2": 150.0
+  },
+  "python": "3.8.20 (default, Oct  3 2024, 15:24:27) \n[GCC 11.2.0]",
+  "reward_config": {
+    "exploration_gain_scale_m2": 10.0,
+    "failure_penalty": 2.0,
+    "finish_bonus": 5.0,
+    "w_exploration": 1.0,
+    "w_terrain": 1.0,
+    "w_travel": 0.05
+  },
+  "ros_params": {
+    "checkpoint_path": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_qualification/scene1_seed4777/checkpoints/initial.pt",
+    "deterministic": false,
+    "episode": {
+      "max_sim_time_s": 180.0,
+      "max_steps": 6,
+      "success_known_area_gain_m2": 150.0
+    },
+    "episode_index": 1,
+    "network": {
+      "embedding_dim": 64,
+      "feedforward_dim": 128,
+      "num_heads": 4,
+      "num_layers": 3,
+      "path_cost_strength": 0.25,
+      "path_cost_weights": [
+        0.25,
+        2.0,
+        1.0,
+        0.5
+      ],
+      "path_hidden_dim": 32
+    },
+    "observation": {
+      "coordinate_scale": 20.0,
+      "max_nodes": 256,
+      "max_robot_node_distance": 3.0,
+      "max_target_terrain_risk": 0.8,
+      "min_frontier_utility": 0.1
+    },
+    "output_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_smoke/scene1/smoke01",
+    "path_planning": {
+      "planner": "terrain_astar",
+      "risk_constraint_max_edge_risk": 0.65,
+      "risk_constraint_max_unknown_ratio": 0.5,
+      "terrain_max_weight": 1.0,
+      "terrain_mean_weight": 2.0,
+      "unknown_weight": 0.5
+    },
+    "policy_mode": "terrain_graph_drl",
+    "ppo": {
+      "clip_coef": 0.2,
+      "entropy_coef": 0.01,
+      "gae_lambda": 0.95,
+      "gamma": 0.99,
+      "learning_rate": 0.0003,
+      "max_grad_norm": 1.0,
+      "minibatch_size": 8,
+      "minimum_decisions": 32,
+      "path_distance_scale": 40.0,
+      "path_integrated_risk_scale": 40.0,
+      "ppo_epochs": 4,
+      "rollout_size": 64,
+      "seed": 4777,
+      "use_terrain_features": true,
+      "value_coef": 0.5
+    },
+    "qualification": {
+      "max_episodes": 50,
+      "target_transitions": 400
+    },
+    "reward": {
+      "exploration_gain_scale_m2": 10.0,
+      "failure_penalty": 2.0,
+      "finish_bonus": 5.0,
+      "w_exploration": 1.0,
+      "w_terrain": 1.0,
+      "w_travel": 0.05
+    },
+    "reward_v21": {
+      "success_bonus": 5.0,
+      "success_bonus_semantics": "once_on_first_threshold_crossing",
+      "w_terrain": 1.0
+    },
+    "runtime": {
+      "candidate_wait_timeout_sim_s": 5.0,
+      "device": "cpu",
+      "initial_observation_settle_sim_s": 0.0,
+      "policy_rate_hz": 5.0,
+      "save_checkpoint_every_steps": 1
+    },
+    "seed": 4777,
+    "training": true
+  },
+  "torch": "2.1.0",
+  "training": true
+}

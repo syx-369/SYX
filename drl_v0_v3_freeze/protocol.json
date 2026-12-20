@@ -1,0 +1,18 @@
+{
+  "scene": 1,
+  "spawn": [
+    -14,
+    -14,
+    0.3
+  ],
+  "seed": 4777,
+  "max_steps": 4,
+  "max_sim_time": 120,
+  "success_known_area_gain": 150,
+  "random_episodes": 3,
+  "train_episodes": 12,
+  "eval_episodes": 3,
+  "settle_seconds": 2,
+  "checkpoint": "checkpoints/terrain_graph_drl_v0.pt",
+  "fresh_initialization": true
+}

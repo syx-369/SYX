@@ -1,0 +1,45 @@
+{
+  "buffer_decisions": 0,
+  "buffer_transitions": 0,
+  "checkpoint": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v31/formal_scene1_scene4_seed7200_stage1_20261012/checkpoints/latest.pt",
+  "completed_episodes": 23,
+  "current_episode": null,
+  "current_task_config": "/home/ni/SYX/LRAE/terrain_graph/config/known_goal_scene1_train_goal8_6_v1.yaml",
+  "episode_seed_rule": "base seed + episode index",
+  "finished_utc": "2026-10-12T17:23:11.830720+00:00",
+  "last_episode": {
+    "finish_reason": "GOAL_REACHED",
+    "name": "episode023",
+    "path_length_m": 40.18902968568399,
+    "success": true,
+    "transitions": 9
+  },
+  "last_update": {
+    "advantage_mean": -8.787220001220703,
+    "advantage_std": 33.49473571777344,
+    "approx_kl": 0.00022162621219952902,
+    "clip_fraction": 0.0,
+    "decision_transitions": 31,
+    "entropy": 1.7312589623034,
+    "explained_variance": 0.029991053455148964,
+    "final_categorical_kl": 0.0029700090848313924,
+    "grad_norm": 9.880348523457846,
+    "learning_rate": 0.0001,
+    "optimizer_updates": 28,
+    "policy_loss": -0.2700127685287346,
+    "rollout_return_mean": -9.945423126220703,
+    "rollout_updates": 9,
+    "total_loss": 9.104092745731274,
+    "transitions": 33,
+    "value_loss": 469.57091119885445
+  },
+  "recovered_pending_episodes": [],
+  "rollout_updates": 9,
+  "started_utc": "2026-10-12T14:38:54.869505+00:00",
+  "status": "TARGET_REACHED",
+  "trained_decisions": 255,
+  "trained_transitions": 271,
+  "zero_transition_episodes": [
+    "episode006"
+  ]
+}

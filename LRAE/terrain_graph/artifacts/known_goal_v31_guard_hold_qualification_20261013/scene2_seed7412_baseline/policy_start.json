@@ -1,0 +1,18 @@
+{
+  "goal_dwell_hold_sim_s": 0.0,
+  "goal_radius_m": 1.5,
+  "goal_world_xy": [
+    -13.0,
+    -23.0
+  ],
+  "max_sim_time_s": 500.0,
+  "max_subgoal_decisions": 80,
+  "spawn_world_xy": [
+    -27.0,
+    -27.0
+  ],
+  "training": false,
+  "uses_old_ppo_checkpoint": false,
+  "version": "Known-Goal-Frontier-v0",
+  "world_truth_used_for_action_selection": false
+}

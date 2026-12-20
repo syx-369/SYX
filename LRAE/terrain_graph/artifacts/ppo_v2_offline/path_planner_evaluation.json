@@ -1,0 +1,64 @@
+{
+  "comparison": {
+    "astar_chose_different_path": true,
+    "astar_distance_change_m": 1.0,
+    "astar_integrated_risk_change": -1.5
+  },
+  "planners": {
+    "distance_dijkstra": {
+      "frontier_utility": 0.9,
+      "node_id": 4,
+      "node_index": 4,
+      "path_distance": 2.0,
+      "path_integrated_risk": 1.8,
+      "path_max_risk": 0.9,
+      "path_mean_risk": 0.9,
+      "path_node_ids": [
+        0,
+        1,
+        4
+      ],
+      "terrain_risk": 0.1,
+      "x": 2,
+      "y": 0
+    },
+    "risk_constrained": {
+      "frontier_utility": 0.9,
+      "node_id": 4,
+      "node_index": 4,
+      "path_distance": 3.0,
+      "path_integrated_risk": 0.30000000000000004,
+      "path_max_risk": 0.1,
+      "path_mean_risk": 0.10000000000000002,
+      "path_node_ids": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "terrain_risk": 0.1,
+      "x": 2,
+      "y": 0
+    },
+    "terrain_astar": {
+      "frontier_utility": 0.9,
+      "node_id": 4,
+      "node_index": 4,
+      "path_distance": 3.0,
+      "path_integrated_risk": 0.30000000000000004,
+      "path_max_risk": 0.1,
+      "path_mean_risk": 0.10000000000000002,
+      "path_node_ids": [
+        0,
+        2,
+        3,
+        4
+      ],
+      "terrain_risk": 0.1,
+      "x": 2,
+      "y": 0
+    }
+  },
+  "scope": "deterministic_synthetic_audit_graph",
+  "warning": "该结果验证算法实现，不代表 Gazebo 真实场景收益。"
+}

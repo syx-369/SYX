@@ -1,0 +1,67 @@
+scene: 2
+world: /home/ni/SYX/LRAE/simworld/worlds/map_scene_2.world
+world_size_bytes: 35925
+inline_models: 20
+includes: 0
+model_roots:
+  - simworld: /home/ni/SYX/LRAE/simworld/models
+  - supplementary: /home/ni/SYX/lrae_ws/supplementary_models
+  - osrf: /home/ni/SYX/lrae_ws/osrf_models
+  - gazebo-share: /usr/share/gazebo-11
+
+instances:
+  name=map_yewai type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_1 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_4 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_1_0 type=inline-model uri=- duplicate=False
+  name=grey_wall_1 type=inline-model uri=- duplicate=False
+  name=oak_tree_0 type=inline-model uri=- duplicate=False
+  name=oak_tree_1 type=inline-model uri=- duplicate=False
+  name=pine_tree type=inline-model uri=- duplicate=False
+  name=pine_tree_0 type=inline-model uri=- duplicate=False
+  name=brick_wall_lshaped_1 type=inline-model uri=- duplicate=False
+  name=brick_wall_lshaped_1_0 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_5_0 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_7_0 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_6_1 type=inline-model uri=- duplicate=False
+  name=brick_wall_lshaped_1_1 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_7_5 type=inline-model uri=- duplicate=False
+  name=suv_0 type=inline-model uri=- duplicate=False
+  name=suv_1 type=inline-model uri=- duplicate=False
+  name=pine_tree_1 type=inline-model uri=- duplicate=False
+  name=pine_tree_1_clone type=inline-model uri=- duplicate=False
+
+assets:
+  uri=model://brick_wall_hole_1/brick_wall_hole_1.dae | resolved=/home/ni/SYX/lrae_ws/supplementary_models/brick_wall_hole_1/brick_wall_hole_1.dae | exists=True | source=supplementary | size=10537 | instances=brick_wall_hole_1|brick_wall_hole_1_0 | duplicate_instance=False
+  uri=model://brick_wall_hole_4/brick_wall_hole_4.dae | resolved=/home/ni/SYX/lrae_ws/supplementary_models/brick_wall_hole_4/brick_wall_hole_4.dae | exists=True | source=supplementary | size=10741 | instances=brick_wall_hole_4 | duplicate_instance=False
+  uri=model://brick_wall_hole_5/brick_wall_hole_5.dae | resolved=/home/ni/SYX/lrae_ws/supplementary_models/brick_wall_hole_5/brick_wall_hole_5.dae | exists=True | source=supplementary | size=10806 | instances=brick_wall_hole_5_0 | duplicate_instance=False
+  uri=model://brick_wall_hole_6/brick_wall_hole_6.dae | resolved=/home/ni/SYX/lrae_ws/supplementary_models/brick_wall_hole_6/brick_wall_hole_6.dae | exists=True | source=supplementary | size=10591 | instances=brick_wall_hole_6_1 | duplicate_instance=False
+  uri=model://brick_wall_hole_7/brick_wall_hole_7.dae | resolved=/home/ni/SYX/lrae_ws/supplementary_models/brick_wall_hole_7/brick_wall_hole_7.dae | exists=True | source=supplementary | size=10581 | instances=brick_wall_hole_7_0|brick_wall_hole_7_5 | duplicate_instance=False
+  uri=model://brick_wall_lshaped_1/brick_wall_lshaped_1.dae | resolved=/home/ni/SYX/lrae_ws/supplementary_models/brick_wall_lshaped_1/brick_wall_lshaped_1.dae | exists=True | source=supplementary | size=9782 | instances=brick_wall_lshaped_1|brick_wall_lshaped_1_0|brick_wall_lshaped_1_1 | duplicate_instance=False
+  uri=model://grey_wall/materials/scripts | resolved=/home/ni/SYX/lrae_ws/osrf_models/grey_wall/materials/scripts | exists=True | source=osrf | size=- | instances=grey_wall_1 | duplicate_instance=False
+  uri=model://grey_wall/materials/textures | resolved=/home/ni/SYX/lrae_ws/osrf_models/grey_wall/materials/textures | exists=True | source=osrf | size=- | instances=grey_wall_1 | duplicate_instance=False
+  uri=model://map_xingxing/materials/scripts/map.material | resolved=/home/ni/SYX/LRAE/simworld/models/map_xingxing/materials/scripts/map.material | exists=True | source=simworld | size=171 | instances=map_yewai | duplicate_instance=False
+  uri=model://map_xingxing/materials/textures/texture.jpg | resolved=/home/ni/SYX/LRAE/simworld/models/map_xingxing/materials/textures/texture.jpg | exists=True | source=simworld | size=317486 | instances=map_yewai | duplicate_instance=False
+  uri=model://map_xingxing/meshes/map_xingxing.dae | resolved=/home/ni/SYX/LRAE/simworld/models/map_xingxing/meshes/map_xingxing.dae | exists=True | source=simworld | size=2857329 | instances=map_yewai | duplicate_instance=False
+  uri=model://oak_tree/materials/scripts/ | resolved=/home/ni/SYX/lrae_ws/osrf_models/oak_tree/materials/scripts | exists=True | source=osrf | size=- | instances=oak_tree_0|oak_tree_1 | duplicate_instance=False
+  uri=model://oak_tree/materials/textures/ | resolved=/home/ni/SYX/lrae_ws/osrf_models/oak_tree/materials/textures | exists=True | source=osrf | size=- | instances=oak_tree_0|oak_tree_1 | duplicate_instance=False
+  uri=model://oak_tree/meshes/oak_tree.dae | resolved=/home/ni/SYX/lrae_ws/osrf_models/oak_tree/meshes/oak_tree.dae | exists=True | source=osrf | size=123413 | instances=oak_tree_0|oak_tree_1 | duplicate_instance=False
+  uri=model://pine_tree/materials/scripts/ | resolved=/home/ni/SYX/lrae_ws/osrf_models/pine_tree/materials/scripts | exists=True | source=osrf | size=- | instances=pine_tree|pine_tree_0|pine_tree_1|pine_tree_1_clone | duplicate_instance=False
+  uri=model://pine_tree/materials/textures/ | resolved=/home/ni/SYX/lrae_ws/osrf_models/pine_tree/materials/textures | exists=True | source=osrf | size=- | instances=pine_tree|pine_tree_0|pine_tree_1|pine_tree_1_clone | duplicate_instance=False
+  uri=model://pine_tree/meshes/pine_tree.dae | resolved=/home/ni/SYX/lrae_ws/osrf_models/pine_tree/meshes/pine_tree.dae | exists=True | source=osrf | size=90918 | instances=pine_tree|pine_tree_0|pine_tree_1|pine_tree_1_clone | duplicate_instance=False
+  uri=model://suv/meshes/suv.obj | resolved=/home/ni/SYX/lrae_ws/osrf_models/suv/meshes/suv.obj | exists=True | source=osrf | size=146513 | instances=suv_0|suv_1 | duplicate_instance=False
+
+link_child_name_conflicts:
+  model=brick_wall_hole_1 link=brick_wall_hole_1 name=brick_wall_hole_1 types=visual+collision
+  model=brick_wall_hole_4 link=brick_wall_hole_4 name=brick_wall_hole_4 types=visual+collision
+  model=brick_wall_hole_1_0 link=brick_wall_hole_1 name=brick_wall_hole_1 types=visual+collision
+  model=brick_wall_lshaped_1 link=brick_wall_lshaped_1 name=brick_wall_lshaped_1 types=visual+collision
+  model=brick_wall_lshaped_1_0 link=brick_wall_lshaped_1 name=brick_wall_lshaped_1 types=visual+collision
+  model=brick_wall_hole_5_0 link=brick_wall_hole_5 name=brick_wall_hole_5 types=visual+collision
+  model=brick_wall_hole_7_0 link=brick_wall_hole_7 name=brick_wall_hole_7 types=visual+collision
+  model=brick_wall_hole_6_1 link=brick_wall_hole_6 name=brick_wall_hole_6 types=visual+collision
+  model=brick_wall_lshaped_1_1 link=brick_wall_lshaped_1 name=brick_wall_lshaped_1 types=visual+collision
+  model=brick_wall_hole_7_5 link=brick_wall_hole_7 name=brick_wall_hole_7 types=visual+collision
+
+plugins:
+  none

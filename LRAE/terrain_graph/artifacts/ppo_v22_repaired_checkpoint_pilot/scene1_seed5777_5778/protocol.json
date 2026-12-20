@@ -1,0 +1,41 @@
+{
+  "checkpoint_sha256": {
+    "update_003": "084c78db045af5e3f7ec37aff6e572fcbfaa54b5e4e5f693b29657d0aac27caa",
+    "update_006": "0d3259fd7444a3744a7bec614f38371730deb6138c13671b739200a07e64ca57"
+  },
+  "closed_launch": "ppo_closed_loop_v22_long_horizon.launch",
+  "deterministic": true,
+  "max_sim_time_s": 850.0,
+  "max_steps": 100,
+  "run_order": [
+    [
+      5777,
+      "update_003"
+    ],
+    [
+      5777,
+      "update_006"
+    ],
+    [
+      5778,
+      "update_006"
+    ],
+    [
+      5778,
+      "update_003"
+    ]
+  ],
+  "scene": 1,
+  "scope": "checkpoint诊断，不是论文正式结果",
+  "seeds": [
+    5777,
+    5778
+  ],
+  "spawn": [
+    -14.0,
+    -14.0,
+    0.3
+  ],
+  "training": false,
+  "version": "PPO-v2.2-repaired-checkpoint-pilot-v1"
+}

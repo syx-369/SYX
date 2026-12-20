@@ -1,0 +1,2 @@
+target_sequence,target_id,selected_time,accepted_time,finished_time,target_x,target_y,initial_score,initial_frontier_utility,initial_path_distance,initial_path_risk,result,actual_travel_distance,execution_duration,cancel_reason
+1,7,4287.539,4287.555,4289.555,2.0,-2.0,0.6092724204063416,0.9347826242446899,2.0,0.051020409911870956,CANCELLED,0.42002196052951957,2.0,greedy target became invalid

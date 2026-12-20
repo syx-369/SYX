@@ -1,0 +1,18 @@
+{
+  "base_seed": 8301,
+  "checkpoint": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_qualification/scene1_seed4777_attempt2/checkpoints/latest.pt",
+  "checkpoint_sha256": "59436632415b2fa6cdae9abaf09bdbfbe3ee92f5108e36cf94e0066adbcf3e4f",
+  "episodes": 20,
+  "initial_observation_settle_sim_s": 10.0,
+  "max_sim_time_s": 60.0,
+  "max_steps": 1,
+  "pass_rule": "通过率>=90%，无瞬时local planner无路径失败，运行证据完整，Action Mask违规为0",
+  "scene": 1,
+  "spawn": [
+    -14.0,
+    -14.0,
+    0.3
+  ],
+  "started_utc": "2026-09-24T15:42:40.640894+00:00",
+  "version": "Terrain-Graph-PPO-v2.2-coldstart-qualification-v1"
+}

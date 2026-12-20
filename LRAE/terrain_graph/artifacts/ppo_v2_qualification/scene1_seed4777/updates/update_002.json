@@ -1,0 +1,37 @@
+{
+  "checkpoint": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v2_qualification/scene1_seed4777/checkpoints/update_002.pt",
+  "checkpoint_sha256": "707630534f3b5c10dbf1793817028420713e868b5ecaab48e91f89e6852582ed",
+  "consumed_episodes": [
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v2_qualification/scene1_seed4777/train/train001",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v2_qualification/scene1_seed4777/train/train002",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v2_qualification/scene1_seed4777/train/train003",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v2_qualification/scene1_seed4777/train/train004",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v2_qualification/scene1_seed4777/train/train005",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v2_qualification/scene1_seed4777/train/train006",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v2_qualification/scene1_seed4777/train/train007",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v2_qualification/scene1_seed4777/train/train008",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v2_qualification/scene1_seed4777/train/train009",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v2_qualification/scene1_seed4777/train/train010",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v2_qualification/scene1_seed4777/train/train011"
+  ],
+  "created_utc": "2026-09-22T17:06:46.472310+00:00",
+  "metrics": {
+    "advantage_mean": 4.4202375411987305,
+    "advantage_std": 6.492067813873291,
+    "approx_kl": 0.02976726945489645,
+    "clip_fraction": 0.284375,
+    "decision_transitions": 70,
+    "entropy": 1.5384611734509235,
+    "explained_variance": 0.8550054729660845,
+    "grad_norm": 1611.6246629714965,
+    "learning_rate": 0.0003,
+    "optimizer_updates": 76,
+    "path_encoder_parameter_delta_l2": 0.0838167816400528,
+    "policy_loss": 0.00028898299788124857,
+    "rollout_return_mean": 472.9356384277344,
+    "rollout_updates": 2,
+    "total_loss": 13.267808953975328,
+    "transitions": 76,
+    "value_loss": 26.56580903401482
+  }
+}

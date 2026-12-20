@@ -1,0 +1,41 @@
+{
+  "buffer_decisions": 0,
+  "buffer_transitions": 0,
+  "checkpoint": "/home/ni/SYX/LRAE/terrain_graph/artifacts/known_goal_ppo_v1/scene1_qualification_rosfix/checkpoints/latest.pt",
+  "completed_episodes": 4,
+  "current_episode": null,
+  "episode_seed_rule": "base seed + episode index",
+  "finished_utc": "2026-10-09T16:10:20.287488+00:00",
+  "last_episode": {
+    "finish_reason": "TIME_LIMIT",
+    "name": "episode004",
+    "path_length_m": 175.846630339711,
+    "success": false,
+    "transitions": 19
+  },
+  "last_update": {
+    "advantage_mean": -14.402040481567383,
+    "advantage_std": 8.975698471069336,
+    "approx_kl": 0.003794919380119869,
+    "clip_fraction": 0.04017857142857143,
+    "decision_transitions": 37,
+    "entropy": 3.125102969578334,
+    "explained_variance": 0.00708811564166667,
+    "grad_norm": 134.72919998168945,
+    "learning_rate": 0.0003,
+    "optimizer_updates": 40,
+    "path_encoder_parameter_delta_l2": 0.036244381219148636,
+    "policy_loss": -0.011109838408758933,
+    "rollout_return_mean": -19.30043601989746,
+    "rollout_updates": 2,
+    "total_loss": 45.670805298902884,
+    "transitions": 39,
+    "value_loss": 91.42633277910728
+  },
+  "recovered_pending_episodes": [],
+  "rollout_updates": 2,
+  "started_utc": "2026-10-09T14:59:28.377552+00:00",
+  "status": "TARGET_REACHED",
+  "trained_decisions": 75,
+  "trained_transitions": 79
+}

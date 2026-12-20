@@ -1,0 +1,66 @@
+{
+  "baseline_name": "Greedy-Terrain-v1",
+  "declared_start_pose_xyz": [
+    0.0,
+    0.0,
+    0.5
+  ],
+  "error": "RuntimeError('等待仿真前端超时；缺失 topic: []')",
+  "finished_utc": "2026-09-19T06:57:21.748143+00:00",
+  "fixed_duration_requested_sim_s": 20.0,
+  "git_commit": "ada92d26c17492f704a9d409b38b7d53e5d11f28",
+  "git_worktree_status_at_start": [
+    "?? GREEDY_CLOSED_LOOP_EXPLORATION.md",
+    "?? GREEDY_EXPLORATION_TARGET_SELECTION.md",
+    "?? LRAE_FITPLANE_FIX_REGRESSION.md",
+    "?? LRAE_TERRAIN_FRONTEND_QUALIFICATION.md",
+    "?? TERRAIN_GRAPH_BASELINE.md",
+    "?? TERRAIN_INFORMATIVE_GRAPH.md",
+    "?? qualification/",
+    "?? terrain_graph/"
+  ],
+  "launch_commands": {
+    "closed_loop": [
+      "roslaunch",
+      "terrain_graph",
+      "greedy_closed_loop.launch",
+      "enable_execution:=true",
+      "rviz:=false",
+      "goal_cycles_csv:=/home/ni/SYX/LRAE/terrain_graph/artifacts/benchmark/smoke/scene4/run01/goal_cycles_raw.csv",
+      "runtime_csv:=/home/ni/SYX/LRAE/terrain_graph/artifacts/benchmark/smoke/scene4/run01/runtime_raw.csv",
+      "terrain_metrics_csv:=/home/ni/SYX/LRAE/terrain_graph/artifacts/benchmark/smoke/scene4/run01/terrain_graph_runtime.csv",
+      "informative_metrics_csv:=/home/ni/SYX/LRAE/terrain_graph/artifacts/benchmark/smoke/scene4/run01/informative_runtime.csv",
+      "greedy_metrics_csv:=/home/ni/SYX/LRAE/terrain_graph/artifacts/benchmark/smoke/scene4/run01/greedy_runtime.csv",
+      "ranking_jsonl:=/home/ni/SYX/LRAE/terrain_graph/artifacts/benchmark/smoke/scene4/run01/candidate_rankings.jsonl"
+    ],
+    "simulation": [
+      "roslaunch",
+      "terrain_graph",
+      "benchmark_scene.launch",
+      "scene_id:=4",
+      "spawn_x:=0.0",
+      "spawn_y:=0.0",
+      "spawn_z:=0.5"
+    ]
+  },
+  "manifest_sha256": "67419089cac38c10620ae633b15c65310f5602d213f6fa02a699f7b9eaf38fc2",
+  "manifest_version": 1,
+  "mode": "smoke",
+  "process_shutdown": [
+    {
+      "already_exited": false,
+      "name": "simulation",
+      "pid": 92012,
+      "returncode": 0,
+      "signal": "SIGINT"
+    }
+  ],
+  "random_seed": null,
+  "random_seed_supported": false,
+  "run_id": "run01",
+  "scene_id": 4,
+  "started_utc": "2026-09-19T06:53:15.785080+00:00",
+  "status": "INVALID",
+  "termination_reason": "INFRASTRUCTURE_ERROR",
+  "world_name": "scene_4"
+}

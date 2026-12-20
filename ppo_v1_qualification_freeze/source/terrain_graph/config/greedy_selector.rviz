@@ -1,0 +1,66 @@
+Panels:
+  - Class: rviz/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Global Options:
+    Fixed Frame: map
+    Background Color: 48; 48; 48
+  Displays:
+    - Class: rviz/Grid
+      Name: Metric grid
+      Enabled: true
+      Cell Size: 1
+      Plane Cell Count: 50
+    - Class: rviz/Map
+      Name: LRAE terrain risk
+      Enabled: true
+      Topic: /plane_OccMap
+      Alpha: 0.65
+      Color Scheme: map
+      Draw Behind: true
+    - Class: rviz/MarkerArray
+      Name: Execution-safe graph
+      Enabled: true
+      Marker Topic: /terrain_graph/execution_edges
+      Queue Size: 2
+    - Class: rviz/MarkerArray
+      Name: Informative nodes
+      Enabled: true
+      Marker Topic: /terrain_graph/informative_nodes
+      Queue Size: 2
+    - Class: rviz/MarkerArray
+      Name: Frontier cells
+      Enabled: true
+      Marker Topic: /terrain_graph/frontiers
+      Queue Size: 2
+    - Class: rviz/MarkerArray
+      Name: Visited nodes
+      Enabled: true
+      Marker Topic: /terrain_graph/visited_nodes
+      Queue Size: 2
+    - Class: rviz/Marker
+      Name: Selected target
+      Enabled: true
+      Marker Topic: /terrain_graph/greedy_target_marker
+      Queue Size: 2
+    - Class: rviz/Marker
+      Name: Current graph node
+      Enabled: true
+      Marker Topic: /terrain_graph/greedy_current_node
+      Queue Size: 2
+    - Class: rviz/Marker
+      Name: Dijkstra graph path
+      Enabled: true
+      Marker Topic: /terrain_graph/greedy_path
+      Queue Size: 2
+  Views:
+    Current:
+      Class: rviz/TopDownOrtho
+      Angle: 0
+      Scale: 22
+      X: 8
+      Y: 8
+Window Geometry:
+  Width: 1400
+  Height: 900

@@ -1,0 +1,2 @@
+target_sequence,target_id,selected_time,accepted_time,finished_time,target_x,target_y,initial_score,initial_frontier_utility,initial_path_distance,initial_path_risk,result,actual_travel_distance,execution_duration,cancel_reason,target_reassociation_count,last_reassociation_distance_m
+1,5,1745.063,1745.141,1749.241,0.0,2.0,1.0,1.0,0,0.0,REACHED,0.8763673264360722,4.099999999999909,goal tolerance reached,0,-1.0

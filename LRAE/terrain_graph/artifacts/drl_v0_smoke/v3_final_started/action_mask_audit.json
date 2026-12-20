@@ -1,0 +1,22 @@
+{
+  "checks": 2,
+  "violations": 0,
+  "actions": [
+    {
+      "phase": "smoke",
+      "run_id": "v3_final_started",
+      "step": 1,
+      "valid": true,
+      "random_uniform": null,
+      "argmax": null
+    },
+    {
+      "phase": "smoke",
+      "run_id": "v3_final_started",
+      "step": 2,
+      "valid": true,
+      "random_uniform": null,
+      "argmax": null
+    }
+  ]
+}

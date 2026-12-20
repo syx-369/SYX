@@ -1,0 +1,122 @@
+{
+  "baseline_name": "Greedy-Terrain-v1",
+  "benchmark_end_ros_s": 2037.6,
+  "benchmark_end_runtime_row": {
+    "active_target_id": "40",
+    "cmd_angular_z": "1.570796251296997",
+    "cmd_linear_x": "0.0",
+    "fitplane_cpu": "8.8",
+    "frontier_cells": "1935",
+    "frontier_clusters": "22",
+    "gazebo_rtf": "0.7947912080167754",
+    "greedy_hz_sim": "1.0",
+    "informative_graph_hz_sim": "1.0",
+    "known_area_m2": "285.4800226879124",
+    "known_cells": "3172",
+    "local_planner_hz_sim": "4.0",
+    "plane_hz_sim": "4.0",
+    "registered_hz_sim": "3.0",
+    "ros_timestamp": "2037.6",
+    "sensor_conversion_cpu": "102.6",
+    "state": "EXECUTING",
+    "state_reason": "target locked and executing",
+    "target_sequence": "5",
+    "travelled_distance_m": "4.743874640236048",
+    "velodyne_hz_sim": "10.0",
+    "visited_nodes": "3",
+    "wall_timestamp": "1789807796.5427737"
+  },
+  "benchmark_end_wall_unix_s": 1789807796.5427737,
+  "benchmark_start_ros_s": 1736.6,
+  "benchmark_start_runtime_row": {
+    "active_target_id": "-1",
+    "cmd_angular_z": "0.0",
+    "cmd_linear_x": "0.0",
+    "fitplane_cpu": "7.6",
+    "frontier_cells": "84",
+    "frontier_clusters": "9",
+    "gazebo_rtf": "0.7578257545210673",
+    "greedy_hz_sim": "2.0",
+    "informative_graph_hz_sim": "2.0",
+    "known_area_m2": "27.90000221729283",
+    "known_cells": "310",
+    "local_planner_hz_sim": "3.0",
+    "plane_hz_sim": "5.0",
+    "registered_hz_sim": "5.0",
+    "ros_timestamp": "1736.6",
+    "sensor_conversion_cpu": "13.7",
+    "state": "WAITING_FOR_VALID_TARGET",
+    "state_reason": "greedy target invalid",
+    "target_sequence": "1",
+    "travelled_distance_m": "0.023370917066996615",
+    "velodyne_hz_sim": "10.0",
+    "visited_nodes": "1",
+    "wall_timestamp": "1789807411.6266067"
+  },
+  "benchmark_start_wall_unix_s": 1789807411.6266067,
+  "declared_start_pose_xyz": [
+    -14.0,
+    -14.0,
+    0.3
+  ],
+  "finished_utc": "2026-09-19T08:50:14.098371+00:00",
+  "fixed_duration_requested_sim_s": 300.0,
+  "git_commit": "04569da0a7c4bfb15aa698a2a6d0755013aa42a2",
+  "git_worktree_status_at_start": [
+    " M terrain_graph/scripts/summarize_greedy_benchmark.py",
+    "?? terrain_graph/scripts/benchmark_env.sh",
+    "?? terrain_graph/scripts/run_cross_scene_benchmark.py",
+    "?? terrain_graph/scripts/sample_benchmark_resources.py"
+  ],
+  "launch_commands": {
+    "closed_loop": [
+      "roslaunch",
+      "terrain_graph",
+      "greedy_closed_loop.launch",
+      "enable_execution:=true",
+      "rviz:=false",
+      "goal_cycles_csv:=/home/ni/SYX/LRAE/terrain_graph/artifacts/cross_scene_benchmark/scene1/run01/goal_cycles_raw.csv",
+      "runtime_csv:=/home/ni/SYX/LRAE/terrain_graph/artifacts/cross_scene_benchmark/scene1/run01/runtime_raw.csv",
+      "terrain_metrics_csv:=/home/ni/SYX/LRAE/terrain_graph/artifacts/cross_scene_benchmark/scene1/run01/terrain_graph_runtime.csv",
+      "informative_metrics_csv:=/home/ni/SYX/LRAE/terrain_graph/artifacts/cross_scene_benchmark/scene1/run01/informative_runtime.csv",
+      "greedy_metrics_csv:=/home/ni/SYX/LRAE/terrain_graph/artifacts/cross_scene_benchmark/scene1/run01/greedy_runtime.csv",
+      "ranking_jsonl:=/home/ni/SYX/LRAE/terrain_graph/artifacts/cross_scene_benchmark/scene1/run01/candidate_rankings.jsonl"
+    ],
+    "simulation": [
+      "roslaunch",
+      "terrain_graph",
+      "benchmark_scene.launch",
+      "scene_id:=1",
+      "spawn_x:=-14.0",
+      "spawn_y:=-14.0",
+      "spawn_z:=0.3"
+    ]
+  },
+  "manifest_sha256": "67419089cac38c10620ae633b15c65310f5602d213f6fa02a699f7b9eaf38fc2",
+  "manifest_version": 1,
+  "mode": "full",
+  "process_shutdown": [
+    {
+      "already_exited": false,
+      "name": "closed_loop",
+      "pid": 323,
+      "returncode": 0,
+      "signal": "SIGINT"
+    },
+    {
+      "already_exited": false,
+      "name": "simulation",
+      "pid": 71,
+      "returncode": 0,
+      "signal": "SIGINT"
+    }
+  ],
+  "random_seed": null,
+  "random_seed_supported": false,
+  "run_id": "run01",
+  "scene_id": 1,
+  "started_utc": "2026-09-19T08:43:20.741543+00:00",
+  "status": "TIME_LIMIT",
+  "termination_reason": "TIME_LIMIT",
+  "world_name": "scene_1"
+}

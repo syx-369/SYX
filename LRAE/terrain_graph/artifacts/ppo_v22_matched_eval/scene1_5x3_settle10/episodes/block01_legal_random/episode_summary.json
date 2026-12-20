@@ -1,0 +1,32 @@
+{
+  "action_mask_checks": 1,
+  "action_mask_violations": 0,
+  "audit_end": null,
+  "audit_start": null,
+  "checkpoint_path": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_matched_eval/scene1_5x3_settle10/frozen_checkpoints/ppo_v22.pt",
+  "checkpoint_updates": 0,
+  "deterministic": false,
+  "episode_index": 1,
+  "episode_reward": -1.991074470080543,
+  "episode_sim_duration_s": 6.400000000000091,
+  "episode_steps": 1,
+  "error": null,
+  "exploration_ratio": 0.016200001287460353,
+  "failure_count": 1,
+  "finish_reason": "NO_CANDIDATE_TIMEOUT",
+  "known_area_end_m2": 24.21000192403797,
+  "known_area_gain_m2": 2.430000193119053,
+  "known_area_start_m2": 21.78000173091892,
+  "path_length_m": 0.005371874070109738,
+  "policy_mode": "random",
+  "seed": 4777,
+  "success": false,
+  "terminal": {
+    "no_candidate": true,
+    "success": false
+  },
+  "terrain_cost_risk_m": 6.157655891006613e-05,
+  "training": false,
+  "version": "Terrain-Graph-DRL-v0",
+  "wall_duration_s": 22.127169847488403
+}

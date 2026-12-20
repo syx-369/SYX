@@ -1,0 +1,109 @@
+{
+  "aggregate": {
+    "both_policies_entered_k_ge_2_blocks": {
+      "count": 0,
+      "descriptive_only": true,
+      "mean_deltas_ppo_minus_random": {
+        "known_area_gain_m2": null,
+        "path_length_m": null,
+        "reward": null,
+        "success": null,
+        "terrain_cost_risk_m": null
+      },
+      "reason": "独立 Gazebo 重启不保证逐状态相同；这里只用于检查同一时间块内两种策略都获得决策机会的描述性差值。"
+    },
+    "ppo": {
+      "candidate_distribution": {
+        "K=0": 0,
+        "K=1": 1,
+        "K=2": 0,
+        "K=3~5": 2,
+        "K>5": 13
+      },
+      "conditional_entered_k_ge_2": {
+        "episodes": 1,
+        "mean_known_area_gain_m2": 562.8600447320947,
+        "mean_path_length_m": 67.46517976692418,
+        "mean_reward": 144.55398703191773,
+        "mean_success": 1.0,
+        "mean_terrain_cost_risk_m": 13.657187256809937,
+        "std_known_area_gain_m2": 0.0,
+        "std_path_length_m": 0.0,
+        "std_reward": 0.0,
+        "std_success": 0.0,
+        "std_terrain_cost_risk_m": 0.0
+      },
+      "decision_transitions": 15,
+      "entered_k_ge_2_count": 1,
+      "entered_k_ge_2_rate": 1.0,
+      "prepolicy_k0_count": 0,
+      "prepolicy_k0_rate": 0.0,
+      "transitions": 16,
+      "unconditional": {
+        "episodes": 1,
+        "mean_known_area_gain_m2": 562.8600447320947,
+        "mean_path_length_m": 67.46517976692418,
+        "mean_reward": 144.55398703191773,
+        "mean_success": 1.0,
+        "mean_terrain_cost_risk_m": 13.657187256809937,
+        "std_known_area_gain_m2": 0.0,
+        "std_path_length_m": 0.0,
+        "std_reward": 0.0,
+        "std_success": 0.0,
+        "std_terrain_cost_risk_m": 0.0
+      }
+    },
+    "random": {
+      "candidate_distribution": {
+        "K=0": 1,
+        "K=1": 1,
+        "K=2": 0,
+        "K=3~5": 0,
+        "K>5": 0
+      },
+      "conditional_entered_k_ge_2": {
+        "episodes": 0,
+        "mean_known_area_gain_m2": null,
+        "mean_path_length_m": null,
+        "mean_reward": null,
+        "mean_success": null,
+        "mean_terrain_cost_risk_m": null,
+        "std_known_area_gain_m2": null,
+        "std_path_length_m": null,
+        "std_reward": null,
+        "std_success": null,
+        "std_terrain_cost_risk_m": null
+      },
+      "decision_transitions": 0,
+      "entered_k_ge_2_count": 0,
+      "entered_k_ge_2_rate": 0.0,
+      "prepolicy_k0_count": 0,
+      "prepolicy_k0_rate": 0.0,
+      "transitions": 1,
+      "unconditional": {
+        "episodes": 1,
+        "mean_known_area_gain_m2": 25.110001995563543,
+        "mean_path_length_m": 0.17060439951047235,
+        "mean_reward": -0.9966479282454843,
+        "mean_success": 0.0,
+        "mean_terrain_cost_risk_m": 0.033272597687847405,
+        "std_known_area_gain_m2": 0.0,
+        "std_path_length_m": 0.0,
+        "std_reward": 0.0,
+        "std_success": 0.0,
+        "std_terrain_cost_risk_m": 0.0
+      }
+    }
+  },
+  "checkpoint_frozen": {
+    "checkpoint_sha256": "4c104f914ac9582470a3184b8bfe3bab72220a37b4f0bd6dc623ccfb9fb87540",
+    "checkpoint_update_count": 852,
+    "model_parameter_sha256": "3a5509a1ec37cb1f80f449e971cd5903557373e0f211ead724a6f751728fe267",
+    "passed": true
+  },
+  "completed_utc": "2026-09-22T08:23:34.783547+00:00",
+  "expected_runs": 2,
+  "interpretation_guardrail": "只有在两组获得足够 K>=2 回合后才比较策略质量；K=0 率作为独立系统指标。",
+  "status": "COMPLETED",
+  "valid_runs": 2
+}

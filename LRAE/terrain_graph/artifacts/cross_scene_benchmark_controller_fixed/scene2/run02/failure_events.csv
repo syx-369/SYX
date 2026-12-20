@@ -1,0 +1,5 @@
+ros_timestamp,source,event_type,failure_class,counts_as_failure,target_id,reason
+5071.454,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,12,target disappeared
+5085.454,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,7,greedy target became invalid
+5131.454,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,7,target disappeared
+5147.473,benchmark,TIME_LIMIT_ACTIVE_TARGET,TIME_LIMIT,False,40,固定时长结束；不计为取消或失败

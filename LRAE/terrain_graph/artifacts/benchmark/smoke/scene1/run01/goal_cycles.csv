@@ -1,0 +1,3 @@
+target_sequence,target_id,selected_time,accepted_time,finished_time,target_x,target_y,initial_score,initial_frontier_utility,initial_path_distance,initial_path_risk,result,actual_travel_distance,execution_duration,cancel_reason,initial_target_terrain_risk,initial_path_max_risk,frontier_only_id_at_accept,distance_aware_id_at_accept,terrain_aware_instantaneous_id_at_accept
+1,5,1733.512,1733.516,1737.516,0.0,2.0,0.5681122541427612,0.987500011920929,0,0.0,REACHED,0.8920735569320755,4.0,goal tolerance reached,,,,,
+2,40,1738.521,1738.616,1755.116,4.0,4.0,0.7317395210266113,1.0,2.0,0.3204081654548645,REACHED,3.736496954050182,16.5,goal tolerance reached,0.5714285969734192,0.5714285969734192,40,40,40

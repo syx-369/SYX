@@ -1,0 +1,27 @@
+{
+  "audit_end": {
+    "checkpoint_update_count": 140,
+    "model_parameter_sha256": "f14f9e16418d6872ecc96df897eb8bc35a45356f113846790695e643795be646",
+    "optimizer_update_count": 140
+  },
+  "audit_start": {
+    "checkpoint_update_count": 140,
+    "model_parameter_sha256": "f14f9e16418d6872ecc96df897eb8bc35a45356f113846790695e643795be646",
+    "optimizer_update_count": 140
+  },
+  "candidate_distribution": {
+    "K=0": 0,
+    "K=1": 1,
+    "K=2": 0,
+    "K=3~5": 1,
+    "K>5": 7
+  },
+  "candidate_distribution_unit": "每次实际选点及每次无候选终止，不按 timer 重复计数",
+  "decision_transition_count": 8,
+  "horizon": {
+    "max_sim_time": 300.0,
+    "max_steps": 16
+  },
+  "success_early_stop": false,
+  "transitions": 9
+}

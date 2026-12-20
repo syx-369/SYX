@@ -1,0 +1,86 @@
+{
+  "audit": {
+    "checkpoint_update_count": 0,
+    "model_parameter_sha256": "3f8ccabc81646bd87411b8e1dc42c5db61a96733072db0c27e9829167f8547f3",
+    "optimizer_update_count": 0
+  },
+  "episode_config": {
+    "max_sim_time_s": 300.0,
+    "max_steps": 16,
+    "success_known_area_gain_m2": 150.0
+  },
+  "python": "3.8.20 (default, Oct  3 2024, 15:24:27) \n[GCC 11.2.0]",
+  "reward_config": {
+    "exploration_gain_scale_m2": 10.0,
+    "failure_penalty": 2.0,
+    "finish_bonus": 5.0,
+    "w_exploration": 1.0,
+    "w_terrain": 0.2,
+    "w_travel": 0.05
+  },
+  "ros_params": {
+    "checkpoint_path": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v1_qualification/scene1_seed4777/checkpoints/ppo.pt",
+    "deterministic": false,
+    "episode": {
+      "max_sim_time_s": 300.0,
+      "max_steps": 16,
+      "success_known_area_gain_m2": 150.0
+    },
+    "episode_index": 4,
+    "network": {
+      "embedding_dim": 64,
+      "feedforward_dim": 128,
+      "num_heads": 4,
+      "num_layers": 3
+    },
+    "observation": {
+      "coordinate_scale": 20.0,
+      "max_nodes": 256,
+      "max_robot_node_distance": 3.0,
+      "max_target_terrain_risk": 0.8,
+      "min_frontier_utility": 0.1
+    },
+    "output_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v1_qualification/scene1_seed4777/train/train04",
+    "policy_mode": "terrain_graph_drl",
+    "ppo": {
+      "clip_coef": 0.2,
+      "entropy_coef": 0.01,
+      "gae_lambda": 0.95,
+      "gamma": 0.99,
+      "learning_rate": 0.0003,
+      "max_grad_norm": 1.0,
+      "minibatch_size": 8,
+      "minimum_decisions": 32,
+      "ppo_epochs": 4,
+      "rollout_size": 64,
+      "seed": 4777,
+      "value_coef": 0.5
+    },
+    "qualification": {
+      "evaluation_episodes": 5,
+      "max_episodes": 80,
+      "minimum_decisions": 50,
+      "minimum_transitions": 128,
+      "random_episodes": 5
+    },
+    "reward": {
+      "exploration_gain_scale_m2": 10.0,
+      "failure_penalty": 2.0,
+      "finish_bonus": 5.0,
+      "w_exploration": 1.0,
+      "w_terrain": 0.2,
+      "w_travel": 0.05
+    },
+    "runtime": {
+      "candidate_wait_timeout_sim_s": 5.0,
+      "device": "cpu",
+      "initial_observation_settle_sim_s": 0.0,
+      "policy_rate_hz": 5.0,
+      "save_checkpoint_every_steps": 1
+    },
+    "seed": 4777,
+    "training": true
+  },
+  "torch": "2.1.0",
+  "training": true
+}

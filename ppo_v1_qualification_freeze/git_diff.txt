@@ -1,0 +1,24 @@
+diff --git a/terrain_graph/CMakeLists.txt b/terrain_graph/CMakeLists.txt
+index d249c2b..1e75b4c 100644
+--- a/terrain_graph/CMakeLists.txt
++++ b/terrain_graph/CMakeLists.txt
+@@ -21,6 +21,11 @@ catkin_install_python(PROGRAMS
+   scripts/informative_graph_node.py
+   scripts/greedy_selector_node.py
+   scripts/greedy_execution_manager_node.py
++  scripts/drl_policy_node.py
++  scripts/ppo_policy_node.py
++  scripts/run_ppo_episode.py
++  scripts/run_drl_episode.py
++  scripts/run_drl_overfit.py
+   scripts/analyze_greedy_run.py
+   scripts/analyze_closed_loop_run.py
+   scripts/capture_closed_loop_rviz.py
+@@ -41,4 +46,7 @@ if(CATKIN_ENABLE_TESTING)
+   catkin_add_nosetests(test/test_frontier.py)
+   catkin_add_nosetests(test/test_greedy_selector.py)
+   catkin_add_nosetests(test/test_execution_manager.py)
++  catkin_add_nosetests(test/test_drl_environment.py)
++  catkin_add_nosetests(test/test_drl_model.py)
++  catkin_add_nosetests(test/test_ppo_training.py)
+ endif()

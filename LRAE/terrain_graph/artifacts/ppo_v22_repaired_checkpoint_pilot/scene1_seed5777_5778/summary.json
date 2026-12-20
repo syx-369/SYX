@@ -1,0 +1,135 @@
+{
+  "checkpoint_frozen": true,
+  "completed_utc": "2026-09-28T07:01:40.142980+00:00",
+  "interpretation": "仅两个seed的冻结诊断，不能作为正式论文结论",
+  "means": {
+    "update_003": {
+      "area_m2": 981.5850780093685,
+      "area_per_path": 5.805604611430326,
+      "failures": 4,
+      "path_m": 169.02493073704446,
+      "reward": 48.682624377165695,
+      "risk_per_path": 0.19441361358409898
+    },
+    "update_006": {
+      "area_m2": 714.8700568127643,
+      "area_per_path": 4.375367848448647,
+      "failures": 6,
+      "path_m": 163.12724973841478,
+      "reward": 19.97578068945734,
+      "risk_per_path": 0.19901009778812961
+    }
+  },
+  "protocol": {
+    "checkpoint_sha256": {
+      "update_003": "084c78db045af5e3f7ec37aff6e572fcbfaa54b5e4e5f693b29657d0aac27caa",
+      "update_006": "0d3259fd7444a3744a7bec614f38371730deb6138c13671b739200a07e64ca57"
+    },
+    "closed_launch": "ppo_closed_loop_v22_long_horizon.launch",
+    "deterministic": true,
+    "max_sim_time_s": 850.0,
+    "max_steps": 100,
+    "run_order": [
+      [
+        5777,
+        "update_003"
+      ],
+      [
+        5777,
+        "update_006"
+      ],
+      [
+        5778,
+        "update_006"
+      ],
+      [
+        5778,
+        "update_003"
+      ]
+    ],
+    "scene": 1,
+    "scope": "checkpoint诊断，不是论文正式结果",
+    "seeds": [
+      5777,
+      5778
+    ],
+    "spawn": [
+      -14.0,
+      -14.0,
+      0.3
+    ],
+    "training": false,
+    "version": "PPO-v2.2-repaired-checkpoint-pilot-v1"
+  },
+  "rows": [
+    {
+      "area_m2": 942.6600749158873,
+      "area_per_path": 5.633986128332394,
+      "checkpoint": "update_003",
+      "decision_transitions": 21,
+      "failures": 2,
+      "finish_reason": "HORIZON",
+      "mask_violations": 0,
+      "path_m": 167.31671918313822,
+      "reached": 19,
+      "reward": 54.360768532549436,
+      "risk_per_path": 0.16649984224771747,
+      "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_checkpoint_pilot/scene1_seed5777_5778/episodes/seed5777_update_003",
+      "seed": 5777,
+      "success_is_known_area_proxy": true,
+      "transitions": 22
+    },
+    {
+      "area_m2": 787.2300625634206,
+      "area_per_path": 4.734732971601522,
+      "checkpoint": "update_006",
+      "decision_transitions": 15,
+      "failures": 4,
+      "finish_reason": "HORIZON",
+      "mask_violations": 0,
+      "path_m": 166.26704553037132,
+      "reached": 10,
+      "reward": 29.854303216342302,
+      "risk_per_path": 0.20052683316568085,
+      "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_checkpoint_pilot/scene1_seed5777_5778/episodes/seed5777_update_006",
+      "seed": 5777,
+      "success_is_known_area_proxy": true,
+      "transitions": 16
+    },
+    {
+      "area_m2": 642.5100510621081,
+      "area_per_path": 4.016002725295772,
+      "checkpoint": "update_006",
+      "decision_transitions": 20,
+      "failures": 8,
+      "finish_reason": "HORIZON",
+      "mask_violations": 0,
+      "path_m": 159.98745394645823,
+      "reached": 12,
+      "reward": 10.09725816257238,
+      "risk_per_path": 0.19749336241057838,
+      "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_checkpoint_pilot/scene1_seed5777_5778/episodes/seed5778_update_006",
+      "seed": 5778,
+      "success_is_known_area_proxy": true,
+      "transitions": 21
+    },
+    {
+      "area_m2": 1020.5100811028498,
+      "area_per_path": 5.9772230945282585,
+      "checkpoint": "update_003",
+      "decision_transitions": 27,
+      "failures": 6,
+      "finish_reason": "HORIZON",
+      "mask_violations": 0,
+      "path_m": 170.7331422909507,
+      "reached": 21,
+      "reward": 43.00448022178195,
+      "risk_per_path": 0.22232738492048046,
+      "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_checkpoint_pilot/scene1_seed5777_5778/episodes/seed5778_update_003",
+      "seed": 5778,
+      "success_is_known_area_proxy": true,
+      "transitions": 28
+    }
+  ],
+  "status": "COMPLETED"
+}

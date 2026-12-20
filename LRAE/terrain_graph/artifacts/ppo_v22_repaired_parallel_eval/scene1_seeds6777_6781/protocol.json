@@ -1,0 +1,120 @@
+{
+  "checkpoint_sha256": {
+    "ppo_v1": "4c104f914ac9582470a3184b8bfe3bab72220a37b4f0bd6dc623ccfb9fb87540",
+    "ppo_v22": "084c78db045af5e3f7ec37aff6e572fcbfaa54b5e4e5f693b29657d0aac27caa"
+  },
+  "evidence_scope": "新种子资格评估；非最终统计显著性结论",
+  "horizon": {
+    "candidate_wait_timeout_sim_s": 20.0,
+    "initial_settle_sim_s": 2.0,
+    "max_sim_time_s": 850.0,
+    "max_steps": 100,
+    "max_wall_time_s": 1500.0
+  },
+  "model_selection": "update_003 chosen from separate 2-seed pilot",
+  "reward_comparison": "v1 与 v2.2 reward 语义不同；只主比较共同物理指标",
+  "scene": 1,
+  "seeds": [
+    6777,
+    6778,
+    6779,
+    6780,
+    6781
+  ],
+  "spawn": [
+    -14.0,
+    -14.0,
+    0.3
+  ],
+  "tasks": [
+    {
+      "order": 1,
+      "policy": "ppo_v22",
+      "seed": 6777
+    },
+    {
+      "order": 2,
+      "policy": "ppo_v1",
+      "seed": 6777
+    },
+    {
+      "order": 3,
+      "policy": "legal_random",
+      "seed": 6777
+    },
+    {
+      "order": 1,
+      "policy": "ppo_v1",
+      "seed": 6778
+    },
+    {
+      "order": 2,
+      "policy": "legal_random",
+      "seed": 6778
+    },
+    {
+      "order": 3,
+      "policy": "ppo_v22",
+      "seed": 6778
+    },
+    {
+      "order": 1,
+      "policy": "legal_random",
+      "seed": 6779
+    },
+    {
+      "order": 2,
+      "policy": "ppo_v22",
+      "seed": 6779
+    },
+    {
+      "order": 3,
+      "policy": "ppo_v1",
+      "seed": 6779
+    },
+    {
+      "order": 1,
+      "policy": "ppo_v22",
+      "seed": 6780
+    },
+    {
+      "order": 2,
+      "policy": "ppo_v1",
+      "seed": 6780
+    },
+    {
+      "order": 3,
+      "policy": "legal_random",
+      "seed": 6780
+    },
+    {
+      "order": 1,
+      "policy": "ppo_v1",
+      "seed": 6781
+    },
+    {
+      "order": 2,
+      "policy": "legal_random",
+      "seed": 6781
+    },
+    {
+      "order": 3,
+      "policy": "ppo_v22",
+      "seed": 6781
+    }
+  ],
+  "training": false,
+  "v1_launch": "ppo_closed_loop_v1_repaired_long_horizon.launch",
+  "v22_launch": "ppo_closed_loop_v22_long_horizon.launch",
+  "version": "repaired-long-horizon-matched-parallel-v1",
+  "workers": [
+    [
+      11321,
+      11351
+    ],
+    [
+      11322,
+      11352
+    ]
+  ]
+}

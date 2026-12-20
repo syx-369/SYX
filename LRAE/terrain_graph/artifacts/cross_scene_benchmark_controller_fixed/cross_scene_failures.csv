@@ -1,0 +1,34 @@
+Scene,Run,ros_timestamp,source,event_type,failure_class,counts_as_failure,target_id,reason
+1,run01,1796.299,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,5,target disappeared
+1,run01,1798.299,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,10,greedy target became invalid
+1,run01,1808.299,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,10,target became visited
+1,run01,1811.299,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,40,target disappeared
+1,run01,2038.299,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,310,target disappeared
+1,run01,2038.299,benchmark,TIME_LIMIT_ACTIVE_TARGET,TIME_LIMIT,False,310,固定时长结束；不计为取消或失败
+1,run02,1785.399,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,5,greedy target became invalid
+1,run03,1740.373,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,5,target became visited
+2,run01,4932.233,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,5,target became visited
+2,run02,5071.454,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,12,target disappeared
+2,run02,5085.454,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,7,greedy target became invalid
+2,run02,5131.454,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,7,target disappeared
+2,run02,5147.473,benchmark,TIME_LIMIT_ACTIVE_TARGET,TIME_LIMIT,False,40,固定时长结束；不计为取消或失败
+2,run03,4937.355,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,5,target disappeared
+3,run01,4323.388,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,7,greedy target became invalid
+3,run01,4503.488,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,1507,target disappeared
+3,run01,4506.488,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,1854,target disappeared
+3,run01,4526.488,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,1977,target disappeared
+3,run01,4529.488,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,1852,target disappeared
+3,run01,4531.388,benchmark,TIME_LIMIT_ACTIVE_TARGET,TIME_LIMIT,False,2378,固定时长结束；不计为取消或失败
+4,run01,7028.149,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,5,greedy target became invalid
+4,run01,7031.149,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,10,target disappeared
+4,run01,7213.149,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,109,target disappeared
+4,run01,7242.149,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,140,target became visited
+4,run01,7249.149,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,107,target became visited
+4,run02,7028.349,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,5,greedy target became invalid
+4,run02,7030.349,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,10,target disappeared
+4,run02,7032.349,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,5,target disappeared
+4,run03,7166.292,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,822,target disappeared
+4,run03,7293.292,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,670,target disappeared
+4,run03,7298.292,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,670,target disappeared
+4,run03,7323.292,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,822,target disappeared
+4,run03,7329.292,benchmark,TIME_LIMIT_ACTIVE_TARGET,TIME_LIMIT,False,824,固定时长结束；不计为取消或失败

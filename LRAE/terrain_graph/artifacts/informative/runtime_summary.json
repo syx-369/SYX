@@ -1,0 +1,17 @@
+{
+  "updates": 178,
+  "wall_duration_s": 222.370038,
+  "ros_duration_s": 176.001,
+  "wall_update_hz": 0.795971,
+  "sim_update_hz": 1.005676,
+  "informative_graph_build_time_ms": {
+    "mean": 12.161984,
+    "min": 2.462569,
+    "max": 29.533941
+  },
+  "map_exact_match": "178/178",
+  "node_range": [4, 36],
+  "edge_range": [6, 172],
+  "frontier_cell_range": [114, 1578],
+  "frontier_cluster_range": [16, 52]
+}

@@ -1,0 +1,17 @@
+{
+  "error": null,
+  "first_arrival_from_first_pose_s": 223.6199999999999,
+  "first_arrival_sim_time_s": 1959.127,
+  "first_pose_sim_time_s": 1735.507,
+  "goal_dwell_sim_s": 2.0,
+  "goal_radius_m": 1.5,
+  "goal_world_xy": [
+    12.0,
+    12.0
+  ],
+  "last_goal_error_m": 0.8684027843724773,
+  "last_path_length_m": 43.41650960020957,
+  "last_pose_sim_time_s": 1961.887,
+  "pose_count": 11320,
+  "status": "REACHED"
+}

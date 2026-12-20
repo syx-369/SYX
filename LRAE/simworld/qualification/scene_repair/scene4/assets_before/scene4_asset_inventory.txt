@@ -1,0 +1,187 @@
+scene: 4
+world: /home/ni/SYX/LRAE/simworld/worlds/map_scene_4.world
+world_size_bytes: 383946
+inline_models: 153
+includes: 0
+model_roots:
+  - simworld: /home/ni/SYX/LRAE/simworld/models
+  - supplementary: /home/ni/SYX/lrae_ws/supplementary_models
+  - osrf: /home/ni/SYX/lrae_ws/osrf_models
+  - gazebo-share: /usr/share/gazebo-11
+
+instances:
+  name=ground_plane type=inline-model uri=- duplicate=False
+  name=grey_wall_long type=inline-model uri=- duplicate=False
+  name=grey_wall_long_0 type=inline-model uri=- duplicate=False
+  name=grey_wall_long_1 type=inline-model uri=- duplicate=False
+  name=ground_plane_0 type=inline-model uri=- duplicate=False
+  name=ground_plane_1 type=inline-model uri=- duplicate=False
+  name=ground_plane_2 type=inline-model uri=- duplicate=False
+  name=grew_wall_long_vertial_0_clone type=inline-model uri=- duplicate=False
+  name=grey_wall_long_term type=inline-model uri=- duplicate=False
+  name=grey_wall_long_2_clone type=inline-model uri=- duplicate=False
+  name=grey_wall_long_2_clone_0 type=inline-model uri=- duplicate=False
+  name=grey_wall_long_term_clone_0 type=inline-model uri=- duplicate=False
+  name=grew_wall_long_vertial_1_clone_clone_1_clone type=inline-model uri=- duplicate=False
+  name=grew_wall_long_vertial_1_clone_clone_1_clone_0 type=inline-model uri=- duplicate=False
+  name=grew_wall_long_vertial_1_clone_clone_1_clone_1 type=inline-model uri=- duplicate=False
+  name=grey_wall_long_term_clone_0_clone type=inline-model uri=- duplicate=False
+  name=grey_wall_long_term_clone_0_clone_0 type=inline-model uri=- duplicate=False
+  name=grey_wall_12m_vertial_2_clone_clone_0 type=inline-model uri=- duplicate=False
+  name=grey_wall_12m_vertial_2_clone_clone_1 type=inline-model uri=- duplicate=False
+  name=grey_wall_12m_vertial_2_clone_clone_2 type=inline-model uri=- duplicate=False
+  name=grey_wall_0_clone_clone_clone type=inline-model uri=- duplicate=False
+  name=grey_wall_0_clone_clone_clone_3 type=inline-model uri=- duplicate=False
+  name=grey_wall_0_clone_clone_clone_4 type=inline-model uri=- duplicate=False
+  name=grey_wall_0_clone_clone_clone_4_clone type=inline-model uri=- duplicate=False
+  name=grey_wall_0_clone_clone_clone_4_clone_0 type=inline-model uri=- duplicate=False
+  name=grey_wall_12m_vertial_1_clone_0_clone type=inline-model uri=- duplicate=False
+  name=grey_wall_12m_vertial_1_clone_0_clone_0_clone type=inline-model uri=- duplicate=False
+  name=grey_wall_12m_vertial_1_clone_0_clone_0_clone_1 type=inline-model uri=- duplicate=False
+  name=grey_wall_0_clone_clone_clone_2_clone type=inline-model uri=- duplicate=False
+  name=grey_wall_12m_vertial_2_clone_clone_1_clone type=inline-model uri=- duplicate=False
+  name=grey_wall_12m_vertial_2_clone_clone_1_clone_0 type=inline-model uri=- duplicate=False
+  name=grey_wall_12m_vertial_2_clone_clone_1_clone_1 type=inline-model uri=- duplicate=False
+  name=grey_wall_12m_vertial_2_clone_clone_1_clone_2 type=inline-model uri=- duplicate=False
+  name=grey_wall_12m_vertial_2_clone_clone_1_clone_3 type=inline-model uri=- duplicate=False
+  name=grey_wall_0_clone_clone_clone_4_clone_1 type=inline-model uri=- duplicate=False
+  name=grey_wall_0_clone_clone_clone_4_clone_2 type=inline-model uri=- duplicate=False
+  name=grey_wall_0_clone_clone_clone_4_clone_3 type=inline-model uri=- duplicate=False
+  name=grey_wall_0_clone_clone_clone_4_clone_4 type=inline-model uri=- duplicate=False
+  name=grey_wall_0_clone_clone_clone_2_clone_0_clone_1_clone_0_clone type=inline-model uri=- duplicate=False
+  name=unit_box_clone_clone_0 type=inline-model uri=- duplicate=False
+  name=unit_box_clone_clone_1 type=inline-model uri=- duplicate=False
+  name=unit_box_clone_clone_2 type=inline-model uri=- duplicate=False
+  name=unit_box_clone_clone_3 type=inline-model uri=- duplicate=False
+  name=unit_box_clone_clone_5 type=inline-model uri=- duplicate=False
+  name=unit_box_clone_clone_6 type=inline-model uri=- duplicate=False
+  name=unit_box_clone_clone_7 type=inline-model uri=- duplicate=False
+  name=unit_box_clone_clone_8 type=inline-model uri=- duplicate=False
+  name=unit_box_clone_clone_10 type=inline-model uri=- duplicate=False
+  name=unit_box_clone_clone_12 type=inline-model uri=- duplicate=False
+  name=unit_box_clone_clone_13 type=inline-model uri=- duplicate=False
+  name=unit_box_clone_clone_15 type=inline-model uri=- duplicate=False
+  name=unit_box_clone_clone_16 type=inline-model uri=- duplicate=False
+  name=unit_box_clone_clone_17 type=inline-model uri=- duplicate=False
+  name=unit_box_clone_clone_18 type=inline-model uri=- duplicate=False
+  name=unit_box_clone_clone_19 type=inline-model uri=- duplicate=False
+  name=unit_box_clone_clone_21 type=inline-model uri=- duplicate=False
+  name=unit_box_clone_clone_22 type=inline-model uri=- duplicate=False
+  name=unit_box_clone_clone_24 type=inline-model uri=- duplicate=False
+  name=unit_box_clone_clone_25 type=inline-model uri=- duplicate=False
+  name=unit_box_clone_clone_27 type=inline-model uri=- duplicate=False
+  name=unit_box_clone_clone_28 type=inline-model uri=- duplicate=False
+  name=suv type=inline-model uri=- duplicate=False
+  name=suv_0 type=inline-model uri=- duplicate=False
+  name=person_standing type=inline-model uri=- duplicate=False
+  name=person_walking type=inline-model uri=- duplicate=False
+  name=person_walking_0 type=inline-model uri=- duplicate=False
+  name=grey_wall_long_2_clone_1 type=inline-model uri=- duplicate=False
+  name=grew_wall_long_vertial_clone type=inline-model uri=- duplicate=False
+  name=grew_wall_long_vertial_clone_0 type=inline-model uri=- duplicate=False
+  name=grey_wall_long_clone type=inline-model uri=- duplicate=False
+  name=grey_wall_long_term_clone_0_clone_clone type=inline-model uri=- duplicate=False
+  name=bus type=inline-model uri=- duplicate=False
+  name=grey_wall_0_clone_clone_clone_5_clone_0_clone type=inline-model uri=- duplicate=False
+  name=grey_wall_0_clone_clone_clone_5_clone_0_clone_0 type=inline-model uri=- duplicate=False
+  name=grey_wall_12m_vertial_1_clone_0_clone_1_clone type=inline-model uri=- duplicate=False
+  name=grey_wall_0_clone_clone_clone_4_clone_4_clone type=inline-model uri=- duplicate=False
+  name=grey_wall_0_clone_clone_clone_4_clone_4_clone_0 type=inline-model uri=- duplicate=False
+  name=grey_wall_0_clone_clone_clone_4_clone_4_clone_1 type=inline-model uri=- duplicate=False
+  name=grey_wall_12m_vertial_1_clone_0_clone_0_clone_1_clone type=inline-model uri=- duplicate=False
+  name=grey_wall_0_clone_clone_clone_4_clone_0_clone type=inline-model uri=- duplicate=False
+  name=grey_wall_0_clone_clone_clone_4_clone_0_clone_0 type=inline-model uri=- duplicate=False
+  name=grey_wall_12m_vertial_2_clone_clone_2_clone type=inline-model uri=- duplicate=False
+  name=grey_wall_12m_vertial_2_clone_clone_2_clone_0 type=inline-model uri=- duplicate=False
+  name=grey_wall_0_clone_clone_clone_4_clone_2_clone type=inline-model uri=- duplicate=False
+  name=grey_wall_0_clone_clone_clone_4_clone_3_clone type=inline-model uri=- duplicate=False
+  name=grey_wall_long_term_clone_2 type=inline-model uri=- duplicate=False
+  name=grey_wall_long_term_clone_0_clone_1 type=inline-model uri=- duplicate=False
+  name=grey_wall_12m_vertial_1_clone_0_clone_0_clone_clone type=inline-model uri=- duplicate=False
+  name=bus_clone type=inline-model uri=- duplicate=False
+  name=grey_wall_12m_vertial_1_clone_0_clone_0_clone_clone_clone_0 type=inline-model uri=- duplicate=False
+  name=grey_wall_12m_vertial_1_clone_0_clone_0_clone_clone_clone_clone type=inline-model uri=- duplicate=False
+  name=grey_wall_0_clone_clone_clone_4_clone_0_clone_clone type=inline-model uri=- duplicate=False
+  name=grey_wall_0_clone_clone_clone_4_clone_0_clone_clone_0 type=inline-model uri=- duplicate=False
+  name=grey_wall_0_clone_clone_clone_4_clone_0_clone_clone_1 type=inline-model uri=- duplicate=False
+  name=grey_wall_0_clone_clone_clone_4_clone_0_clone_clone_2 type=inline-model uri=- duplicate=False
+  name=grey_wall_0_clone_clone_clone_4_clone_0_clone_clone_3 type=inline-model uri=- duplicate=False
+  name=grey_wall_0_clone_clone_clone_4_clone_0_clone_clone_4 type=inline-model uri=- duplicate=False
+  name=suv_0_clone type=inline-model uri=- duplicate=False
+  name=suv_0_clone_0 type=inline-model uri=- duplicate=False
+  name=grey_wall_long_term_clone_clone type=inline-model uri=- duplicate=False
+  name=grey_wall_long_term_clone_1_clone type=inline-model uri=- duplicate=False
+  name=grey_wall_12m_vertial_2_clone_clone_0_clone type=inline-model uri=- duplicate=False
+  name=grey_wall_12m_vertial_2_clone_clone_0_clone_0 type=inline-model uri=- duplicate=False
+  name=grey_wall_12m_vertial_2_clone_clone_2_clone_clone type=inline-model uri=- duplicate=False
+  name=grey_wall_12m_vertial_2_clone_clone_2_clone_clone_0 type=inline-model uri=- duplicate=False
+  name=grey_wall_12m_vertial_2_clone_clone_2_clone_clone_1 type=inline-model uri=- duplicate=False
+  name=grey_wall_12m_vertial_2_clone_clone_2_clone_clone_2 type=inline-model uri=- duplicate=False
+  name=grey_wall_12m_vertial_2_clone_clone_2_clone_clone_3 type=inline-model uri=- duplicate=False
+  name=grey_wall_12m_vertial_2_clone_clone_2_clone_clone_4 type=inline-model uri=- duplicate=False
+  name=grey_wall_0_clone_clone_clone_2_clone_0_clone type=inline-model uri=- duplicate=False
+  name=grey_wall_0_clone_clone_clone_2_clone_0_clone_0 type=inline-model uri=- duplicate=False
+  name=grey_wall_0_clone_clone_clone_2_clone_0_clone_1 type=inline-model uri=- duplicate=False
+  name=grey_wall_0_clone_clone_clone_2_clone_0_clone_2 type=inline-model uri=- duplicate=False
+  name=unit_box_clone_clone_6_clone type=inline-model uri=- duplicate=False
+  name=unit_box_clone_clone_6_clone_0 type=inline-model uri=- duplicate=False
+  name=unit_box_clone_clone_6_clone_1 type=inline-model uri=- duplicate=False
+  name=unit_box_clone_clone_6_clone_2 type=inline-model uri=- duplicate=False
+  name=unit_box_clone_clone_6_clone_3 type=inline-model uri=- duplicate=False
+  name=unit_box_clone_clone_6_clone_4 type=inline-model uri=- duplicate=False
+  name=oak_tree_clone_clone type=inline-model uri=- duplicate=False
+  name=oak_tree_clone_clone_0 type=inline-model uri=- duplicate=False
+  name=oak_tree_clone_clone_1 type=inline-model uri=- duplicate=False
+  name=oak_tree_clone_clone_2 type=inline-model uri=- duplicate=False
+  name=oak_tree_clone_clone_3 type=inline-model uri=- duplicate=False
+  name=gazebo_clone type=inline-model uri=- duplicate=False
+  name=gazebo_clone_clone type=inline-model uri=- duplicate=False
+  name=grey_wall_0_clone_clone_clone_2_clone_0_clone_3_clone type=inline-model uri=- duplicate=False
+  name=pine_tree_clone_10_clone type=inline-model uri=- duplicate=False
+  name=pine_tree_clone_10_clone_0 type=inline-model uri=- duplicate=False
+  name=pine_tree_clone_10_clone_1 type=inline-model uri=- duplicate=False
+  name=pine_tree_clone_10_clone_2 type=inline-model uri=- duplicate=False
+  name=pine_tree_clone_10_clone_3 type=inline-model uri=- duplicate=False
+  name=pine_tree_clone_10_clone_4 type=inline-model uri=- duplicate=False
+  name=pine_tree_clone_10_clone_5 type=inline-model uri=- duplicate=False
+  name=pine_tree_clone_10_clone_6 type=inline-model uri=- duplicate=False
+  name=pine_tree_clone_10_clone_7 type=inline-model uri=- duplicate=False
+  name=pine_tree_clone_10_clone_8 type=inline-model uri=- duplicate=False
+  name=pine_tree_clone_10_clone_9 type=inline-model uri=- duplicate=False
+  name=pine_tree_clone_10_clone_10 type=inline-model uri=- duplicate=False
+  name=pine_tree_clone_10_clone_11 type=inline-model uri=- duplicate=False
+  name=pine_tree_clone_10_clone_12 type=inline-model uri=- duplicate=False
+  name=pine_tree_clone_10_clone_13 type=inline-model uri=- duplicate=False
+  name=pine_tree_clone_10_clone_14 type=inline-model uri=- duplicate=False
+  name=pine_tree_clone_10_clone_15 type=inline-model uri=- duplicate=False
+  name=pine_tree_clone_10_clone_2_clone type=inline-model uri=- duplicate=False
+  name=pine_tree_clone_10_clone_2_clone_0 type=inline-model uri=- duplicate=False
+  name=pine_tree_clone_10_clone_2_clone_1 type=inline-model uri=- duplicate=False
+  name=pine_tree_clone_10_clone_2_clone_2 type=inline-model uri=- duplicate=False
+  name=pine_tree_clone_10_clone_2_clone_3 type=inline-model uri=- duplicate=False
+  name=pine_tree_clone_10_clone_2_clone_4 type=inline-model uri=- duplicate=False
+  name=pine_tree_clone_10_clone_2_clone_5 type=inline-model uri=- duplicate=False
+  name=pine_tree_clone_10_clone_2_clone_6 type=inline-model uri=- duplicate=False
+  name=pine_tree_clone_10_clone_2_clone_7 type=inline-model uri=- duplicate=False
+
+assets:
+  uri=file://media/materials/scripts/gazebo.material | resolved=/usr/share/gazebo-11/media/materials/scripts/gazebo.material | exists=True | source=gazebo-share | size=24124 | instances=ground_plane|ground_plane_0|ground_plane_1|ground_plane_2|unit_box_clone_clone_0|unit_box_clone_clone_1|unit_box_clone_clone_10|unit_box_clone_clone_12|unit_box_clone_clone_13|unit_box_clone_clone_15|unit_box_clone_clone_16|unit_box_clone_clone_17|unit_box_clone_clone_18|unit_box_clone_clone_19|unit_box_clone_clone_2|unit_box_clone_clone_21|unit_box_clone_clone_22|unit_box_clone_clone_24|unit_box_clone_clone_25|unit_box_clone_clone_27|unit_box_clone_clone_28|unit_box_clone_clone_3|unit_box_clone_clone_5|unit_box_clone_clone_6|unit_box_clone_clone_6_clone|unit_box_clone_clone_6_clone_0|unit_box_clone_clone_6_clone_1|unit_box_clone_clone_6_clone_2|unit_box_clone_clone_6_clone_3|unit_box_clone_clone_6_clone_4|unit_box_clone_clone_7|unit_box_clone_clone_8 | duplicate_instance=False
+  uri=model://bus/meshes/bus.obj | resolved=- | exists=False | source=missing | size=- | instances=bus|bus_clone | duplicate_instance=False
+  uri=model://gazebo/meshes/gazebo.dae | resolved=- | exists=False | source=missing | size=- | instances=gazebo_clone|gazebo_clone_clone | duplicate_instance=False
+  uri=model://grey_wall/materials/scripts | resolved=/home/ni/SYX/lrae_ws/osrf_models/grey_wall/materials/scripts | exists=True | source=osrf | size=- | instances=grew_wall_long_vertial_0_clone|grew_wall_long_vertial_1_clone_clone_1_clone|grew_wall_long_vertial_1_clone_clone_1_clone_0|grew_wall_long_vertial_1_clone_clone_1_clone_1|grew_wall_long_vertial_clone|grew_wall_long_vertial_clone_0|grey_wall_0_clone_clone_clone|grey_wall_0_clone_clone_clone_2_clone|grey_wall_0_clone_clone_clone_2_clone_0_clone|grey_wall_0_clone_clone_clone_2_clone_0_clone_0|grey_wall_0_clone_clone_clone_2_clone_0_clone_1|grey_wall_0_clone_clone_clone_2_clone_0_clone_1_clone_0_clone|grey_wall_0_clone_clone_clone_2_clone_0_clone_2|grey_wall_0_clone_clone_clone_2_clone_0_clone_3_clone|grey_wall_0_clone_clone_clone_3|grey_wall_0_clone_clone_clone_4|grey_wall_0_clone_clone_clone_4_clone|grey_wall_0_clone_clone_clone_4_clone_0|grey_wall_0_clone_clone_clone_4_clone_0_clone|grey_wall_0_clone_clone_clone_4_clone_0_clone_0|grey_wall_0_clone_clone_clone_4_clone_0_clone_clone|grey_wall_0_clone_clone_clone_4_clone_0_clone_clone_0|grey_wall_0_clone_clone_clone_4_clone_0_clone_clone_1|grey_wall_0_clone_clone_clone_4_clone_0_clone_clone_2|grey_wall_0_clone_clone_clone_4_clone_0_clone_clone_3|grey_wall_0_clone_clone_clone_4_clone_0_clone_clone_4|grey_wall_0_clone_clone_clone_4_clone_1|grey_wall_0_clone_clone_clone_4_clone_2|grey_wall_0_clone_clone_clone_4_clone_2_clone|grey_wall_0_clone_clone_clone_4_clone_3|grey_wall_0_clone_clone_clone_4_clone_3_clone|grey_wall_0_clone_clone_clone_4_clone_4|grey_wall_0_clone_clone_clone_4_clone_4_clone|grey_wall_0_clone_clone_clone_4_clone_4_clone_0|grey_wall_0_clone_clone_clone_4_clone_4_clone_1|grey_wall_0_clone_clone_clone_5_clone_0_clone|grey_wall_0_clone_clone_clone_5_clone_0_clone_0|grey_wall_12m_vertial_1_clone_0_clone|grey_wall_12m_vertial_1_clone_0_clone_0_clone|grey_wall_12m_vertial_1_clone_0_clone_0_clone_1|grey_wall_12m_vertial_1_clone_0_clone_0_clone_1_clone|grey_wall_12m_vertial_1_clone_0_clone_0_clone_clone|grey_wall_12m_vertial_1_clone_0_clone_0_clone_clone_clone_0|grey_wall_12m_vertial_1_clone_0_clone_0_clone_clone_clone_clone|grey_wall_12m_vertial_1_clone_0_clone_1_clone|grey_wall_12m_vertial_2_clone_clone_0|grey_wall_12m_vertial_2_clone_clone_0_clone|grey_wall_12m_vertial_2_clone_clone_0_clone_0|grey_wall_12m_vertial_2_clone_clone_1|grey_wall_12m_vertial_2_clone_clone_1_clone|grey_wall_12m_vertial_2_clone_clone_1_clone_0|grey_wall_12m_vertial_2_clone_clone_1_clone_1|grey_wall_12m_vertial_2_clone_clone_1_clone_2|grey_wall_12m_vertial_2_clone_clone_1_clone_3|grey_wall_12m_vertial_2_clone_clone_2|grey_wall_12m_vertial_2_clone_clone_2_clone|grey_wall_12m_vertial_2_clone_clone_2_clone_0|grey_wall_12m_vertial_2_clone_clone_2_clone_clone|grey_wall_12m_vertial_2_clone_clone_2_clone_clone_0|grey_wall_12m_vertial_2_clone_clone_2_clone_clone_1|grey_wall_12m_vertial_2_clone_clone_2_clone_clone_2|grey_wall_12m_vertial_2_clone_clone_2_clone_clone_3|grey_wall_12m_vertial_2_clone_clone_2_clone_clone_4|grey_wall_long|grey_wall_long_0|grey_wall_long_1|grey_wall_long_2_clone|grey_wall_long_2_clone_0|grey_wall_long_2_clone_1|grey_wall_long_clone|grey_wall_long_term|grey_wall_long_term_clone_0|grey_wall_long_term_clone_0_clone|grey_wall_long_term_clone_0_clone_0|grey_wall_long_term_clone_0_clone_1|grey_wall_long_term_clone_0_clone_clone|grey_wall_long_term_clone_1_clone|grey_wall_long_term_clone_2|grey_wall_long_term_clone_clone | duplicate_instance=False
+  uri=model://grey_wall/materials/textures | resolved=/home/ni/SYX/lrae_ws/osrf_models/grey_wall/materials/textures | exists=True | source=osrf | size=- | instances=grew_wall_long_vertial_0_clone|grew_wall_long_vertial_1_clone_clone_1_clone|grew_wall_long_vertial_1_clone_clone_1_clone_0|grew_wall_long_vertial_1_clone_clone_1_clone_1|grew_wall_long_vertial_clone|grew_wall_long_vertial_clone_0|grey_wall_0_clone_clone_clone|grey_wall_0_clone_clone_clone_2_clone|grey_wall_0_clone_clone_clone_2_clone_0_clone|grey_wall_0_clone_clone_clone_2_clone_0_clone_0|grey_wall_0_clone_clone_clone_2_clone_0_clone_1|grey_wall_0_clone_clone_clone_2_clone_0_clone_1_clone_0_clone|grey_wall_0_clone_clone_clone_2_clone_0_clone_2|grey_wall_0_clone_clone_clone_2_clone_0_clone_3_clone|grey_wall_0_clone_clone_clone_3|grey_wall_0_clone_clone_clone_4|grey_wall_0_clone_clone_clone_4_clone|grey_wall_0_clone_clone_clone_4_clone_0|grey_wall_0_clone_clone_clone_4_clone_0_clone|grey_wall_0_clone_clone_clone_4_clone_0_clone_0|grey_wall_0_clone_clone_clone_4_clone_0_clone_clone|grey_wall_0_clone_clone_clone_4_clone_0_clone_clone_0|grey_wall_0_clone_clone_clone_4_clone_0_clone_clone_1|grey_wall_0_clone_clone_clone_4_clone_0_clone_clone_2|grey_wall_0_clone_clone_clone_4_clone_0_clone_clone_3|grey_wall_0_clone_clone_clone_4_clone_0_clone_clone_4|grey_wall_0_clone_clone_clone_4_clone_1|grey_wall_0_clone_clone_clone_4_clone_2|grey_wall_0_clone_clone_clone_4_clone_2_clone|grey_wall_0_clone_clone_clone_4_clone_3|grey_wall_0_clone_clone_clone_4_clone_3_clone|grey_wall_0_clone_clone_clone_4_clone_4|grey_wall_0_clone_clone_clone_4_clone_4_clone|grey_wall_0_clone_clone_clone_4_clone_4_clone_0|grey_wall_0_clone_clone_clone_4_clone_4_clone_1|grey_wall_0_clone_clone_clone_5_clone_0_clone|grey_wall_0_clone_clone_clone_5_clone_0_clone_0|grey_wall_12m_vertial_1_clone_0_clone|grey_wall_12m_vertial_1_clone_0_clone_0_clone|grey_wall_12m_vertial_1_clone_0_clone_0_clone_1|grey_wall_12m_vertial_1_clone_0_clone_0_clone_1_clone|grey_wall_12m_vertial_1_clone_0_clone_0_clone_clone|grey_wall_12m_vertial_1_clone_0_clone_0_clone_clone_clone_0|grey_wall_12m_vertial_1_clone_0_clone_0_clone_clone_clone_clone|grey_wall_12m_vertial_1_clone_0_clone_1_clone|grey_wall_12m_vertial_2_clone_clone_0|grey_wall_12m_vertial_2_clone_clone_0_clone|grey_wall_12m_vertial_2_clone_clone_0_clone_0|grey_wall_12m_vertial_2_clone_clone_1|grey_wall_12m_vertial_2_clone_clone_1_clone|grey_wall_12m_vertial_2_clone_clone_1_clone_0|grey_wall_12m_vertial_2_clone_clone_1_clone_1|grey_wall_12m_vertial_2_clone_clone_1_clone_2|grey_wall_12m_vertial_2_clone_clone_1_clone_3|grey_wall_12m_vertial_2_clone_clone_2|grey_wall_12m_vertial_2_clone_clone_2_clone|grey_wall_12m_vertial_2_clone_clone_2_clone_0|grey_wall_12m_vertial_2_clone_clone_2_clone_clone|grey_wall_12m_vertial_2_clone_clone_2_clone_clone_0|grey_wall_12m_vertial_2_clone_clone_2_clone_clone_1|grey_wall_12m_vertial_2_clone_clone_2_clone_clone_2|grey_wall_12m_vertial_2_clone_clone_2_clone_clone_3|grey_wall_12m_vertial_2_clone_clone_2_clone_clone_4|grey_wall_long|grey_wall_long_0|grey_wall_long_1|grey_wall_long_2_clone|grey_wall_long_2_clone_0|grey_wall_long_2_clone_1|grey_wall_long_clone|grey_wall_long_term|grey_wall_long_term_clone_0|grey_wall_long_term_clone_0_clone|grey_wall_long_term_clone_0_clone_0|grey_wall_long_term_clone_0_clone_1|grey_wall_long_term_clone_0_clone_clone|grey_wall_long_term_clone_1_clone|grey_wall_long_term_clone_2|grey_wall_long_term_clone_clone | duplicate_instance=False
+  uri=model://oak_tree/materials/scripts/ | resolved=/home/ni/SYX/lrae_ws/osrf_models/oak_tree/materials/scripts | exists=True | source=osrf | size=- | instances=oak_tree_clone_clone|oak_tree_clone_clone_0|oak_tree_clone_clone_1|oak_tree_clone_clone_2|oak_tree_clone_clone_3 | duplicate_instance=False
+  uri=model://oak_tree/materials/textures/ | resolved=/home/ni/SYX/lrae_ws/osrf_models/oak_tree/materials/textures | exists=True | source=osrf | size=- | instances=oak_tree_clone_clone|oak_tree_clone_clone_0|oak_tree_clone_clone_1|oak_tree_clone_clone_2|oak_tree_clone_clone_3 | duplicate_instance=False
+  uri=model://oak_tree/meshes/oak_tree.dae | resolved=/home/ni/SYX/lrae_ws/osrf_models/oak_tree/meshes/oak_tree.dae | exists=True | source=osrf | size=123413 | instances=oak_tree_clone_clone|oak_tree_clone_clone_0|oak_tree_clone_clone_1|oak_tree_clone_clone_2|oak_tree_clone_clone_3 | duplicate_instance=False
+  uri=model://person_standing/meshes/standing.dae | resolved=- | exists=False | source=missing | size=- | instances=person_standing | duplicate_instance=False
+  uri=model://person_walking/meshes/walking.dae | resolved=- | exists=False | source=missing | size=- | instances=person_walking|person_walking_0 | duplicate_instance=False
+  uri=model://pine_tree/materials/scripts/ | resolved=/home/ni/SYX/lrae_ws/osrf_models/pine_tree/materials/scripts | exists=True | source=osrf | size=- | instances=pine_tree_clone_10_clone|pine_tree_clone_10_clone_0|pine_tree_clone_10_clone_1|pine_tree_clone_10_clone_10|pine_tree_clone_10_clone_11|pine_tree_clone_10_clone_12|pine_tree_clone_10_clone_13|pine_tree_clone_10_clone_14|pine_tree_clone_10_clone_15|pine_tree_clone_10_clone_2|pine_tree_clone_10_clone_2_clone|pine_tree_clone_10_clone_2_clone_0|pine_tree_clone_10_clone_2_clone_1|pine_tree_clone_10_clone_2_clone_2|pine_tree_clone_10_clone_2_clone_3|pine_tree_clone_10_clone_2_clone_4|pine_tree_clone_10_clone_2_clone_5|pine_tree_clone_10_clone_2_clone_6|pine_tree_clone_10_clone_2_clone_7|pine_tree_clone_10_clone_3|pine_tree_clone_10_clone_4|pine_tree_clone_10_clone_5|pine_tree_clone_10_clone_6|pine_tree_clone_10_clone_7|pine_tree_clone_10_clone_8|pine_tree_clone_10_clone_9 | duplicate_instance=False
+  uri=model://pine_tree/materials/textures/ | resolved=/home/ni/SYX/lrae_ws/osrf_models/pine_tree/materials/textures | exists=True | source=osrf | size=- | instances=pine_tree_clone_10_clone|pine_tree_clone_10_clone_0|pine_tree_clone_10_clone_1|pine_tree_clone_10_clone_10|pine_tree_clone_10_clone_11|pine_tree_clone_10_clone_12|pine_tree_clone_10_clone_13|pine_tree_clone_10_clone_14|pine_tree_clone_10_clone_15|pine_tree_clone_10_clone_2|pine_tree_clone_10_clone_2_clone|pine_tree_clone_10_clone_2_clone_0|pine_tree_clone_10_clone_2_clone_1|pine_tree_clone_10_clone_2_clone_2|pine_tree_clone_10_clone_2_clone_3|pine_tree_clone_10_clone_2_clone_4|pine_tree_clone_10_clone_2_clone_5|pine_tree_clone_10_clone_2_clone_6|pine_tree_clone_10_clone_2_clone_7|pine_tree_clone_10_clone_3|pine_tree_clone_10_clone_4|pine_tree_clone_10_clone_5|pine_tree_clone_10_clone_6|pine_tree_clone_10_clone_7|pine_tree_clone_10_clone_8|pine_tree_clone_10_clone_9 | duplicate_instance=False
+  uri=model://pine_tree/meshes/pine_tree.dae | resolved=/home/ni/SYX/lrae_ws/osrf_models/pine_tree/meshes/pine_tree.dae | exists=True | source=osrf | size=90918 | instances=pine_tree_clone_10_clone|pine_tree_clone_10_clone_0|pine_tree_clone_10_clone_1|pine_tree_clone_10_clone_10|pine_tree_clone_10_clone_11|pine_tree_clone_10_clone_12|pine_tree_clone_10_clone_13|pine_tree_clone_10_clone_14|pine_tree_clone_10_clone_15|pine_tree_clone_10_clone_2|pine_tree_clone_10_clone_2_clone|pine_tree_clone_10_clone_2_clone_0|pine_tree_clone_10_clone_2_clone_1|pine_tree_clone_10_clone_2_clone_2|pine_tree_clone_10_clone_2_clone_3|pine_tree_clone_10_clone_2_clone_4|pine_tree_clone_10_clone_2_clone_5|pine_tree_clone_10_clone_2_clone_6|pine_tree_clone_10_clone_2_clone_7|pine_tree_clone_10_clone_3|pine_tree_clone_10_clone_4|pine_tree_clone_10_clone_5|pine_tree_clone_10_clone_6|pine_tree_clone_10_clone_7|pine_tree_clone_10_clone_8|pine_tree_clone_10_clone_9 | duplicate_instance=False
+  uri=model://suv/meshes/suv.obj | resolved=/home/ni/SYX/lrae_ws/osrf_models/suv/meshes/suv.obj | exists=True | source=osrf | size=146513 | instances=suv|suv_0|suv_0_clone|suv_0_clone_0 | duplicate_instance=False
+
+link_child_name_conflicts:
+  none
+
+plugins:
+  name=ros_interface_plugin filename=librotors_gazebo_ros_interface_plugin.so

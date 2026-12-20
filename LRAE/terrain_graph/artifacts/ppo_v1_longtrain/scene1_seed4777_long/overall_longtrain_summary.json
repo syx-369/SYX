@@ -1,0 +1,56 @@
+{
+  "final_checkpoint": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v1_longtrain/scene1_seed4777_long/checkpoints/final.pt",
+  "final_deterministic": {
+    "candidate_distribution": {
+      "K=0": 1,
+      "K=1": 5,
+      "K=2": 0,
+      "K=3~5": 2,
+      "K>5": 55
+    },
+    "decision_transitions": 57,
+    "episodes": 5,
+    "max_policy_bias": 0.6148608313666449,
+    "mean_entropy": 2.029409052378881,
+    "mean_known_area_gain": 383.9400305128104,
+    "mean_path_length": 44.272203966114226,
+    "mean_policy_bias": 0.2586065985467929,
+    "mean_reward": 105.07848991078758,
+    "mean_success_proxy": 0.8,
+    "mean_terrain_cost": 9.199739946586817,
+    "transitions": 62
+  },
+  "final_legal_random": {
+    "candidate_distribution": {
+      "K=0": 4,
+      "K=1": 2,
+      "K=2": 0,
+      "K=3~5": 2,
+      "K>5": 13
+    },
+    "decision_transitions": 15,
+    "episodes": 5,
+    "max_policy_bias": 0.0,
+    "mean_entropy": 1.4489289639092398,
+    "mean_known_area_gain": 91.8360072984697,
+    "mean_path_length": 13.283138324913466,
+    "mean_policy_bias": 0.0,
+    "mean_reward": 21.705484398545387,
+    "mean_success_proxy": 0.2,
+    "mean_terrain_cost": 3.9426074296668068,
+    "transitions": 17
+  },
+  "finished_utc": "2026-09-22T05:54:17.617191+00:00",
+  "learning_interpretation_deferred": true,
+  "status": "COMPLETED",
+  "training": {
+    "decision_transitions": 1378,
+    "episodes": 147,
+    "minimum_reached": true,
+    "optimizer_updates": 852,
+    "preferred_transition_target_reached": true,
+    "rollout_updates": 23,
+    "transitions": 1510,
+    "untrained_tail_transitions": 46
+  }
+}

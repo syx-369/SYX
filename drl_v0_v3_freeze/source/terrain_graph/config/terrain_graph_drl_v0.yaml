@@ -1,0 +1,45 @@
+# Terrain-Graph-DRL-v0 的唯一参数源。Graph-DRL 消融仅由 policy_mode 关闭 terrain 特征。
+observation:
+  coordinate_scale: 20.0
+  max_robot_node_distance: 3.0
+  min_frontier_utility: 0.1
+  max_target_terrain_risk: 0.8
+  max_nodes: 256
+
+network:
+  embedding_dim: 64
+  num_heads: 4
+  num_layers: 3
+  feedforward_dim: 128
+
+training:
+  learning_rate: 0.0003
+  gamma: 0.99
+  value_coef: 0.5
+  entropy_coef: 0.01
+  max_grad_norm: 1.0
+  # 每条昂贵的真实仿真 transition 重算前向并更新多次，不复制虚假奖励。
+  updates_per_transition: 8
+
+reward:
+  exploration_gain_scale_m2: 10.0
+  w_exploration: 1.0
+  w_travel: 0.05
+  w_terrain: 0.2
+  failure_penalty: 2.0
+  finish_bonus: 5.0
+
+episode:
+  max_steps: 8
+  max_sim_time_s: 180.0
+  # v0 没有完整 ground-truth coverage mask；这里是明确的单场景过拟合代理目标。
+  success_known_area_gain_m2: 150.0
+
+runtime:
+  policy_rate_hz: 5.0
+  device: cpu
+  save_checkpoint_every_steps: 1
+  # 保持现有 Greedy 的即时冷启动；延迟启动会继承 local planner 的空路径计时。
+  initial_observation_settle_sim_s: 0.0
+  # 动作结束后允许 1 Hz Informative Graph 更新，而非把瞬时空候选直接判终止。
+  candidate_wait_timeout_sim_s: 5.0

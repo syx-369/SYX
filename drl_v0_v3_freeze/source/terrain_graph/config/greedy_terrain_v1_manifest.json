@@ -1,0 +1,76 @@
+{
+  "baseline_name": "Greedy-Terrain-v1",
+  "version": 1,
+  "git_commit": "ada92d26c17492f704a9d409b38b7d53e5d11f28",
+  "freeze_note": "terrain_graph 当前未被 Git 跟踪，因此以 Git HEAD、关键文件 SHA-256 和运行时 ROS 参数三重冻结；哈希不一致的运行会被 runner 拒绝。",
+  "baseline_files_sha256": {
+    "fitplane/src/plane.cpp": "bfc68c27926fcf0508e653d64f39cd37bdee8dffa2a33d86ab892dca64b2e698",
+    "local_planner/src/localPlanner.cpp": "508ff71f733b5110d8f9d2bf381f7c9fb971794cc6064e1a7215759448097d8e",
+    "local_planner/src/pathFollower.cpp": "c9289848effe670ed1c6e022378699353e59b8b08a404ba5e18c38c48f61d78e",
+    "sensor_conversion/src/slam_output.cpp": "5b0952e072388709940457e17f1c8dceff6431abdc82a769cdcb1a3d368053b2",
+    "terrain_graph/src/terrain_graph/core.py": "e7ec1d2b05074aecf771fb6cd28f54aaef8afa9a7136e602f995349c2f51dd61",
+    "terrain_graph/src/terrain_graph/frontier.py": "3227577bfd65709cc2f038f50a6042f49708996ac8a93880b30f4e4a0973c798",
+    "terrain_graph/src/terrain_graph/greedy_selector.py": "40e7cd1aaf097e2f023e4c61540852e78bdf2dd863a39115208a99878856fc71",
+    "terrain_graph/src/terrain_graph/execution_manager.py": "3328d6849521a68892cf73d27eece79431cbd56a978d215989223f54d1558c78",
+    "terrain_graph/scripts/terrain_graph_node.py": "145ca59577238ba9602b444d476b474bd7c5f4af605164da7615a2c73ec52f7d",
+    "terrain_graph/scripts/informative_graph_node.py": "28c57220d3d599d7674d8791a9b38bc5d05d215c6a46d58adf7e52a10cd6fac5",
+    "terrain_graph/scripts/greedy_selector_node.py": "429a0ecd4d61fbe88a71daa08ecebcca3da2d124103fc72a57012b6acb74ccbf",
+    "terrain_graph/scripts/greedy_execution_manager_node.py": "7bed309e7c0c0b13f20f45ccd86587ab16ab49cd8a57927a52baef15388f1d28",
+    "terrain_graph/launch/terrain_graph.launch": "fe468a095bfb6754b54eb798a24a64818f88b3777a47841ae7603f213756090c",
+    "terrain_graph/launch/informative_graph.launch": "2b65fefdf7000bccc8ad634dd17eae0d8bb18c1390208fcaaf10b7ac2581db3a",
+    "terrain_graph/launch/greedy_selector.launch": "92dc6dd88c3869ad44d8130b8548bab200c50894520f92f190b2c25ea72afca3",
+    "terrain_graph/launch/greedy_closed_loop.launch": "868be7811c2f29ddf441dcf8271e5f7bc3b70288fdeaa6176de31f417f5d92c0",
+    "terrain_graph/launch/benchmark_scene.launch": "0bb559aca3802323552136e0e1fd81193da267a52abc3076f2832b074ff7685c"
+  },
+  "frozen_parameters": {
+    "terrain_graph": {
+      "node_resolution": 2.0,
+      "edge_radius": 4.5,
+      "neighborhood_radius": 0.9,
+      "sample_step": 0.15,
+      "update_rate": 1.0,
+      "max_execution_unknown_ratio": 0.3
+    },
+    "informative_graph": {
+      "frontier_radius": 6.0,
+      "visited_radius": 2.1,
+      "max_execution_unknown_ratio": 0.3
+    },
+    "greedy_selector": {
+      "max_robot_node_distance": 3.0,
+      "min_frontier_utility": 0.1,
+      "max_target_terrain_risk": 0.8,
+      "w_info": 1.0,
+      "w_dist": 0.3,
+      "w_risk": 0.5,
+      "target_switch_margin": 0.1,
+      "tie_epsilon": 1e-09
+    },
+    "execution_manager": {
+      "max_robot_node_distance": 3.0,
+      "max_target_terrain_risk": 0.8,
+      "waypoint_lookahead_distance": 3.0,
+      "goal_tolerance": 1.5,
+      "base_timeout": 20.0,
+      "timeout_per_meter": 8.0,
+      "stale_timeout": 5.0,
+      "planner_grace_time": 5.0,
+      "planner_failure_timeout": 5.0,
+      "terminal_hold_time": 1.0,
+      "max_target_failures": 2,
+      "blacklist_duration": 30.0,
+      "max_odom_jump": 2.0
+    },
+    "local_planner": {
+      "maxSpeed": 0.25,
+      "autonomySpeed": 0.25,
+      "autonomyMode": true
+    }
+  },
+  "scenes": {
+    "1": {"world": "scene_1", "start_xyz": [-14.0, -14.0, 0.3]},
+    "2": {"world": "scene_2", "start_xyz": [-27.0, -27.0, 0.3]},
+    "3": {"world": "scene_3", "start_xyz": [-18.0, -20.0, 0.5]},
+    "4": {"world": "scene_4", "start_xyz": [0.0, 0.0, 0.5]}
+  }
+}

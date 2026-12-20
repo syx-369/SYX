@@ -1,0 +1,29 @@
+{
+  "baseline_name": "Greedy-Terrain-v1",
+  "declared_start_pose_xyz": [
+    -18.0,
+    -20.0,
+    0.5
+  ],
+  "exploration_efficiency": {},
+  "failure_reasons": {},
+  "git_commit": "ada92d26c17492f704a9d409b38b7d53e5d11f28",
+  "manifest_sha256": "67419089cac38c10620ae633b15c65310f5602d213f6fa02a699f7b9eaf38fc2",
+  "mode": "smoke",
+  "progress": {},
+  "random_seed": null,
+  "random_seed_supported": false,
+  "run_id": "run01",
+  "run_status": "INVALID",
+  "runtime_health": {},
+  "scene_id": 3,
+  "simulation_duration_s": null,
+  "smoke_pass": false,
+  "targets": {},
+  "termination_reason": "INFRASTRUCTURE_ERROR",
+  "terrain_decisions": {},
+  "validation": {
+    "error": "没有完整 benchmark 时间窗或 runtime 行不足"
+  },
+  "wall_duration_s": null
+}

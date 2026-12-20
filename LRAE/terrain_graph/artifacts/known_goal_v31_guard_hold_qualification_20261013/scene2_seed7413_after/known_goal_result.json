@@ -1,0 +1,17 @@
+{
+  "error": null,
+  "first_arrival_from_first_pose_s": null,
+  "first_arrival_sim_time_s": null,
+  "first_pose_sim_time_s": 4845.568,
+  "goal_dwell_sim_s": 2.0,
+  "goal_radius_m": 1.5,
+  "goal_world_xy": [
+    -13.0,
+    -23.0
+  ],
+  "last_goal_error_m": 55.5205057477482,
+  "last_path_length_m": 104.87083640401339,
+  "last_pose_sim_time_s": 5349.148,
+  "pose_count": 25180,
+  "status": "OBSERVING"
+}

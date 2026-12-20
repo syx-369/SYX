@@ -1,0 +1,2 @@
+target_sequence,target_id,selected_time,accepted_time,finished_time,target_x,target_y,initial_score,initial_frontier_utility,initial_path_distance,initial_path_risk,result,actual_travel_distance,execution_duration,cancel_reason
+1,5,1744.224,1744.296,1745.296,0.0,2.0,1.0,1.0,2.8284270763397217,0.23724490404129028,CANCELLED,0.14914305353986404,1.0,target became visited

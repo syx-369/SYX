@@ -1,0 +1,149 @@
+{
+  "checkpoint": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v1_longtrain/scene1_seed4777_long/checkpoints/latest.pt",
+  "controller_states_at_ready": {
+    "scout_motor_fl_controller": "running",
+    "scout_motor_fr_controller": "running",
+    "scout_motor_rl_controller": "running",
+    "scout_motor_rr_controller": "running",
+    "scout_state_controller": "running"
+  },
+  "deterministic": false,
+  "episode_index": 38,
+  "episode_summary": {
+    "action_mask_checks": 16,
+    "action_mask_violations": 0,
+    "audit_end": {
+      "checkpoint_update_count": 212,
+      "model_parameter_sha256": "1aa2652ddfe8689b3778c9ee97af49c3045b759cdfe024abb0e952d094d2e342",
+      "optimizer_update_count": 212
+    },
+    "audit_start": {
+      "checkpoint_update_count": 212,
+      "model_parameter_sha256": "1aa2652ddfe8689b3778c9ee97af49c3045b759cdfe024abb0e952d094d2e342",
+      "optimizer_update_count": 212
+    },
+    "checkpoint_path": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v1_longtrain/scene1_seed4777_long/checkpoints/latest.pt",
+    "checkpoint_updates": 212,
+    "deterministic": false,
+    "episode_index": 38,
+    "episode_reward": 146.5200217092847,
+    "episode_sim_duration_s": 291.818,
+    "episode_steps": 16,
+    "error": null,
+    "exploration_ratio": 1.0,
+    "failure_count": 1,
+    "finish_reason": "HORIZON",
+    "known_area_end_m2": 697.7700554537785,
+    "known_area_gain_m2": 676.4400537586223,
+    "known_area_start_m2": 21.33000169515613,
+    "path_length_m": 66.17451857825814,
+    "policy_mode": "terrain_graph_drl",
+    "seed": 4777,
+    "success": true,
+    "terminal": {
+      "no_candidate": false,
+      "step_limit": true,
+      "success": true,
+      "time_limit": false
+    },
+    "terrain_cost_risk_m": 17.658241945459825,
+    "training": true,
+    "version": "Terrain-Graph-DRL-v0",
+    "wall_duration_s": 378.2424054145813
+  },
+  "finished_utc": "2026-09-21T18:44:25.332544+00:00",
+  "git_commit": "57c501d653cc451148295369a0fed08aac6a6b92",
+  "git_worktree_status_at_start": [
+    " M terrain_graph/CMakeLists.txt",
+    "?? RUNNING.md",
+    "?? TERRAIN_GRAPH_DRL_V0.md",
+    "?? TERRAIN_GRAPH_PPO_V1_QUALIFICATION.md",
+    "?? terrain_graph/config/terrain_graph_drl_v0.yaml",
+    "?? terrain_graph/config/terrain_graph_ppo_v1.yaml",
+    "?? terrain_graph/launch/drl_closed_loop.launch",
+    "?? terrain_graph/launch/ppo_closed_loop.launch",
+    "?? terrain_graph/scripts/audit_drl_v3.py",
+    "?? terrain_graph/scripts/audit_ppo_longtrain.py",
+    "?? terrain_graph/scripts/audit_ppo_qualification.py",
+    "?? terrain_graph/scripts/drl_policy_node.py",
+    "?? terrain_graph/scripts/freeze_ppo_source.py",
+    "?? terrain_graph/scripts/ppo_offline_sanity.py",
+    "?? terrain_graph/scripts/ppo_policy_node.py",
+    "?? terrain_graph/scripts/run_drl_episode.py",
+    "?? terrain_graph/scripts/run_drl_overfit.py",
+    "?? terrain_graph/scripts/run_ppo_episode.py",
+    "?? terrain_graph/scripts/run_ppo_longtrain.py",
+    "?? terrain_graph/scripts/run_ppo_qualification.py",
+    "?? terrain_graph/scripts/start_ppo_longtrain_background.sh",
+    "?? terrain_graph/src/terrain_graph/drl_environment.py",
+    "?? terrain_graph/src/terrain_graph/drl_model.py",
+    "?? terrain_graph/src/terrain_graph/drl_observation.py",
+    "?? terrain_graph/src/terrain_graph/drl_training.py",
+    "?? terrain_graph/src/terrain_graph/ppo_buffer.py",
+    "?? terrain_graph/src/terrain_graph/ppo_environment.py",
+    "?? terrain_graph/src/terrain_graph/ppo_training.py",
+    "?? terrain_graph/test/test_drl_environment.py",
+    "?? terrain_graph/test/test_drl_model.py",
+    "?? terrain_graph/test/test_ppo_training.py"
+  ],
+  "launch_commands": {
+    "closed_loop": [
+      "roslaunch",
+      "terrain_graph",
+      "ppo_closed_loop.launch",
+      "policy_mode:=terrain_graph_drl",
+      "training:=true",
+      "deterministic:=false",
+      "seed:=4777",
+      "episode_index:=38",
+      "checkpoint_path:=/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v1_longtrain/scene1_seed4777_long/checkpoints/latest.pt",
+      "output_dir:=/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v1_longtrain/scene1_seed4777_long/train/train038",
+      "max_episode_steps:=16",
+      "max_episode_sim_time:=300.0",
+      "success_known_area_gain:=150.0",
+      "enable_execution:=true",
+      "rviz:=false"
+    ],
+    "simulation": [
+      "roslaunch",
+      "terrain_graph",
+      "benchmark_scene.launch",
+      "scene_id:=1",
+      "spawn_x:=-14.0",
+      "spawn_y:=-14.0",
+      "spawn_z:=0.3"
+    ]
+  },
+  "max_sim_time_s": 300.0,
+  "max_steps": 16,
+  "policy_mode": "terrain_graph_drl",
+  "process_shutdown": [
+    {
+      "already_exited": false,
+      "name": "closed_loop",
+      "pid": 765672,
+      "returncode": 0,
+      "signal": "SIGINT"
+    },
+    {
+      "already_exited": false,
+      "name": "simulation",
+      "pid": 765278,
+      "returncode": 0,
+      "signal": "SIGINT"
+    }
+  ],
+  "scene_id": 1,
+  "seed": 4777,
+  "spawn_xyz": [
+    -14.0,
+    -14.0,
+    0.3
+  ],
+  "started_utc": "2026-09-21T18:37:41.108043+00:00",
+  "status": "VALID",
+  "success_known_area_gain_m2": 150.0,
+  "termination_reason": "HORIZON",
+  "training": true,
+  "version": "Terrain-Graph-DRL-v0"
+}

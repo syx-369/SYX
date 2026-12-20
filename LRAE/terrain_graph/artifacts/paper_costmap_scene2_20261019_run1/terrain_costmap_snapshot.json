@@ -1,0 +1,21 @@
+{
+  "topic": "/terrain_graph/global_known_map",
+  "frame_id": "map",
+  "stamp_sim_s": 4910.211,
+  "resolution_m": 0.30000001192092896,
+  "width": 116,
+  "height": 92,
+  "known_cells": 4632,
+  "blocked_cells": 1142,
+  "traversable_cells": 3490,
+  "risk_range": [
+    0.0,
+    0.7857142857142857
+  ],
+  "mapping": {
+    "unknown": "-1 -> gray",
+    "traversable": "0..98 -> raw/98, fixed green-yellow-red [0,1]",
+    "blocked": "99..100 -> dark purple"
+  },
+  "interpolation": "nearest; no smoothing or data rescaling"
+}

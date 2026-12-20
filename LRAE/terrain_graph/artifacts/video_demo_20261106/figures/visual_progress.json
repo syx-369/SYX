@@ -1,0 +1,7 @@
+{
+  "latest_snapshot": "/home/ni/SYX/LRAE/terrain_graph/artifacts/video_demo_20261106/figures/snapshots/frame_0034",
+  "decisions": 7,
+  "goal_distance_m": 0.9551821461349767,
+  "elapsed_sim_s": 221.60500000000002,
+  "finished": true
+}

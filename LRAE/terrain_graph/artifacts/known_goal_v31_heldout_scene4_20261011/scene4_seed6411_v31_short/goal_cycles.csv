@@ -1,0 +1,3 @@
+target_sequence,target_id,selected_time,accepted_time,finished_time,target_x,target_y,initial_score,initial_frontier_utility,initial_path_distance,initial_path_risk,result,actual_travel_distance,execution_duration,cancel_reason,target_reassociation_count,last_reassociation_distance_m,best_goal_distance_m,goal_progress_age_s
+1,5,7031.858,7031.948,7035.848,0.0,2.0,1.0,0.9541284441947937,0,0.0,REACHED,0.9032671972339241,3.899999999999636,goal tolerance reached,0,-1.0,2.0044957834839097,3.899999999999636
+2,40,7036.856,7036.948,7054.248,4.0,4.0,0.34840452671051025,0.9298245906829834,2.0,0.051020409911870956,REACHED,3.83947559379349,17.299999999999272,goal tolerance reached,0,-1.0,1.7876744251353829,1.5

@@ -30,4 +30,4 @@ xacro scout_simulator/scout_description/urdf/scout_v2.xacro > /tmp/lrae_scout.ur
 
 场景三、四引用 Gazebo 11 自带的 gazebo.material。编译和仿真还需要 ROS 系统依赖，包括 roslint、gazebo_ros_control、joint_state_controller、forward_command_controller、velocity_controllers 和 velodyne_gazebo_plugins。ROS 工作空间需编译后才能使用生成的消息和节点。
 
-本快照不含原始视频、rosbag、训练权重、运行日志和编译产物。历史实验脚本和报告中有本机绝对路径，回放与冻结策略评估需要另行准备对应数据并核对路径。
+训练权重和结果已随项目收录，视频与回放数据另附。历史脚本中的原实验路径需按环境核对。

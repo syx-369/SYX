@@ -1,0 +1,185 @@
+{
+  "baseline_name": "Greedy-Terrain-v1",
+  "declared_start_pose_xyz": [
+    -14.0,
+    -14.0,
+    0.3
+  ],
+  "exploration_efficiency": {
+    "known_area_gain_m2": 311.8500247836118,
+    "known_area_gain_per_meter_m2_per_m": 23.54301873986863,
+    "known_area_gain_per_sim_second_m2_per_s": 2.5987502065300983,
+    "travelled_distance_m": 13.245965958286959
+  },
+  "failure_reasons": {
+    "CANCELLED: target disappeared": 1
+  },
+  "git_commit": "ada92d26c17492f704a9d409b38b7d53e5d11f28",
+  "manifest_sha256": "67419089cac38c10620ae633b15c65310f5602d213f6fa02a699f7b9eaf38fc2",
+  "mode": "full",
+  "progress": {
+    "frontier_cells": {
+      "delta": 1745.0,
+      "end": 2114.0,
+      "maximum": 2128.0,
+      "minimum": 369.0,
+      "start": 369.0
+    },
+    "frontier_clusters": {
+      "delta": -2.0,
+      "end": 20.0,
+      "maximum": 76.0,
+      "minimum": 17.0,
+      "start": 22.0
+    },
+    "known_area_m2": {
+      "delta": 311.8500247836118,
+      "end": 394.29003133535446,
+      "maximum": 399.1500317215926,
+      "minimum": 82.44000655174268,
+      "start": 82.44000655174268
+    },
+    "known_cells": {
+      "delta": 3465.0,
+      "end": 4381.0,
+      "maximum": 4435.0,
+      "minimum": 916.0,
+      "start": 916.0
+    },
+    "travelled_distance_m": {
+      "delta": 13.245965958286959,
+      "end": 13.646526216635143,
+      "maximum": 13.646526216635143,
+      "minimum": 0.40056025834818415,
+      "start": 0.40056025834818415
+    },
+    "visited_nodes": {
+      "delta": 6.0,
+      "end": 7.0,
+      "maximum": 8.0,
+      "minimum": 1.0,
+      "start": 1.0
+    }
+  },
+  "random_seed": null,
+  "random_seed_supported": false,
+  "run_id": "run01",
+  "run_status": "VALID",
+  "runtime_health": {
+    "fitplane_cpu": {
+      "count": 121,
+      "maximum": 14.2,
+      "mean": 10.672727272727272,
+      "minimum": 4.5,
+      "std": 1.8392416691004398
+    },
+    "gazebo_rtf": {
+      "count": 121,
+      "maximum": 0.8197177222595826,
+      "mean": 0.7691669133151323,
+      "minimum": 0.7172784432905549,
+      "std": 0.026777816759746543
+    },
+    "greedy_hz_sim": {
+      "count": 121,
+      "maximum": 1.0,
+      "mean": 1.0,
+      "minimum": 1.0,
+      "std": 0.0
+    },
+    "informative_graph_hz_sim": {
+      "count": 121,
+      "maximum": 1.0,
+      "mean": 1.0,
+      "minimum": 1.0,
+      "std": 0.0
+    },
+    "local_planner_hz_sim": {
+      "count": 121,
+      "maximum": 6.0,
+      "mean": 4.31404958677686,
+      "minimum": 2.0,
+      "std": 0.9709249049719915
+    },
+    "plane_hz_sim": {
+      "count": 121,
+      "maximum": 6.0,
+      "mean": 4.991735537190083,
+      "minimum": 4.0,
+      "std": 0.20311083847015715
+    },
+    "registered_hz_sim": {
+      "count": 121,
+      "maximum": 6.0,
+      "mean": 4.991735537190083,
+      "minimum": 4.0,
+      "std": 0.20311083847015715
+    },
+    "sensor_conversion_cpu": {
+      "count": 121,
+      "maximum": 79.7,
+      "mean": 42.313223140495865,
+      "minimum": 6.4,
+      "std": 20.960683156130575
+    },
+    "velodyne_hz_sim": {
+      "count": 121,
+      "maximum": 10.0,
+      "mean": 10.0,
+      "minimum": 10.0,
+      "std": 0.0
+    }
+  },
+  "scene_id": 1,
+  "simulation_duration_s": 120.0,
+  "smoke_pass": true,
+  "targets": {
+    "active_target_at_time_limit": null,
+    "cancel_rate_per_selected": 0.25,
+    "cancelled_count": 1,
+    "completed_count": 4,
+    "failed_or_timeout_count": 0,
+    "failure_rate_per_selected": 0.0,
+    "max_executed_path_risk": 0.6020408272743225,
+    "mean_selected_path_risk": 0.21558161166384024,
+    "mean_selected_target_terrain_risk": 0.2193877473473549,
+    "reach_rate_per_selected": 0.75,
+    "reached_count": 3,
+    "selected_count": 4
+  },
+  "termination_reason": "TIME_LIMIT",
+  "terrain_decisions": {
+    "actual_target_decision_events": 6,
+    "frame_change_ratio_vs_distance_aware": 0.25,
+    "frame_change_ratio_vs_frontier_only": 0.7333333333333333,
+    "frames_changed_vs_distance_aware": 30,
+    "frames_changed_vs_frontier_only": 88,
+    "target_events_changed_vs_distance_aware": 1,
+    "target_events_changed_vs_frontier_only": 2,
+    "valid_graph_frames": 120
+  },
+  "validation": {
+    "frozen_parameters": {
+      "checked_parameter_count": 36,
+      "code_default_verified_by_manifest": [
+        "greedy_selector/tie_epsilon"
+      ],
+      "mismatches": [],
+      "passed": true
+    },
+    "health_checks": {
+      "at_least_one_valid_target": true,
+      "frozen_parameters_match": true,
+      "gazebo_rtf_mean_at_least_0_2": true,
+      "graph_mean_at_least_0_5hz_sim": true,
+      "greedy_mean_at_least_0_5hz_sim": true,
+      "no_safe_stop": true,
+      "pathFollower_is_cmd_vel_publisher": true,
+      "plane_mean_at_least_1hz_sim": true,
+      "planner_produced_paths": true,
+      "termination_is_time_limit": true,
+      "velodyne_mean_at_least_5hz_sim": true
+    }
+  },
+  "wall_duration_s": 156.2496738433838
+}

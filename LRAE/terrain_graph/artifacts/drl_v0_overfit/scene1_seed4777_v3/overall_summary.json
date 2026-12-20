@@ -1,0 +1,147 @@
+{
+  "phases": {
+    "random": {
+      "episodes": 3,
+      "episode_reward": 10.169824843546705,
+      "known_area_gain_m2": 97.56000775337236,
+      "exploration_ratio": 0.3359333335399628,
+      "success": 0.3333333333333333,
+      "path_length_m": 3.0141617989281344,
+      "terrain_cost_risk_m": 1.0300387022282151,
+      "failure_count": 0.0
+    },
+    "train": {
+      "episodes": 12,
+      "episode_reward": 17.07718005800145,
+      "known_area_gain_m2": 155.51251235902336,
+      "exploration_ratio": 0.7504500000357628,
+      "success": 0.75,
+      "path_length_m": 3.2694084948425943,
+      "terrain_cost_risk_m": 0.9614547337786751,
+      "failure_count": 0.16666666666666666
+    },
+    "eval": {
+      "episodes": 3,
+      "episode_reward": 24.589847090863458,
+      "known_area_gain_m2": 216.75001722574268,
+      "exploration_ratio": 1.0,
+      "success": 1.0,
+      "path_length_m": 4.626732173677039,
+      "terrain_cost_risk_m": 1.4028241734804023,
+      "failure_count": 0.0
+    },
+    "smoke": {
+      "episodes": 0,
+      "episode_reward": null,
+      "known_area_gain_m2": null,
+      "exploration_ratio": null,
+      "success": null,
+      "path_length_m": null,
+      "terrain_cost_risk_m": null,
+      "failure_count": null
+    },
+    "train_first6": {
+      "episodes": 6,
+      "episode_reward": 20.65937874433043,
+      "known_area_gain_m2": 188.02501494288478,
+      "exploration_ratio": 0.8337333333651226,
+      "success": 0.8333333333333334,
+      "path_length_m": 4.274602741747144,
+      "terrain_cost_risk_m": 1.2720975425701166,
+      "failure_count": 0.16666666666666666
+    },
+    "train_last6": {
+      "episodes": 6,
+      "episode_reward": 13.494981371672468,
+      "known_area_gain_m2": 123.00000977516193,
+      "exploration_ratio": 0.667166666706403,
+      "success": 0.6666666666666666,
+      "path_length_m": 2.2642142479380447,
+      "terrain_cost_risk_m": 0.6508119249872336,
+      "failure_count": 0.16666666666666666
+    }
+  },
+  "gates": {
+    "A": true,
+    "B": true,
+    "C": true,
+    "D": false,
+    "E": true,
+    "F": true,
+    "G": true,
+    "H": true,
+    "I": true
+  },
+  "verdict": "FAIL",
+  "reward_max_error": 0.0,
+  "valid_episodes": 18,
+  "episodes": 18,
+  "mask_violations": 0,
+  "long_actions": 12,
+  "note": "固定 3/12/3 小样本单场景验收；所有失败保留，不进行统计显著性或泛化声明。",
+  "source_unchanged": true,
+  "failed_gates": [
+    "D"
+  ],
+  "policy_preferences": {
+    "multi_candidate_eval_actions": 3,
+    "chosen_nodes": [
+      40,
+      25,
+      113
+    ],
+    "chosen_probabilities": [
+      1.0,
+      0.9565253853797913,
+      0.7130634188652039
+    ],
+    "entropy": [
+      1.4365381502327852e-15,
+      0.18511236412020174,
+      0.6455405381260717
+    ],
+    "uniform_probabilities": [
+      0.16666666666666666,
+      0.2,
+      0.05555555555555555
+    ]
+  },
+  "training_diagnostics": {
+    "real_transitions": 21,
+    "finite_metrics": true,
+    "min_grad_norm": 1.1440520286560059,
+    "max_grad_norm": 1426.57958984375,
+    "update_count": 168,
+    "expected_update_count": 168
+  },
+  "terrain_penalty_nonzero_transitions": 30,
+  "zero_action_episodes": [
+    "random/random03",
+    "random/random02",
+    "train/train06",
+    "train/train12",
+    "train/train10"
+  ],
+  "supplemental_active_only_not_used_for_gates": {
+    "random": {
+      "episodes": 1,
+      "mean_reward": 30.509474530640116
+    },
+    "train": {
+      "episodes": 9,
+      "mean_reward": 22.7695734106686
+    },
+    "eval": {
+      "episodes": 3,
+      "mean_reward": 24.58984709086346
+    },
+    "train_first6": {
+      "episodes": 5,
+      "mean_reward": 24.79125449319652
+    },
+    "train_last6": {
+      "episodes": 4,
+      "mean_reward": 20.242472057508703
+    }
+  }
+}

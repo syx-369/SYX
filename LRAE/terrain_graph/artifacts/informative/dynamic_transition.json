@@ -1,0 +1,50 @@
+{
+  "match_radius_m": 0.2,
+  "robot_motion_m": 1.656557218601033,
+  "before": {
+    "nodes": 7,
+    "edges": 10,
+    "frontier_cells": 131,
+    "frontier_clusters": 21,
+    "visited_nodes": 1,
+    "execution_safe_edges": 3,
+    "exploration_only_edges": 7
+  },
+  "after": {
+    "nodes": 29,
+    "edges": 121,
+    "frontier_cells": 1260,
+    "frontier_clusters": 45,
+    "visited_nodes": 1,
+    "execution_safe_edges": 86,
+    "exploration_only_edges": 35
+  },
+  "frontier_transition": {
+    "old_cells": 131,
+    "old_cells_persisted_near_same_position": 90,
+    "old_cells_disappeared_or_moved": 41,
+    "new_cells_without_old_match": 1170,
+    "mean_position_change_of_persisted_m": 0.03341659208187442,
+    "old_cells_within_6m_of_start": 115,
+    "nearby_old_cells_disappeared_or_moved": 34
+  },
+  "visited_persistence": {
+    "before_node_id": 3,
+    "after_node_id": 3,
+    "same_stable_id_remains_visited": true
+  },
+  "utility_before": {
+    "raw_mean": 93.14285714285714,
+    "raw_max": 121.0,
+    "normalized_mean": 0.769775672682694,
+    "normalized_max": 1.0,
+    "recalculation_max_abs_error": 1.9211414459263665e-08
+  },
+  "utility_after": {
+    "raw_mean": 454.48275862068965,
+    "raw_max": 762.0,
+    "normalized_mean": 0.5964340665217104,
+    "normalized_max": 1.0,
+    "recalculation_max_abs_error": 2.581303515380995e-08
+  }
+}

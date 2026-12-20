@@ -1,0 +1,23 @@
+header: 
+  seq: 5
+  stamp: 
+    secs: 1741
+    nsecs: 227000000
+  frame_id: "map"
+node_id: 5
+current_node_id: 3
+position: 
+  x: 0.0
+  y: 2.0
+  z: 0.0
+score: 0.5727891325950623
+frontier_utility: 1.0
+terrain_risk: 0.0
+path_distance: 2.8284270763397217
+path_mean_risk: 0.25442177057266235
+path_max_risk: 0.3571428656578064
+path_integrated_risk: 0.7196134328842163
+valid: True
+target_switched: False
+reason: "kept current best target"
+---

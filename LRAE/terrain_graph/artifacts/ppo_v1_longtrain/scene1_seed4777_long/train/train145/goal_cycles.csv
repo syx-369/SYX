@@ -1,0 +1,2 @@
+target_sequence,target_id,selected_time,accepted_time,finished_time,target_x,target_y,initial_score,initial_frontier_utility,initial_path_distance,initial_path_risk,result,actual_travel_distance,execution_duration,cancel_reason
+1,5,1735.227,1735.3,1735.9,0.0,2.0,1.0,0.9882352948188782,2.8284270763397217,0.2506377696990967,CANCELLED,0.008017720981331928,0.6000000000001364,execution-safe path disappeared

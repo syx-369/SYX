@@ -1,0 +1,13 @@
+{
+  "checkpoint_unchanged": true,
+  "config": {
+    "max_path_max_risk": 0.65,
+    "max_path_mean_risk": 0.35,
+    "path_goal_distance_m": 3.0,
+    "risk_tolerance": 0.05,
+    "trigger_distance_m": 8.0
+  },
+  "guard_decisions": 14,
+  "guard_overrides": 2,
+  "rollout_is_on_policy": false
+}

@@ -1,0 +1,266 @@
+scene: 3
+world: /home/ni/SYX/LRAE/simworld/worlds/map_scene_3.world
+world_size_bytes: 226185
+inline_models: 141
+includes: 0
+model_roots:
+  - simworld: /home/ni/SYX/LRAE/simworld/models
+  - supplementary: /home/ni/SYX/lrae_ws/supplementary_models
+  - osrf: /home/ni/SYX/lrae_ws/osrf_models
+  - gazebo-share: /usr/share/gazebo-11
+
+instances:
+  name=ground_plane type=inline-model uri=- duplicate=False
+  name=Untitled type=inline-model uri=- duplicate=False
+  name=number6 type=inline-model uri=- duplicate=False
+  name=number4 type=inline-model uri=- duplicate=False
+  name=number3 type=inline-model uri=- duplicate=False
+  name=pine_tree_0 type=inline-model uri=- duplicate=False
+  name=unit_sphere_1 type=inline-model uri=- duplicate=False
+  name=unit_sphere_2 type=inline-model uri=- duplicate=False
+  name=unit_cylinder_3 type=inline-model uri=- duplicate=False
+  name=unit_box_4 type=inline-model uri=- duplicate=False
+  name=unit_box_5 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_6 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_6_clone_2 type=inline-model uri=- duplicate=False
+  name=suv_clone_0_clone type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_0 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_1 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_2 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_3 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_4 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_5 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_6 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_7 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_8 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_10 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_11 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_12 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_13 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_2 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_3 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_4 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_5 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_10 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_11 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_12 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_13 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_14 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_15 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_16 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_17 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_18 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_19 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_20 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_21 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_22 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_23 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_24 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_25 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_5_clone type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_5_clone_0 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_5_clone_1 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_5_clone_2 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_10_clone type=inline-model uri=- duplicate=False
+  name=suv_clone_clone_clone type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_clone type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_26_clone_clone type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_26_clone_clone_0 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_1_clone type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_16_clone type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_16_clone_0 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_24_clone type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_0 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1 type=inline-model uri=- duplicate=False
+  name=unit_box_0 type=inline-model uri=- duplicate=False
+  name=unit_box_1 type=inline-model uri=- duplicate=False
+  name=unit_box_2 type=inline-model uri=- duplicate=False
+  name=unit_box_3 type=inline-model uri=- duplicate=False
+  name=unit_box_6 type=inline-model uri=- duplicate=False
+  name=unit_box_7 type=inline-model uri=- duplicate=False
+  name=unit_box_9 type=inline-model uri=- duplicate=False
+  name=unit_box_10 type=inline-model uri=- duplicate=False
+  name=unit_box_8 type=inline-model uri=- duplicate=False
+  name=unit_box_11 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_0 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_0 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_1 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_2 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_3 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_4 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_5 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_6 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_7 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_8 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_9 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_10 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_11 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_12 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_13 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_14 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_15 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_16 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_17 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_18 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_19 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_20 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_3_clone_clone_clone_0 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_3_clone_clone_clone_1 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_3_clone_clone_clone_2 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_3_clone_clone_clone_3 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_3_clone_clone_clone_4 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_3_clone_clone_clone_5 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_3_clone_clone_clone_6 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_3_clone_clone_clone_7 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_3_clone_clone_clone_8 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_3_clone_clone_clone_9 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_3_clone_clone_clone_10 type=inline-model uri=- duplicate=False
+  name=suv_clone_clone_clone_clone type=inline-model uri=- duplicate=False
+  name=suv_clone_clone_clone_clone_0 type=inline-model uri=- duplicate=False
+  name=suv_clone_clone_clone_clone_1 type=inline-model uri=- duplicate=False
+  name=suv_clone_clone_clone_clone_2 type=inline-model uri=- duplicate=False
+  name=suv_clone_clone_clone_clone_3 type=inline-model uri=- duplicate=False
+  name=suv_clone_clone_clone_clone_4 type=inline-model uri=- duplicate=False
+  name=suv_clone_clone_clone_clone_5 type=inline-model uri=- duplicate=False
+  name=suv_clone_clone_clone_clone_6 type=inline-model uri=- duplicate=False
+  name=suv_clone_clone_clone_clone_7 type=inline-model uri=- duplicate=False
+  name=unit_box_12 type=inline-model uri=- duplicate=False
+  name=unit_box_6_clone type=inline-model uri=- duplicate=False
+  name=unit_box_6_clone_0 type=inline-model uri=- duplicate=False
+  name=unit_box_6_clone_1 type=inline-model uri=- duplicate=False
+  name=unit_box_6_clone_2 type=inline-model uri=- duplicate=False
+  name=unit_box_6_clone_3 type=inline-model uri=- duplicate=False
+  name=suv_clone_clone_clone_clone_5_clone type=inline-model uri=- duplicate=False
+  name=suv_clone_clone_clone_clone_5_clone_0 type=inline-model uri=- duplicate=False
+  name=suv_clone_clone_clone_clone_5_clone_1 type=inline-model uri=- duplicate=False
+  name=unit_box_4_clone type=inline-model uri=- duplicate=False
+  name=unit_box_4_clone_0 type=inline-model uri=- duplicate=False
+  name=unit_box_4_clone_1 type=inline-model uri=- duplicate=False
+  name=unit_box_4_clone_2 type=inline-model uri=- duplicate=False
+  name=unit_box_4_clone_3 type=inline-model uri=- duplicate=False
+  name=unit_box_4_clone_4 type=inline-model uri=- duplicate=False
+  name=unit_box type=inline-model uri=- duplicate=False
+  name=unit_box_13 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_23_clone_clone_5_clone_clone type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_3_clone_clone_clone_10_clone type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_3_clone_clone_clone_11 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_3_clone_clone_clone_12 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_3_clone_clone_0 type=inline-model uri=- duplicate=False
+  name=brick_wall_hole_2_0_clone_3_clone_clone_1 type=inline-model uri=- duplicate=False
+
+assets:
+  uri=file://media/materials/scripts/gazebo.material | resolved=/usr/share/gazebo-11/media/materials/scripts/gazebo.material | exists=True | source=gazebo-share | size=24124 | instances=Untitled|ground_plane|unit_box|unit_box_0|unit_box_1|unit_box_10|unit_box_11|unit_box_12|unit_box_13|unit_box_2|unit_box_3|unit_box_4|unit_box_4_clone|unit_box_4_clone_0|unit_box_4_clone_1|unit_box_4_clone_2|unit_box_4_clone_3|unit_box_4_clone_4|unit_box_5|unit_box_6|unit_box_6_clone|unit_box_6_clone_0|unit_box_6_clone_1|unit_box_6_clone_2|unit_box_6_clone_3|unit_box_7|unit_box_8|unit_box_9|unit_cylinder_3|unit_sphere_1|unit_sphere_2 | duplicate_instance=False
+  uri=model://brick_wall_hole_2/brick_wall_hole_2.dae | resolved=/home/ni/SYX/lrae_ws/supplementary_models/brick_wall_hole_2/brick_wall_hole_2.dae | exists=True | source=supplementary | size=10847 | instances=brick_wall_hole_2_0_clone|brick_wall_hole_2_0_clone_0|brick_wall_hole_2_0_clone_1|brick_wall_hole_2_0_clone_10|brick_wall_hole_2_0_clone_10_clone|brick_wall_hole_2_0_clone_11|brick_wall_hole_2_0_clone_12|brick_wall_hole_2_0_clone_13|brick_wall_hole_2_0_clone_16_clone|brick_wall_hole_2_0_clone_16_clone_0|brick_wall_hole_2_0_clone_2|brick_wall_hole_2_0_clone_23_clone_clone_10|brick_wall_hole_2_0_clone_23_clone_clone_11|brick_wall_hole_2_0_clone_23_clone_clone_12|brick_wall_hole_2_0_clone_23_clone_clone_13|brick_wall_hole_2_0_clone_23_clone_clone_14|brick_wall_hole_2_0_clone_23_clone_clone_15|brick_wall_hole_2_0_clone_23_clone_clone_16|brick_wall_hole_2_0_clone_23_clone_clone_17|brick_wall_hole_2_0_clone_23_clone_clone_18|brick_wall_hole_2_0_clone_23_clone_clone_19|brick_wall_hole_2_0_clone_23_clone_clone_1_clone|brick_wall_hole_2_0_clone_23_clone_clone_2|brick_wall_hole_2_0_clone_23_clone_clone_20|brick_wall_hole_2_0_clone_23_clone_clone_21|brick_wall_hole_2_0_clone_23_clone_clone_22|brick_wall_hole_2_0_clone_23_clone_clone_23|brick_wall_hole_2_0_clone_23_clone_clone_24|brick_wall_hole_2_0_clone_23_clone_clone_24_clone|brick_wall_hole_2_0_clone_23_clone_clone_24_clone_0|brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1|brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone|brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_0|brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone|brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone|brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_0|brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_1|brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_10|brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_11|brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_12|brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_13|brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_14|brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_15|brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_16|brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_17|brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_18|brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_19|brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_2|brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_20|brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_3|brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_4|brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_5|brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_6|brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_7|brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_8|brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_9|brick_wall_hole_2_0_clone_23_clone_clone_25|brick_wall_hole_2_0_clone_23_clone_clone_26_clone_clone|brick_wall_hole_2_0_clone_23_clone_clone_26_clone_clone_0|brick_wall_hole_2_0_clone_23_clone_clone_3|brick_wall_hole_2_0_clone_23_clone_clone_4|brick_wall_hole_2_0_clone_23_clone_clone_5|brick_wall_hole_2_0_clone_23_clone_clone_5_clone|brick_wall_hole_2_0_clone_23_clone_clone_5_clone_0|brick_wall_hole_2_0_clone_23_clone_clone_5_clone_1|brick_wall_hole_2_0_clone_23_clone_clone_5_clone_2|brick_wall_hole_2_0_clone_23_clone_clone_5_clone_clone|brick_wall_hole_2_0_clone_3|brick_wall_hole_2_0_clone_3_clone_clone_0|brick_wall_hole_2_0_clone_3_clone_clone_1|brick_wall_hole_2_0_clone_3_clone_clone_clone_0|brick_wall_hole_2_0_clone_3_clone_clone_clone_1|brick_wall_hole_2_0_clone_3_clone_clone_clone_10|brick_wall_hole_2_0_clone_3_clone_clone_clone_10_clone|brick_wall_hole_2_0_clone_3_clone_clone_clone_11|brick_wall_hole_2_0_clone_3_clone_clone_clone_12|brick_wall_hole_2_0_clone_3_clone_clone_clone_2|brick_wall_hole_2_0_clone_3_clone_clone_clone_3|brick_wall_hole_2_0_clone_3_clone_clone_clone_4|brick_wall_hole_2_0_clone_3_clone_clone_clone_5|brick_wall_hole_2_0_clone_3_clone_clone_clone_6|brick_wall_hole_2_0_clone_3_clone_clone_clone_7|brick_wall_hole_2_0_clone_3_clone_clone_clone_8|brick_wall_hole_2_0_clone_3_clone_clone_clone_9|brick_wall_hole_2_0_clone_4|brick_wall_hole_2_0_clone_5|brick_wall_hole_2_0_clone_6|brick_wall_hole_2_0_clone_7|brick_wall_hole_2_0_clone_8|brick_wall_hole_2_clone | duplicate_instance=False
+  uri=model://brick_wall_hole_6/brick_wall_hole_6.dae | resolved=/home/ni/SYX/lrae_ws/supplementary_models/brick_wall_hole_6/brick_wall_hole_6.dae | exists=True | source=supplementary | size=10591 | instances=brick_wall_hole_6|brick_wall_hole_6_clone_2 | duplicate_instance=False
+  uri=model://number1/meshes/number.dae | resolved=/home/ni/SYX/lrae_ws/osrf_models/number1/meshes/number.dae | exists=True | source=osrf | size=5362 | instances=number3|number4|number6 | duplicate_instance=False
+  uri=model://number3/materials/scripts | resolved=/home/ni/SYX/lrae_ws/osrf_models/number3/materials/scripts | exists=True | source=osrf | size=- | instances=number3 | duplicate_instance=False
+  uri=model://number3/materials/textures | resolved=/home/ni/SYX/lrae_ws/osrf_models/number3/materials/textures | exists=True | source=osrf | size=- | instances=number3 | duplicate_instance=False
+  uri=model://number4/materials/scripts | resolved=/home/ni/SYX/lrae_ws/osrf_models/number4/materials/scripts | exists=True | source=osrf | size=- | instances=number4 | duplicate_instance=False
+  uri=model://number4/materials/textures | resolved=/home/ni/SYX/lrae_ws/osrf_models/number4/materials/textures | exists=True | source=osrf | size=- | instances=number4 | duplicate_instance=False
+  uri=model://number6/materials/scripts | resolved=/home/ni/SYX/lrae_ws/osrf_models/number6/materials/scripts | exists=True | source=osrf | size=- | instances=number6 | duplicate_instance=False
+  uri=model://number6/materials/textures | resolved=/home/ni/SYX/lrae_ws/osrf_models/number6/materials/textures | exists=True | source=osrf | size=- | instances=number6 | duplicate_instance=False
+  uri=model://pine_tree/materials/scripts/ | resolved=/home/ni/SYX/lrae_ws/osrf_models/pine_tree/materials/scripts | exists=True | source=osrf | size=- | instances=pine_tree_0 | duplicate_instance=False
+  uri=model://pine_tree/materials/textures/ | resolved=/home/ni/SYX/lrae_ws/osrf_models/pine_tree/materials/textures | exists=True | source=osrf | size=- | instances=pine_tree_0 | duplicate_instance=False
+  uri=model://pine_tree/meshes/pine_tree.dae | resolved=/home/ni/SYX/lrae_ws/osrf_models/pine_tree/meshes/pine_tree.dae | exists=True | source=osrf | size=90918 | instances=pine_tree_0 | duplicate_instance=False
+  uri=model://suv/meshes/suv.obj | resolved=/home/ni/SYX/lrae_ws/osrf_models/suv/meshes/suv.obj | exists=True | source=osrf | size=146513 | instances=suv_clone_0_clone|suv_clone_clone_clone|suv_clone_clone_clone_clone|suv_clone_clone_clone_clone_0|suv_clone_clone_clone_clone_1|suv_clone_clone_clone_clone_2|suv_clone_clone_clone_clone_3|suv_clone_clone_clone_clone_4|suv_clone_clone_clone_clone_5|suv_clone_clone_clone_clone_5_clone|suv_clone_clone_clone_clone_5_clone_0|suv_clone_clone_clone_clone_5_clone_1|suv_clone_clone_clone_clone_6|suv_clone_clone_clone_clone_7 | duplicate_instance=False
+
+link_child_name_conflicts:
+  model=brick_wall_hole_6 link=brick_wall_hole_6 name=brick_wall_hole_6 types=visual+collision
+  model=brick_wall_hole_6_clone_2 link=brick_wall_hole_6 name=brick_wall_hole_6 types=visual+collision
+  model=brick_wall_hole_2_0_clone link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_0 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_1 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_2 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_3 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_4 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_5 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_6 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_7 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_8 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_10 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_11 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_12 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_13 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_2 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_3 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_4 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_5 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_10 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_11 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_12 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_13 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_14 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_15 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_16 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_17 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_18 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_19 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_20 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_21 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_22 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_23 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_24 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_25 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_5_clone link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_5_clone_0 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_5_clone_1 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_5_clone_2 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_10_clone link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_clone link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_26_clone_clone link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_26_clone_clone_0 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_1_clone link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_16_clone link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_16_clone_0 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_24_clone link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_0 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_0 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_0 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_1 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_2 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_3 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_4 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_5 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_6 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_7 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_8 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_9 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_10 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_11 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_12 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_13 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_14 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_15 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_16 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_17 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_18 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_19 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_24_clone_1_clone_1_clone_clone_20 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_3_clone_clone_clone_0 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_3_clone_clone_clone_1 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_3_clone_clone_clone_2 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_3_clone_clone_clone_3 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_3_clone_clone_clone_4 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_3_clone_clone_clone_5 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_3_clone_clone_clone_6 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_3_clone_clone_clone_7 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_3_clone_clone_clone_8 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_3_clone_clone_clone_9 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_3_clone_clone_clone_10 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_23_clone_clone_5_clone_clone link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_3_clone_clone_clone_10_clone link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_3_clone_clone_clone_11 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_3_clone_clone_clone_12 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_3_clone_clone_0 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+  model=brick_wall_hole_2_0_clone_3_clone_clone_1 link=brick_wall_hole_2 name=brick_wall_hole_2 types=visual+collision
+
+plugins:
+  none

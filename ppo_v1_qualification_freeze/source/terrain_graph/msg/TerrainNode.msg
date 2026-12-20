@@ -1,0 +1,10 @@
+int32 id
+geometry_msgs/Point position
+float32 terrain_risk
+bool terrain_known
+float32 neighborhood_mean_risk
+float32 neighborhood_max_risk
+float32 unknown_ratio
+float32 frontier_utility
+float32 normalized_frontier_utility
+bool visited

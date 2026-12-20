@@ -1,0 +1,302 @@
+wall_timestamp,ros_timestamp,map_sequence,valid,reason,current_node_id,actual_selected_id,frontier_only_id,distance_aware_id,terrain_aware_instantaneous_id,kept_by_hysteresis,target_switched,actual_frontier_utility,actual_terrain_risk,actual_path_distance,actual_path_mean_risk,actual_path_max_risk,actual_score,frontier_frontier_utility,frontier_terrain_risk,frontier_path_distance,frontier_path_mean_risk,frontier_path_max_risk,frontier_score,distance_frontier_utility,distance_terrain_risk,distance_path_distance,distance_path_mean_risk,distance_path_max_risk,distance_score,terrain_instant_frontier_utility,terrain_instant_terrain_risk,terrain_instant_path_distance,terrain_instant_path_mean_risk,terrain_instant_path_max_risk,terrain_instant_score,actual_differs_frontier_only,actual_differs_distance_aware
+1789827503.549748,4847.112,4,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827504.7940812,4848.13,5,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827506.0610569,4849.123,6,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827507.3548815,4850.128,7,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827508.647383,4851.112,8,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827509.9339507,4852.112,9,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827511.2382228,4853.112,10,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827512.5336719,4854.112,11,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827513.8107255,4855.112,12,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827515.0978675,4856.112,13,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827516.3929353,4857.112,14,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827517.6873255,4858.131,15,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827518.9801445,4859.112,16,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827520.2673337,4860.112,17,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827521.5420816,4861.112,18,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827522.8395042,4862.13,19,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827524.1302807,4863.112,20,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827525.421475,4864.112,21,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827526.7089794,4865.112,22,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827527.9903793,4866.112,23,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827529.2790656,4867.112,24,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827530.5597477,4868.112,25,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827531.8617268,4869.112,26,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827533.159692,4870.112,27,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827534.4574218,4871.112,28,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827535.7456644,4872.113,29,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827537.0238085,4873.112,30,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827538.3127356,4874.112,31,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827539.6051793,4875.112,32,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827540.9049323,4876.112,33,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827542.1964455,4877.135,34,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827543.476564,4878.112,35,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827544.769564,4879.112,36,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827546.043049,4880.141,37,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827547.3351688,4881.112,38,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827548.6062841,4882.112,39,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827549.904671,4883.112,40,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827551.2052698,4884.112,41,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827552.4985554,4885.112,42,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827553.8111463,4886.112,43,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827555.0693836,4887.119,44,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827556.363672,4888.132,45,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827557.6603873,4889.112,46,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827558.9511425,4890.112,47,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827560.240073,4891.112,48,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827561.527539,4892.112,49,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827562.8131542,4893.112,50,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827564.115451,4894.112,51,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827565.4105232,4895.132,52,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827566.703937,4896.113,53,False,no candidate,5,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827567.9830549,4897.112,54,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827569.2653959,4898.112,55,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827570.547525,4899.13,56,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827571.8245175,4900.13,57,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827573.138896,4901.112,58,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827574.4062111,4902.112,59,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827575.7018952,4903.112,60,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827576.9980972,4904.112,61,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827578.2904565,4905.112,62,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827579.571533,4906.112,63,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827580.8556428,4907.112,64,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827582.1426609,4908.112,65,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827583.4271746,4909.112,66,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827584.7196493,4910.112,67,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827586.0274189,4911.112,68,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827587.3129838,4912.129,69,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827588.5985696,4913.112,70,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827589.8874016,4914.131,71,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827591.1463952,4915.112,72,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827592.4588397,4916.112,73,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827593.7277114,4917.112,74,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827595.0054436,4918.132,75,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827596.3149095,4919.132,76,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827597.5787067,4920.131,77,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827598.8780363,4921.129,78,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827600.165012,4922.14,79,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827601.4734838,4923.131,80,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827602.7217937,4924.132,81,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827604.0006597,4925.131,82,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827605.2764735,4926.131,83,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827606.5574489,4927.131,84,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827607.835686,4928.13,85,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827609.1192122,4929.13,86,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827610.392851,4930.132,87,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827611.668894,4931.13,88,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827612.9224288,4932.13,89,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827614.198241,4933.131,90,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827615.4631186,4934.134,91,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827616.74716,4935.135,92,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827618.0208046,4936.13,93,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827619.2782233,4937.131,94,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827620.550918,4938.13,95,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827621.8158808,4939.132,96,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827623.0842943,4940.13,97,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827624.3394086,4941.131,98,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827625.6001782,4942.133,99,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827626.8688378,4943.131,100,False,no candidate,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827628.1400132,4944.131,101,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827629.4083486,4945.13,102,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827630.644984,4946.13,103,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827631.9074783,4947.137,104,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827633.1660988,4948.131,105,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827634.4281533,4949.13,106,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827635.6869602,4950.131,107,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827636.9474723,4951.132,108,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827638.1936805,4952.131,109,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827639.4446807,4953.132,110,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827640.691762,4954.131,111,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827641.9411776,4955.132,112,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827643.1864402,4956.136,113,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827644.439167,4957.133,114,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827645.6853597,4958.132,115,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827646.9356105,4959.131,116,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827648.193641,4960.132,117,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827649.441295,4961.13,118,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827650.693843,4962.13,119,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827651.9500272,4963.13,120,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827653.201328,4964.132,121,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827654.4612567,4965.131,122,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827655.716658,4966.137,123,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827656.9747365,4967.131,124,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827658.2379708,4968.131,125,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827659.5001702,4969.131,126,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827660.761931,4970.132,127,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827662.0196297,4971.131,128,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827663.2648191,4972.132,129,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827664.5291903,4973.132,130,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827665.7986867,4974.132,131,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827667.0638192,4975.132,132,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827668.3223143,4976.131,133,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827669.5901358,4977.131,134,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827670.8591137,4978.131,135,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827672.1134517,4979.132,136,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827673.3785744,4980.135,137,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827674.6370845,4981.132,138,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827675.8885722,4982.132,139,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827677.1487012,4983.132,140,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827678.4116125,4984.132,141,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827679.6671076,4985.131,142,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827680.930778,4986.13,143,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827682.1881163,4987.13,144,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827683.4541981,4988.132,145,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827684.7055275,4989.125,146,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827685.9405355,4990.126,147,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827687.1949472,4991.136,148,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827688.441647,4992.134,149,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827689.697861,4993.131,150,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827690.9427257,4994.126,151,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827692.196047,4995.134,152,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827693.4152577,4996.125,153,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827694.667731,4997.132,154,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827695.9221127,4998.126,155,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827697.172184,4999.125,156,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827698.4513147,5000.128,157,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827699.6842253,5001.129,158,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827700.9402444,5002.126,159,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827702.2015417,5003.125,160,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827703.4570572,5004.126,161,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827704.7264736,5005.126,162,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827705.9642289,5006.126,163,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827707.2148464,5007.127,164,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827708.4639478,5008.125,165,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827709.7173553,5009.13,166,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827710.9749413,5010.126,167,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827712.2331722,5011.125,168,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827713.479605,5012.127,169,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827714.7408507,5013.129,170,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827715.9980974,5014.126,171,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827717.2366815,5015.125,172,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827718.4844046,5016.125,173,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827719.7266028,5017.125,174,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827720.9760954,5018.126,175,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827722.2177622,5019.127,176,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827723.4642956,5020.127,177,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827724.713223,5021.126,178,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827725.9695427,5022.126,179,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827727.2240007,5023.126,180,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827728.4714904,5024.126,181,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827729.7157242,5025.128,182,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827730.9602015,5026.125,183,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827732.209672,5027.126,184,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827733.9026318,5028.126,185,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827735.1537633,5029.125,186,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827736.400179,5030.126,187,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827737.6520293,5031.125,188,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827738.9037428,5032.127,189,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827740.160338,5033.125,190,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827741.3988788,5034.125,191,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827742.645859,5035.125,192,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827743.8949564,5036.127,193,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827745.1404166,5037.125,194,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827746.3735812,5038.126,195,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827747.6179566,5039.125,196,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827748.861646,5040.125,197,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827750.0983,5041.125,198,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827751.3282182,5042.125,199,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827752.5579176,5043.127,200,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827753.7942379,5044.124,201,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827755.0314167,5045.126,202,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827756.2714052,5046.127,203,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827757.5168898,5047.126,204,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827758.7566142,5048.125,205,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827759.9860134,5049.126,206,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827761.226704,5050.126,207,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827762.4696348,5051.125,208,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827763.7070274,5052.125,209,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827764.9619315,5053.127,210,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827766.207259,5054.127,211,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827767.4342444,5055.132,212,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827768.6756265,5056.126,213,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827769.8885844,5057.126,214,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827771.1416512,5058.13,215,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827772.3650644,5059.131,216,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827773.5821512,5060.125,217,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827774.793965,5061.125,218,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827776.0104003,5062.127,219,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827777.221484,5063.126,220,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827778.438243,5064.131,221,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827779.6546135,5065.132,222,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827780.8764348,5066.126,223,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827782.0705016,5067.127,224,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827783.3050818,5068.126,225,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827784.5016975,5069.126,226,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827785.7414653,5070.125,227,True,selected highest terrain-aware score,2,12,12,12,12,False,False,1.0,0.051020409911870956,4.4721360206604,0.051020409911870956,0.051020409911870956,0.6744897950440645,1.0,0.051020409911870956,4.4721360206604,0.051020409911870956,0.051020409911870956,0.6744897950440645,1.0,0.051020409911870956,4.4721360206604,0.051020409911870956,0.051020409911870956,0.6744897950440645,1.0,0.051020409911870956,4.4721360206604,0.051020409911870956,0.051020409911870956,0.6744897950440645,False,False
+1789827786.9585047,5071.128,228,True,reselected: previous target disappeared,2,3,3,3,3,False,True,0.959276020526886,0.051020409911870956,2.8284270763397217,0.051020409911870956,0.051020409911870956,0.744029161993805,0.959276020526886,0.051020409911870956,2.8284270763397217,0.051020409911870956,0.051020409911870956,0.744029161993805,0.959276020526886,0.051020409911870956,2.8284270763397217,0.051020409911870956,0.051020409911870956,0.744029161993805,0.959276020526886,0.051020409911870956,2.8284270763397217,0.051020409911870956,0.051020409911870956,0.744029161993805,False,False
+1789827788.1775641,5072.127,229,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827789.3995898,5073.126,230,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827790.602269,5074.127,231,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827791.8381314,5075.126,232,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827793.056725,5076.127,233,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827794.2735357,5077.128,234,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827795.4899495,5078.126,235,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827796.70445,5079.127,236,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827797.9264917,5080.13,237,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827799.1467986,5081.127,238,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827800.3613675,5082.126,239,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827801.5742877,5083.126,240,True,selected highest terrain-aware score,2,7,7,7,7,False,False,0.7382199168205261,0.051020409911870956,2.0,0.051020409911870956,0.051020409911870956,0.41270971186459066,0.7382199168205261,0.051020409911870956,2.0,0.051020409911870956,0.051020409911870956,0.41270971186459066,0.7382199168205261,0.051020409911870956,2.0,0.051020409911870956,0.051020409911870956,0.41270971186459066,0.7382199168205261,0.051020409911870956,2.0,0.051020409911870956,0.051020409911870956,0.41270971186459066,False,False
+1789827802.78423,5084.144,241,True,kept current best target,2,7,7,7,7,False,False,0.7487179636955261,0.051020409911870956,2.0,0.051020409911870956,0.051020409911870956,0.42320775873959066,0.7487179636955261,0.051020409911870956,2.0,0.051020409911870956,0.051020409911870956,0.42320775873959066,0.7487179636955261,0.051020409911870956,2.0,0.051020409911870956,0.051020409911870956,0.42320775873959066,0.7487179636955261,0.051020409911870956,2.0,0.051020409911870956,0.051020409911870956,0.42320775873959066,False,False
+1789827804.000297,5085.136,242,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827805.21626,5086.136,243,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827806.4314053,5087.133,244,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827807.6429842,5088.127,245,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827808.8557994,5089.128,246,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827810.0760942,5090.133,247,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827811.29366,5091.13,248,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827812.5140135,5092.129,249,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827813.7320468,5093.135,250,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827814.947893,5094.142,251,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827816.16787,5095.138,252,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827817.3812802,5096.135,253,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827818.5851927,5097.142,254,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827819.798526,5098.137,255,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827821.0098348,5099.135,256,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827822.2216802,5100.138,257,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827823.444505,5101.137,258,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827824.6566768,5102.136,259,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827825.8682654,5103.136,260,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827827.0871282,5104.136,261,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827828.3027027,5105.134,262,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827829.5171626,5106.127,263,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827830.7347162,5107.127,264,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827831.9538286,5108.128,265,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827833.171864,5109.135,266,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827834.3842914,5110.128,267,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827835.6029072,5111.138,268,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827836.814352,5112.136,269,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827838.028686,5113.129,270,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827839.2450092,5114.136,271,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827840.4598248,5115.129,272,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827841.6751122,5116.136,273,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827842.892228,5117.128,274,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827844.1088552,5118.13,275,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827845.3242052,5119.127,276,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827846.5402374,5120.129,277,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827847.761429,5121.135,278,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827848.9768682,5122.127,279,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827850.1896906,5123.128,280,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827851.410033,5124.129,281,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827852.6120696,5125.127,282,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827853.825191,5126.127,283,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827855.0407524,5127.135,284,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827856.2633815,5128.129,285,False,all candidates unreachable,2,,,,,False,False,,,,,,,,,,,,,,,,,,,,,,,,,False,False
+1789827857.4857917,5129.128,286,True,selected highest terrain-aware score,2,7,7,7,7,False,False,0.804713785648346,0.051020409911870956,2.0,0.051020409911870956,0.051020409911870956,0.4792035806924104,0.804713785648346,0.051020409911870956,2.0,0.051020409911870956,0.051020409911870956,0.4792035806924104,0.804713785648346,0.051020409911870956,2.0,0.051020409911870956,0.051020409911870956,0.4792035806924104,0.804713785648346,0.051020409911870956,2.0,0.051020409911870956,0.051020409911870956,0.4792035806924104,False,False
+1789827858.708619,5130.135,287,True,kept current best target,2,7,7,7,7,False,False,0.8040540814399719,0.051020409911870956,2.0,0.051020409911870956,0.051020409911870956,0.4785438764840364,0.8040540814399719,0.051020409911870956,2.0,0.051020409911870956,0.051020409911870956,0.4785438764840364,0.8040540814399719,0.051020409911870956,2.0,0.051020409911870956,0.051020409911870956,0.4785438764840364,0.8040540814399719,0.051020409911870956,2.0,0.051020409911870956,0.051020409911870956,0.4785438764840364,False,False
+1789827859.92625,5131.13,288,True,reselected: previous target disappeared,5,25,25,25,25,False,True,1.0,0.051020409911870956,2.8284270763397217,0.051020409911870956,0.051020409911870956,0.6744897950440645,1.0,0.051020409911870956,2.8284270763397217,0.051020409911870956,0.051020409911870956,0.6744897950440645,1.0,0.051020409911870956,2.8284270763397217,0.051020409911870956,0.051020409911870956,0.6744897950440645,1.0,0.051020409911870956,2.8284270763397217,0.051020409911870956,0.051020409911870956,0.6744897950440645,False,False
+1789827861.1439826,5132.131,289,True,kept current best target,5,25,23,25,25,False,False,0.9909909963607788,0.051020409911870956,2.8284270763397217,0.051020409911870956,0.051020409911870956,0.7533487606793642,1.0,0.051020409911870956,4.0,0.051020409911870956,0.051020409911870956,0.6744897950440645,0.9909909963607788,0.051020409911870956,2.8284270763397217,0.051020409911870956,0.051020409911870956,0.7533487606793642,0.9909909963607788,0.051020409911870956,2.8284270763397217,0.051020409911870956,0.051020409911870956,0.7533487606793642,True,False
+1789827862.3589385,5133.13,290,True,kept current best target,5,25,25,25,25,False,False,0.9911242723464966,0.051020409911870956,2.8284270763397217,0.051020409911870956,0.051020409911870956,0.6656140673905611,0.9911242723464966,0.051020409911870956,2.8284270763397217,0.051020409911870956,0.051020409911870956,0.6656140673905611,0.9911242723464966,0.051020409911870956,2.8284270763397217,0.051020409911870956,0.051020409911870956,0.6656140673905611,0.9911242723464966,0.051020409911870956,2.8284270763397217,0.051020409911870956,0.051020409911870956,0.6656140673905611,False,False
+1789827863.5776758,5134.13,291,True,kept current best target,5,25,23,25,25,False,False,0.9294403791427612,0.051020409911870956,2.8284270763397217,0.051020409911870956,0.051020409911870956,0.7728253704260212,1.0,0.051020409911870956,6.4721360206604,0.051020409911870956,0.051020409911870956,0.6744897950440645,0.9294403791427612,0.051020409911870956,2.8284270763397217,0.051020409911870956,0.051020409911870956,0.7728253704260212,0.9294403791427612,0.051020409911870956,2.8284270763397217,0.051020409911870956,0.051020409911870956,0.7728253704260212,True,False
+1789827865.210541,5135.15,292,True,kept previous target by hysteresis,5,25,23,23,23,True,False,0.895061731338501,0.051020409911870956,2.8284270763397217,0.051020409911870956,0.051020409911870956,0.8114376445060713,1.0,0.051020409911870956,5.656854152679443,0.051020409911870956,0.051020409911870956,0.858262031291076,1.0,0.051020409911870956,5.656854152679443,0.051020409911870956,0.051020409911870956,0.858262031291076,1.0,0.051020409911870956,5.656854152679443,0.051020409911870956,0.051020409911870956,0.858262031291076,True,True
+1789827866.4257393,5136.134,293,True,switched: new target exceeded margin,0,23,23,23,23,False,True,1.0,0.051020409911870956,4.4721360206604,0.051020409911870956,0.051020409911870956,0.8744897950440645,1.0,0.051020409911870956,4.4721360206604,0.051020409911870956,0.051020409911870956,0.8744897950440645,1.0,0.051020409911870956,4.4721360206604,0.051020409911870956,0.051020409911870956,0.8744897950440645,1.0,0.051020409911870956,4.4721360206604,0.051020409911870956,0.051020409911870956,0.8744897950440645,False,False
+1789827867.6421475,5137.135,294,True,kept current best target,0,23,23,23,23,False,False,1.0,0.051020409911870956,4.4721360206604,0.051020409911870956,0.051020409911870956,0.8744897950440645,1.0,0.051020409911870956,4.4721360206604,0.051020409911870956,0.051020409911870956,0.8744897950440645,1.0,0.051020409911870956,4.4721360206604,0.051020409911870956,0.051020409911870956,0.8744897950440645,1.0,0.051020409911870956,4.4721360206604,0.051020409911870956,0.051020409911870956,0.8744897950440645,False,False
+1789827868.8548167,5138.135,295,True,kept current best target,0,23,23,23,23,False,False,1.0,0.051020409911870956,4.4721360206604,0.051020409911870956,0.051020409911870956,0.8874629856339805,1.0,0.051020409911870956,4.4721360206604,0.051020409911870956,0.051020409911870956,0.8874629856339805,1.0,0.051020409911870956,4.4721360206604,0.051020409911870956,0.051020409911870956,0.8874629856339805,1.0,0.051020409911870956,4.4721360206604,0.051020409911870956,0.051020409911870956,0.8874629856339805,False,False
+1789827870.0654573,5139.136,296,True,kept previous target by hysteresis,12,23,23,25,25,True,False,1.0,0.051020409911870956,4.828427076339722,0.051020409911870956,0.051020409911870956,0.8665228849582951,1.0,0.051020409911870956,4.828427076339722,0.051020409911870956,0.051020409911870956,0.8665228849582951,0.9700315594673157,0.051020409911870956,2.0,0.051020409911870956,0.051020409911870956,0.8997999956179926,0.9700315594673157,0.051020409911870956,2.0,0.051020409911870956,0.051020409911870956,0.8997999956179926,False,True
+1789827871.280807,5140.136,297,True,kept previous target by hysteresis,12,23,23,25,25,True,False,1.0,0.051020409911870956,4.828427076339722,0.051020409911870956,0.051020409911870956,0.8514485019281177,1.0,0.051020409911870956,4.828427076339722,0.051020409911870956,0.051020409911870956,0.8514485019281177,0.9953917264938354,0.051020409911870956,2.0,0.051020409911870956,0.051020409911870956,0.9189161486864079,0.9953917264938354,0.051020409911870956,2.0,0.051020409911870956,0.051020409911870956,0.9189161486864079,False,True
+1789827872.4962611,5141.139,298,True,kept previous target by hysteresis,12,23,25,25,25,True,False,0.991150438785553,0.051020409911870956,4.828427076339722,0.051020409911870956,0.051020409911870956,0.8332853254873445,1.0,0.051020409911870956,2.0,0.051020409911870956,0.051020409911870956,0.9196665964124277,1.0,0.051020409911870956,2.0,0.051020409911870956,0.051020409911870956,0.9196665964124277,1.0,0.051020409911870956,2.0,0.051020409911870956,0.051020409911870956,0.9196665964124277,True,True
+1789827873.7281945,5142.14,299,True,kept previous target by hysteresis,12,23,61,25,25,True,False,0.970802903175354,0.051020409911870956,4.828427076339722,0.051020409911870956,0.051020409911870956,0.8129377898771455,1.0,0.051020409911870956,4.4721360206604,0.051020409911870956,0.051020409911870956,0.851901394359883,0.9897810220718384,0.051020409911870956,2.0,0.051020409911870956,0.051020409911870956,0.909447618484266,0.9897810220718384,0.051020409911870956,2.0,0.051020409911870956,0.051020409911870956,0.909447618484266,True,True
+1789827874.9562762,5143.139,300,True,kept previous target by hysteresis,12,23,61,25,25,True,False,0.9341917037963867,0.051020409911870956,2.0,0.051020409911870956,0.051020409911870956,0.8623289501544629,1.0,0.051020409911870956,4.4721360206604,0.051020409911870956,0.051020409911870956,0.8708423437300529,0.9656652212142944,0.051020409911870956,2.0,0.051020409911870956,0.051020409911870956,0.8938024675723706,0.9656652212142944,0.051020409911870956,2.0,0.051020409911870956,0.051020409911870956,0.8938024675723706,True,True
+1789827876.1856213,5144.14,301,True,kept previous target by hysteresis,12,23,61,25,25,True,False,0.9188445806503296,0.051020409911870956,2.0,0.051020409911870956,0.051020409911870956,0.8469818270084057,1.0,0.051020409911870956,4.4721360206604,0.051020409911870956,0.051020409911870956,0.8708423437300529,0.9504814147949219,0.051020409911870956,2.0,0.051020409911870956,0.051020409911870956,0.878618661152998,0.9504814147949219,0.051020409911870956,2.0,0.051020409911870956,0.051020409911870956,0.878618661152998,True,True
+1789827877.4172578,5145.141,302,True,switched: new target exceeded margin,12,40,40,40,40,False,True,1.0,0.051020409911870956,2.8284270763397217,0.051020409911870956,0.051020409911870956,0.9089373931636622,1.0,0.051020409911870956,2.8284270763397217,0.051020409911870956,0.051020409911870956,0.9089373931636622,1.0,0.051020409911870956,2.8284270763397217,0.051020409911870956,0.051020409911870956,0.9089373931636622,1.0,0.051020409911870956,2.8284270763397217,0.051020409911870956,0.051020409911870956,0.9089373931636622,False,False
+1789827878.653101,5146.127,303,True,kept current best target,12,40,40,40,40,False,False,1.0,0.051020409911870956,2.8284270763397217,0.051020409911870956,0.051020409911870956,0.9089373931636622,1.0,0.051020409911870956,2.8284270763397217,0.051020409911870956,0.051020409911870956,0.9089373931636622,1.0,0.051020409911870956,2.8284270763397217,0.051020409911870956,0.051020409911870956,0.9089373931636622,1.0,0.051020409911870956,2.8284270763397217,0.051020409911870956,0.051020409911870956,0.9089373931636622,False,False
+1789827879.882985,5147.143,304,True,kept previous target by hysteresis,12,40,61,61,61,True,False,0.9830268621444702,0.051020409911870956,4.0,0.051020409911870956,0.051020409911870956,0.8904346188484533,1.0,0.051020409911870956,4.4721360206604,0.051020409911870956,0.051020409911870956,0.8994897950440646,1.0,0.051020409911870956,4.4721360206604,0.051020409911870956,0.051020409911870956,0.8994897950440646,1.0,0.051020409911870956,4.4721360206604,0.051020409911870956,0.051020409911870956,0.8994897950440646,True,True

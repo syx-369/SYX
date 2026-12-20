@@ -1,0 +1,6 @@
+{
+  "error": "CalledProcessError(2, ['/usr/bin/python3', '/home/ni/SYX/LRAE/terrain_graph/scripts/run_ppo_episode.py', '--scene', '1', '--run-dir', '/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v1_matched_eval/scene1_smoke_20260922/episodes/block001_ppo', '--episode-index', '1', '--seed', '4777', '--checkpoint', '/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v1_longtrain/scene1_seed4777_long/checkpoints/final.pt', '--max-steps', '16', '--max-sim-time', '300', '--success-known-area-gain', '150', '--startup-timeout-wall', '240.0', '--max-wall-time', '1200.0', '--deterministic'])",
+  "finished_utc": "2026-09-22T08:15:23.886223+00:00",
+  "pid": 2,
+  "status": "FAILED"
+}

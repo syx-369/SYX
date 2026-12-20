@@ -2,10 +2,10 @@
 # 冻结资格批次串行启动，避免 Gazebo/ROS 进程互扰。
 set -euo pipefail
 
-cd /home/ni/SYX/LRAE
+cd "$(dirname "${BASH_SOURCE[0]}")/../.."
 source terrain_graph/scripts/benchmark_env.sh
 
-run_root=/home/ni/SYX/LRAE/terrain_graph/artifacts/known_goal_v31_guard_hold_qualification_20261013
+run_root="${PWD}"/terrain_graph/artifacts/known_goal_v31_guard_hold_qualification_20261013
 if [[ ! -f "${run_root}/protocol.json" ]]; then
   echo "缺少冻结协议，拒绝启动" >&2
   exit 2

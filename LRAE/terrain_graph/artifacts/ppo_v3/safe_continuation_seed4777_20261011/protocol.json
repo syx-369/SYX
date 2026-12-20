@@ -1,0 +1,26 @@
+{
+  "checkpoint_version": "Terrain-Graph-Goal-PPO-v3",
+  "map_fusion": "cross",
+  "map_patch": "3x32x32 live /plane_OccMap crop",
+  "max_decisions_per_episode": 20,
+  "max_episodes": 12,
+  "network_node_features": 7,
+  "reward": "progress+arrival-travel-actual_risk-unknown-risk-failure",
+  "rollout_gate": ">=32 transitions and >=16 K>=2 decisions",
+  "seed": 4777,
+  "target_trained_transitions": 64,
+  "task_config": "known_goal_scene1_v0.yaml",
+  "update_config": {
+    "learning_rate": 0.0001,
+    "minibatch_size": 16,
+    "ppo_epochs": 1,
+    "value_coef": 0.02
+  },
+  "update_gate": {
+    "max_approx_kl": 0.03,
+    "max_clip_fraction": 0.2,
+    "max_mean_categorical_kl": 0.05
+  },
+  "update_profile": "conservative",
+  "version": "Terrain-Graph-Goal-PPO-v3"
+}

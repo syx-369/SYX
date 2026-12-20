@@ -1,0 +1,2 @@
+episode_index,phase,run_id,episode_reward,known_area_gain_m2,exploration_ratio,success,path_length_m,terrain_cost_risk_m,failure_count,checkpoint_updates
+0,smoke,v3_final_started,22.76275362349682,218.16001733779942,1.0,True,4.238902586856554,1.2920729593497253,1,16

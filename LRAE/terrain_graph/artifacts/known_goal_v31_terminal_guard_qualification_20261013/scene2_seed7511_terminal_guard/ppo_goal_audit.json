@@ -1,0 +1,69 @@
+{
+  "checkpoint_path": "/home/ni/SYX/LRAE/terrain_graph/artifacts/known_goal_v31_terminal_guard_qualification_20261013/frozen/after.pt",
+  "policy_hash": "98bff27a6620a69bde592fb455b88f600417fbfba58925db579609a74d932bd8",
+  "ppo_reward": 24.376623516277796,
+  "ppo_transitions": 5,
+  "reward_terms": [
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": 2.0497436332914276,
+      "terrain_risk": -0.023606552843978373,
+      "travel": -0.42961925925579303,
+      "unknown_risk": -0.2445256926436916
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": 6.339890361707267,
+      "terrain_risk": -0.16352215108797266,
+      "travel": -1.3304754872837277,
+      "unknown_risk": -0.048461822754021805
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": 4.109780853998691,
+      "terrain_risk": -0.11416923612302488,
+      "travel": -0.8685186398983913,
+      "unknown_risk": -0.0
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": 0.4096054042028674,
+      "terrain_risk": -0.07818382647433098,
+      "travel": -0.12767772487098947,
+      "unknown_risk": -0.0
+    },
+    {
+      "arrival": 15.0,
+      "failure": 0.0,
+      "progress": 0.20475004600372304,
+      "terrain_risk": -0.09749566045484936,
+      "travel": -0.21089072923540933,
+      "unknown_risk": -0.0
+    }
+  ],
+  "terminal_finalization": {
+    "changed": false,
+    "reward_delta": 0.0
+  },
+  "trajectory_risk": {
+    "blocked_distance_m": 0.0,
+    "distance_m": 14.927545936082112,
+    "frame_mismatch_distance_m": 0.0,
+    "ignored_invalid_count": 0,
+    "ignored_jump_count": 0,
+    "ignored_time_count": 0,
+    "known_distance_m": 13.461489196555345,
+    "known_fraction": 0.901788495858312,
+    "max_risk": 0.37755102040816324,
+    "risk_integral_m": 0.9693547239315338,
+    "risk_per_known_m": 0.07200947159542954,
+    "sample_count": 711,
+    "source": "online_plane_OccMap_sampled_at_odometry_pose",
+    "stale_map_distance_m": 0.0,
+    "unknown_distance_m": 1.4660567395267743
+  }
+}

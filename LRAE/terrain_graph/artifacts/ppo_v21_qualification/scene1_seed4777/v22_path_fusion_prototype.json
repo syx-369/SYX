@@ -1,0 +1,200 @@
+{
+  "cost_formula": "0.25*distance_norm + 2*mean_risk + max_risk + 0.5*integrated_risk_norm",
+  "real_k_ge_2_states": 411,
+  "source_checkpoint": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v21_qualification/scene1_seed4777/checkpoints/latest.pt",
+  "variants": {
+    "0.0": {
+      "change_from_v21": {
+        "action_flip_rate": 0,
+        "mean_total_variation": 0.0
+      },
+      "path_risk_swap": {
+        "action_flip_rate": 0,
+        "max_total_variation": 0.007292306516319513,
+        "mean_total_variation": 0.0012430286189325142
+      },
+      "policy": {
+        "fraction_max_probability_above_0_95": 0.2384428223844282,
+        "mean_max_probability": 0.6356755159704645,
+        "mean_normalized_entropy": 0.29343658986170573
+      },
+      "selected_path": {
+        "selected_cost": 0.9591708470933556,
+        "selected_distance_m": 8.450037294930786,
+        "selected_integrated_risk": 1.7770676474383345,
+        "selected_max_risk": 0.4444609984139166,
+        "selected_mean_risk": 0.2198418831664417
+      },
+      "states": 411
+    },
+    "0.1": {
+      "change_from_v21": {
+        "action_flip_rate": 0.004866180048661801,
+        "mean_total_variation": 0.0037293095584099325
+      },
+      "path_risk_swap": {
+        "action_flip_rate": 0.004866180048661801,
+        "max_total_variation": 0.016878319904208183,
+        "mean_total_variation": 0.0033777823143178514
+      },
+      "policy": {
+        "fraction_max_probability_above_0_95": 0.2360097323600973,
+        "mean_max_probability": 0.6360174064001027,
+        "mean_normalized_entropy": 0.29317629104325643
+      },
+      "selected_path": {
+        "selected_cost": 0.9581561070207479,
+        "selected_distance_m": 8.444022365440127,
+        "selected_integrated_risk": 1.7749871505278572,
+        "selected_max_risk": 0.44388996706391776,
+        "selected_mean_risk": 0.21965182853270923
+      },
+      "states": 411
+    },
+    "0.25": {
+      "change_from_v21": {
+        "action_flip_rate": 0.024330900243309004,
+        "mean_total_variation": 0.009329840677495392
+      },
+      "path_risk_swap": {
+        "action_flip_rate": 0.029197080291970802,
+        "max_total_variation": 0.049349553883075714,
+        "mean_total_variation": 0.010216182337927737
+      },
+      "policy": {
+        "fraction_max_probability_above_0_95": 0.2360097323600973,
+        "mean_max_probability": 0.6366842463793836,
+        "mean_normalized_entropy": 0.29277419641968977
+      },
+      "selected_path": {
+        "selected_cost": 0.9482164080628622,
+        "selected_distance_m": 8.44255977129414,
+        "selected_integrated_risk": 1.7517839258969048,
+        "selected_max_risk": 0.44056308878599293,
+        "selected_mean_risk": 0.21649500911413203
+      },
+      "states": 411
+    },
+    "0.5": {
+      "change_from_v21": {
+        "action_flip_rate": 0.029197080291970802,
+        "mean_total_variation": 0.018676631307016505
+      },
+      "path_risk_swap": {
+        "action_flip_rate": 0.043795620437956206,
+        "max_total_variation": 0.10119657218456268,
+        "mean_total_variation": 0.021628090230181946
+      },
+      "policy": {
+        "fraction_max_probability_above_0_95": 0.2360097323600973,
+        "mean_max_probability": 0.6380148795036794,
+        "mean_normalized_entropy": 0.29207303183083483
+      },
+      "selected_path": {
+        "selected_cost": 0.9446880646716178,
+        "selected_distance_m": 8.437693591245479,
+        "selected_integrated_risk": 1.7445431360727524,
+        "selected_max_risk": 0.43927206147978776,
+        "selected_mean_risk": 0.215436812879474
+      },
+      "states": 411
+    },
+    "0.75": {
+      "change_from_v21": {
+        "action_flip_rate": 0.038929440389294405,
+        "mean_total_variation": 0.028030712049789203
+      },
+      "path_risk_swap": {
+        "action_flip_rate": 0.0705596107055961,
+        "max_total_variation": 0.14991094172000885,
+        "mean_total_variation": 0.03301764504180025
+      },
+      "policy": {
+        "fraction_max_probability_above_0_95": 0.2384428223844282,
+        "mean_max_probability": 0.6392612614807132,
+        "mean_normalized_entropy": 0.29133332128049355
+      },
+      "selected_path": {
+        "selected_cost": 0.9417801457740493,
+        "selected_distance_m": 8.469220153896767,
+        "selected_integrated_risk": 1.7364971517203678,
+        "selected_max_risk": 0.4388748222640251,
+        "selected_mean_risk": 0.21413324031325953
+      },
+      "states": 411
+    },
+    "1.0": {
+      "change_from_v21": {
+        "action_flip_rate": 0.06082725060827251,
+        "mean_total_variation": 0.03738302984502332
+      },
+      "path_risk_swap": {
+        "action_flip_rate": 0.1070559610705596,
+        "max_total_variation": 0.20314796268939972,
+        "mean_total_variation": 0.04436232807631447
+      },
+      "policy": {
+        "fraction_max_probability_above_0_95": 0.2384428223844282,
+        "mean_max_probability": 0.640497809742779,
+        "mean_normalized_entropy": 0.2905556207499772
+      },
+      "selected_path": {
+        "selected_cost": 0.9343587222901103,
+        "selected_distance_m": 8.502145343743392,
+        "selected_integrated_risk": 1.7148629835563962,
+        "selected_max_risk": 0.4372858656910214,
+        "selected_mean_risk": 0.21124932951401096
+      },
+      "states": 411
+    },
+    "1.5": {
+      "change_from_v21": {
+        "action_flip_rate": 0.0851581508515815,
+        "mean_total_variation": 0.05604849720494308
+      },
+      "path_risk_swap": {
+        "action_flip_rate": 0.1362530413625304,
+        "max_total_variation": 0.31491032242774963,
+        "mean_total_variation": 0.06680161586179797
+      },
+      "policy": {
+        "fraction_max_probability_above_0_95": 0.2360097323600973,
+        "mean_max_probability": 0.6431272228921416,
+        "mean_normalized_entropy": 0.28888980167278133
+      },
+      "selected_path": {
+        "selected_cost": 0.9286652889415404,
+        "selected_distance_m": 8.484935460009424,
+        "selected_integrated_risk": 1.6934607795672305,
+        "selected_max_risk": 0.43549828932885704,
+        "selected_mean_risk": 0.20948394560627878
+      },
+      "states": 411
+    },
+    "2.0": {
+      "change_from_v21": {
+        "action_flip_rate": 0.11435523114355231,
+        "mean_total_variation": 0.0746026035072748
+      },
+      "path_risk_swap": {
+        "action_flip_rate": 0.17518248175182483,
+        "max_total_variation": 0.4196864366531372,
+        "mean_total_variation": 0.0888172470399267
+      },
+      "policy": {
+        "fraction_max_probability_above_0_95": 0.2360097323600973,
+        "mean_max_probability": 0.6453850810980275,
+        "mean_normalized_entropy": 0.287085734536078
+      },
+      "selected_path": {
+        "selected_cost": 0.9150555805708769,
+        "selected_distance_m": 8.567346676132685,
+        "selected_integrated_risk": 1.6592587097856177,
+        "selected_max_risk": 0.4318983090946274,
+        "selected_mean_risk": 0.20443530868901957
+      },
+      "states": 411
+    }
+  },
+  "version": "Terrain-Graph-PPO-v2.2-path-fusion-prototype-v1"
+}

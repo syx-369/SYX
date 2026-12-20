@@ -1,0 +1,24 @@
+{
+  "audit": {
+    "checkpoint_update_count": 0,
+    "model_parameter_sha256": "311ae47e1f82343f2d9357b1ebca9a3bf99fc981ae82b846882dbddb901a21be",
+    "optimizer_update_count": 0
+  },
+  "checkpoint": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v2_qualification/scene1_seed4777/checkpoints/initial.pt",
+  "checkpoint_sha256": "a02ccee2d46421236786b5cf0df4958b9df2798ba3da47398c3be8baf91387e4",
+  "metadata": {
+    "compatible_tensor_count": 48,
+    "consumed_training_episodes": [],
+    "initialized_from": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v1_longtrain/scene1_seed4777_long/checkpoints/final.pt",
+    "new_v2_tensors": [
+      "path_encoder.0.bias",
+      "path_encoder.0.weight",
+      "path_encoder.2.bias",
+      "path_encoder.2.weight"
+    ],
+    "trained_decision_transitions": 0,
+    "trained_transitions": 0,
+    "v1_checkpoint_sha256": "4c104f914ac9582470a3184b8bfe3bab72220a37b4f0bd6dc623ccfb9fb87540",
+    "v1_model_parameter_sha256": null
+  }
+}

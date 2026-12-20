@@ -1,0 +1,24 @@
+{
+  "checkpoint": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v3/safe_continuation_seed4777_20261011/checkpoints/latest.pt",
+  "checkpoint_sha256": "6b9f1bf43931eade2990fcc72dd89e68aa6f635113fbbd9e6157491ac984ef60",
+  "diagnostic_trial": "lr1e-4_epoch1_mb16_vc02",
+  "note": "仅为可续训 checkpoint；未增加任何新的 Gazebo transition",
+  "source_decision_count": 31,
+  "source_episodes": [
+    "episode001",
+    "episode002",
+    "episode003",
+    "episode004",
+    "episode005"
+  ],
+  "source_initial_parameter_sha256": "41ef15ed95ce05d0207cb61f3c8b39fef2c80efff437ae5181e7b9794a050290",
+  "source_rollout_count": 35,
+  "update_config": {
+    "learning_rate": 0.0001,
+    "minibatch_size": 16,
+    "ppo_epochs": 1,
+    "value_coef": 0.02
+  },
+  "update_profile": "conservative",
+  "version": "Terrain-Graph-Goal-PPO-v3-safe-continuation"
+}

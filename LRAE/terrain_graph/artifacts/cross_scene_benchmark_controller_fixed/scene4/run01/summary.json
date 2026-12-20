@@ -1,0 +1,334 @@
+{
+  "baseline_name": "Greedy-Terrain-v1",
+  "declared_start_pose_xyz": [
+    0.0,
+    0.0,
+    0.5
+  ],
+  "exploration_efficiency": {
+    "known_area_gain_m2": 299.7000238180166,
+    "known_area_gain_per_meter_m2_per_m": 20.094999265095968,
+    "known_area_gain_per_sim_second_m2_per_s": 0.9990000793933885,
+    "travelled_distance_m": 14.914159481388031
+  },
+  "exploration_outcome": "PRODUCED_VALID_TARGETS",
+  "failure_classes": {
+    "TARGET_DISAPPEARED": 5
+  },
+  "failure_reasons": {
+    "CANCELLED: greedy target became invalid": 1,
+    "CANCELLED: target became visited": 2,
+    "CANCELLED: target disappeared": 2
+  },
+  "git_commit": "0fe3c911d22bc230960c304f1d43102d0989c3d9",
+  "known_area": {
+    "end_below_peak": true,
+    "end_m2": 336.42002673626,
+    "gain_m2": 299.7000238180166,
+    "peak_m2": 338.85002692937906,
+    "peak_minus_end_m2": 2.4300001931190423,
+    "start_m2": 36.720002918243466
+  },
+  "known_area_definition": "known_cells * grid.info.resolution^2；分辨率由地图消息决定，不在分析代码中硬编码",
+  "manifest_sha256": "67419089cac38c10620ae633b15c65310f5602d213f6fa02a699f7b9eaf38fc2",
+  "map_resolution_m": 0.30000001192092896,
+  "mode": "full",
+  "progress": {
+    "frontier_cells": {
+      "delta": 2013.0,
+      "end": 2147.0,
+      "maximum": 2156.0,
+      "minimum": 134.0,
+      "start": 134.0
+    },
+    "frontier_clusters": {
+      "delta": 7.0,
+      "end": 45.0,
+      "maximum": 46.0,
+      "minimum": 8.0,
+      "start": 38.0
+    },
+    "known_area_m2": {
+      "delta": 299.7000238180166,
+      "end": 336.42002673626,
+      "maximum": 338.85002692937906,
+      "minimum": 36.720002918243466,
+      "start": 36.720002918243466
+    },
+    "known_cells": {
+      "delta": 3330.0,
+      "end": 3738.0,
+      "maximum": 3765.0,
+      "minimum": 408.0,
+      "start": 408.0
+    },
+    "travelled_distance_m": {
+      "delta": 14.914159481388031,
+      "end": 15.13027379128919,
+      "maximum": 15.13027379128919,
+      "minimum": 0.2161143099011575,
+      "start": 0.2161143099011575
+    },
+    "visited_nodes": {
+      "delta": 6.0,
+      "end": 7.0,
+      "maximum": 8.0,
+      "minimum": 1.0,
+      "start": 1.0
+    }
+  },
+  "random_seed": null,
+  "random_seed_supported": false,
+  "run_id": "run01",
+  "run_status": "VALID",
+  "runtime_health": {
+    "degradation": {
+      "available": true,
+      "first_half_rows": 150,
+      "gazebo_rtf": {
+        "delta": -0.0013600002559028823,
+        "first_half_mean": 0.5892583514578197,
+        "relative_change": -0.0023079863909238694,
+        "second_half_mean": 0.5878983512019168
+      },
+      "local_planner_hz_sim": {
+        "delta": 0.0,
+        "first_half_mean": 2.0,
+        "relative_change": 0.0,
+        "second_half_mean": 2.0
+      },
+      "plane_hz_sim": {
+        "delta": -0.30450331125827823,
+        "first_half_mean": 4.98,
+        "relative_change": -0.06114524322455386,
+        "second_half_mean": 4.675496688741722
+      },
+      "registered_hz_sim": {
+        "delta": -0.317836644591611,
+        "first_half_mean": 4.993333333333333,
+        "relative_change": -0.06365219851634399,
+        "second_half_mean": 4.675496688741722
+      },
+      "second_half_rows": 151,
+      "sensor_conversion_cpu": {
+        "delta": 56.5396821192053,
+        "first_half_mean": 34.808,
+        "relative_change": 1.6243300999541859,
+        "second_half_mean": 91.3476821192053
+      },
+      "velodyne_hz_sim": {
+        "delta": 0.0,
+        "first_half_mean": 10.0,
+        "relative_change": 0.0,
+        "second_half_mean": 10.0
+      }
+    },
+    "fitplane_cpu": {
+      "count": 301,
+      "maximum": 10.5,
+      "mean": 6.638538205980066,
+      "minimum": 2.4,
+      "std": 1.0733450628551777
+    },
+    "gazebo_rtf": {
+      "count": 301,
+      "maximum": 0.6101183765499939,
+      "mean": 0.5885760921932305,
+      "minimum": 0.4725064985010084,
+      "std": 0.010857421917306665
+    },
+    "greedy_hz_sim": {
+      "count": 301,
+      "maximum": 1.0,
+      "mean": 1.0,
+      "minimum": 1.0,
+      "std": 0.0
+    },
+    "informative_graph_hz_sim": {
+      "count": 301,
+      "maximum": 1.0,
+      "mean": 1.0,
+      "minimum": 1.0,
+      "std": 0.0
+    },
+    "local_planner_hz_sim": {
+      "count": 301,
+      "maximum": 2.0,
+      "mean": 2.0,
+      "minimum": 2.0,
+      "std": 0.0
+    },
+    "plane_hz_sim": {
+      "count": 301,
+      "maximum": 8.0,
+      "mean": 4.827242524916944,
+      "minimum": 2.0,
+      "std": 0.4788434686069257
+    },
+    "registered_hz_sim": {
+      "count": 301,
+      "maximum": 5.0,
+      "mean": 4.833887043189368,
+      "minimum": 3.0,
+      "std": 0.38100388536429103
+    },
+    "resources": {
+      "available": true,
+      "fitplane_cpu_percent": {
+        "count": 251,
+        "maximum": 10.9,
+        "mean": 6.6426294820717136,
+        "minimum": 3.0,
+        "std": 1.356016348286425
+      },
+      "fitplane_rss_bytes": {
+        "count": 251,
+        "maximum": 85712896.0,
+        "mean": 77058929.21115538,
+        "minimum": 57815040.0,
+        "std": 4497129.089644374
+      },
+      "greedy_selector_cpu_percent": {
+        "count": 251,
+        "maximum": 4.0,
+        "mean": 3.0709163346613546,
+        "minimum": 2.5,
+        "std": 0.3185980822604421
+      },
+      "gzserver_cpu_percent": {
+        "count": 251,
+        "maximum": 75.2,
+        "mean": 63.167729083665336,
+        "minimum": 60.3,
+        "std": 1.3209145171675951
+      },
+      "gzserver_rss_bytes": {
+        "count": 251,
+        "maximum": 1956904960.0,
+        "mean": 1956889506.1673307,
+        "minimum": 1956380672.0,
+        "std": 65613.49656822333
+      },
+      "gzserver_rss_first_half_bytes": 1956873928.704,
+      "gzserver_rss_growth_bytes": 31031.296000003815,
+      "gzserver_rss_growth_ratio": 1.5857585685428007e-05,
+      "gzserver_rss_second_half_bytes": 1956904960.0,
+      "informative_graph_cpu_percent": {
+        "count": 251,
+        "maximum": 4.5,
+        "mean": 2.934661354581673,
+        "minimum": 1.5,
+        "std": 0.5207581288329309
+      },
+      "local_planner_cpu_percent": {
+        "count": 251,
+        "maximum": 2.5,
+        "mean": 1.6677290836653387,
+        "minimum": 1.0,
+        "std": 0.3126076265831739
+      },
+      "sample_count": 251,
+      "sensor_conversion_cpu_percent": {
+        "count": 251,
+        "maximum": 103.0,
+        "mean": 63.233466135458166,
+        "minimum": 5.4,
+        "std": 32.334372253404915
+      },
+      "sensor_conversion_rss_bytes": {
+        "count": 251,
+        "maximum": 378511360.0,
+        "mean": 231467570.99601594,
+        "minimum": 62312448.0,
+        "std": 87271296.87724108
+      },
+      "system_available_bytes": {
+        "count": 251,
+        "maximum": 19305074688.0,
+        "mean": 13602856046.151394,
+        "minimum": 11945209856.0,
+        "std": 1190697504.010075
+      },
+      "system_cpu_percent": {
+        "count": 251,
+        "maximum": 34.4,
+        "mean": 13.681274900398407,
+        "minimum": 8.5,
+        "std": 3.7337707204588324
+      },
+      "window_filtered": true
+    },
+    "sensor_conversion_cpu": {
+      "count": 301,
+      "maximum": 103.3,
+      "mean": 63.171760797342195,
+      "minimum": 4.7,
+      "std": 32.47971255205896
+    },
+    "velodyne_hz_sim": {
+      "count": 301,
+      "maximum": 10.0,
+      "mean": 10.0,
+      "minimum": 10.0,
+      "std": 0.0
+    }
+  },
+  "scene_id": 4,
+  "simulation_duration_s": 300.0,
+  "smoke_pass": true,
+  "targets": {
+    "active_at_end_count": 0,
+    "active_target_at_time_limit": null,
+    "cancel_rate_per_selected": 0.5555555555555556,
+    "cancelled_count": 5,
+    "completed_count": 9,
+    "failed_count": 0,
+    "failed_or_timeout_count": 0,
+    "failure_rate_per_selected": 0.0,
+    "max_executed_path_risk": 0.051020409911870956,
+    "mean_selected_path_risk": 0.051020409911870956,
+    "mean_selected_target_terrain_risk": 0.051020409911870956,
+    "reach_rate_per_selected": 0.4444444444444444,
+    "reached_count": 4,
+    "selected_count": 9,
+    "timeout_count": 0,
+    "timeout_rate_per_selected": 0.0
+  },
+  "termination_reason": "TIME_LIMIT",
+  "terrain_decisions": {
+    "actual_target_decision_events": 14,
+    "frame_change_ratio_vs_distance_aware": 0.7,
+    "frame_change_ratio_vs_frontier_only": 0.8366666666666667,
+    "frames_changed_vs_distance_aware": 210,
+    "frames_changed_vs_frontier_only": 251,
+    "target_events_changed_vs_distance_aware": 0,
+    "target_events_changed_vs_frontier_only": 4,
+    "valid_graph_frames": 300
+  },
+  "validation": {
+    "exploration_produced_valid_target": true,
+    "frozen_parameters": {
+      "checked_parameter_count": 36,
+      "code_default_verified_by_manifest": [
+        "greedy_selector/tie_epsilon"
+      ],
+      "mismatches": [],
+      "passed": true
+    },
+    "health_checks": {
+      "at_least_one_valid_target": true,
+      "frozen_parameters_match": true,
+      "gazebo_rtf_mean_at_least_0_2": true,
+      "graph_mean_at_least_0_5hz_sim": true,
+      "greedy_mean_at_least_0_5hz_sim": true,
+      "no_safe_stop": true,
+      "pathFollower_is_cmd_vel_publisher": true,
+      "plane_mean_at_least_1hz_sim": true,
+      "planner_produced_paths": true,
+      "termination_is_time_limit": true,
+      "velodyne_mean_at_least_5hz_sim": true
+    },
+    "infrastructure_pass": true
+  },
+  "wall_duration_s": 509.8958201408386
+}

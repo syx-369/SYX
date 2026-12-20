@@ -1,0 +1,31 @@
+{
+  "checkpoint_version": "Terrain-Graph-PPO-v2.2",
+  "episode_limits": {
+    "candidate_wait_timeout_sim_s": 20.0,
+    "coverage_map_topic": "/terrain_graph/global_known_map",
+    "initial_observation_settle_sim_s": 2.0,
+    "mask_failed_entry_edges": true,
+    "max_sim_time_s": 850.0,
+    "max_steps": 100,
+    "progress_grace_time_s": 10.0,
+    "progress_min_distance_m": 0.75,
+    "progress_timeout_s": 30.0,
+    "revisit_exclusion_radius_m": 1.5,
+    "trajectory_sample_spacing_m": 0.5,
+    "use_global_frontier_memory": true
+  },
+  "episode_profile": "long_horizon_repair",
+  "maximum_episodes": 30,
+  "path_planner": "terrain_astar",
+  "scene": 1,
+  "seed": 4777,
+  "spawn": [
+    -14,
+    -14,
+    0.3
+  ],
+  "started_utc": "2026-09-27T07:58:31.144655+00:00",
+  "target_trained_transitions": 400,
+  "update_rule": ">=64 transitions 且 >=32 个 K>=2；只在回合之间更新",
+  "version": "Terrain-Graph-PPO-v22-short-qualification-v1"
+}

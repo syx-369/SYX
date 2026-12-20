@@ -1,0 +1,42 @@
+{
+  "checkpoint": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_qualification/scene1_seed4777_attempt2/checkpoints/update_002.pt",
+  "checkpoint_sha256": "4896fedaf0a63bf2c622e3e46d08557add0ceb0f22e5507908a90ea6dba442b6",
+  "consumed_episodes": [
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_qualification/scene1_seed4777_attempt2/train/train001",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_qualification/scene1_seed4777_attempt2/train/train002",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_qualification/scene1_seed4777_attempt2/train/train003",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_qualification/scene1_seed4777_attempt2/train/train004",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_qualification/scene1_seed4777_attempt2/train/train005",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_qualification/scene1_seed4777_attempt2/train/train006",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_qualification/scene1_seed4777_attempt2/train/train007",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_qualification/scene1_seed4777_attempt2/train/train008",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_qualification/scene1_seed4777_attempt2/train/train009",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_qualification/scene1_seed4777_attempt2/train/train010",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_qualification/scene1_seed4777_attempt2/train/train011",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_qualification/scene1_seed4777_attempt2/train/train012",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_qualification/scene1_seed4777_attempt2/train/train013",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_qualification/scene1_seed4777_attempt2/train/train014",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_qualification/scene1_seed4777_attempt2/train/train015",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_qualification/scene1_seed4777_attempt2/train/train016"
+  ],
+  "created_utc": "2026-09-24T05:36:04.789496+00:00",
+  "metrics": {
+    "advantage_mean": -0.008540114387869835,
+    "advantage_std": 7.641227722167969,
+    "approx_kl": 0.055832136422395706,
+    "clip_fraction": 0.2,
+    "decision_transitions": 69,
+    "entropy": 1.0774317681628598,
+    "explained_variance": 0.7438497820336336,
+    "grad_norm": 300.5206796646118,
+    "learning_rate": 0.0003,
+    "optimizer_updates": 80,
+    "path_encoder_parameter_delta_l2": 0.11941907554864883,
+    "policy_loss": 0.040852632834139514,
+    "rollout_return_mean": 56.757930755615234,
+    "rollout_updates": 2,
+    "total_loss": 14.924012055431376,
+    "transitions": 74,
+    "value_loss": 29.787867497920978
+  }
+}

@@ -1,0 +1,24 @@
+# 原 observation/network/reward 从 drl_v0 YAML 原样加载；这里只覆盖 PPO 与 horizon。
+ppo:
+  learning_rate: 0.0003
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_coef: 0.2
+  entropy_coef: 0.01
+  value_coef: 0.5
+  max_grad_norm: 1.0
+  ppo_epochs: 4
+  minibatch_size: 8
+  rollout_size: 64
+  minimum_decisions: 32
+  seed: 4777
+episode:
+  max_steps: 16
+  max_sim_time_s: 300.0
+  success_known_area_gain_m2: 150.0
+qualification:
+  minimum_transitions: 128
+  minimum_decisions: 50
+  max_episodes: 80
+  evaluation_episodes: 5
+  random_episodes: 5

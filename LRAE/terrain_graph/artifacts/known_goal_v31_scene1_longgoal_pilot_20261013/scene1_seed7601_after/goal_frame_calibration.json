@@ -1,0 +1,16 @@
+{
+  "goal_map_xy": [
+    25.988964808423937,
+    26.007892262591795
+  ],
+  "map_to_world": {
+    "r00": 0.9999999248485519,
+    "r01": 0.0003876890740278352,
+    "r10": -0.0003876890740917894,
+    "r11": 0.9999999248485598,
+    "tx": -13.999045830984299,
+    "ty": -13.997814670358057
+  },
+  "source": "configured initial spawn pose and first SLAM odometry",
+  "uses_gazebo_world_ground_truth": false
+}

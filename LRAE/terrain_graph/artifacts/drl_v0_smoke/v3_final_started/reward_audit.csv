@@ -1,0 +1,3 @@
+phase,run_id,step,reward_online,reward_recomputed,absolute_error,passed,area_reward,distance_penalty,terrain_penalty,failure_penalty,success_bonus
+smoke,v3_final_started,1,-1.7875225019473557,-1.7875225019473557,0.0,True,0.2250000178813938,-0.006301447699417134,-0.006221072129332279,-2.0,0.0
+smoke,v3_final_started,2,24.550276125444178,24.550276125444178,0.0,True,20.007001590013537,-0.20453194482874948,-0.2521935197406128,-0.0,5.0

@@ -1,0 +1,65 @@
+{
+  "checkpoint": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v1_longtrain/scene1_seed4777_long/checkpoints/final.pt",
+  "checkpoint_sha256": "4c104f914ac9582470a3184b8bfe3bab72220a37b4f0bd6dc623ccfb9fb87540",
+  "checkpoint_update_count": 852,
+  "episodes_root": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v1_matched_eval/scene1_finalpt_10x2_20260922/episodes",
+  "experiment": "Terrain Feature Counterfactual Sensitivity Audit",
+  "invariants": [
+    "不启动 ROS/Gazebo",
+    "不训练或写 checkpoint",
+    "图结构、候选集合、action mask 和非 terrain node feature 不变",
+    "ActionCandidate 中的真实 node/path risk 仅用于结果解释，不输入模型"
+  ],
+  "model_parameter_sha256": "3a5509a1ec37cb1f80f449e971cd5903557373e0f211ead724a6f751728fe267",
+  "shuffle_seed": 20260922,
+  "source_files": [
+    {
+      "path": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v1_matched_eval/scene1_finalpt_10x2_20260922/episodes/block001_ppo/audit_events.jsonl",
+      "sha256": "b0cb7900bb3e0222cda18d56000853f1ecb5f4d579dc7b2ee0728d55d3e63f52"
+    },
+    {
+      "path": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v1_matched_eval/scene1_finalpt_10x2_20260922/episodes/block002_ppo/audit_events.jsonl",
+      "sha256": "9c74a9fbe25f8c0ae4ec8dd490bbf0cc4629e3b36c51397b58a0275ea27791aa"
+    },
+    {
+      "path": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v1_matched_eval/scene1_finalpt_10x2_20260922/episodes/block003_ppo/audit_events.jsonl",
+      "sha256": "49aafeb03382b326d0afaabda4c7e66f8c761cc46fb8ff2590018ac4cb7b86e3"
+    },
+    {
+      "path": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v1_matched_eval/scene1_finalpt_10x2_20260922/episodes/block004_ppo/audit_events.jsonl",
+      "sha256": "a0532bd59923d0b4bc47850f5041a13d976176541e8bae177c72c5c11ec53032"
+    },
+    {
+      "path": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v1_matched_eval/scene1_finalpt_10x2_20260922/episodes/block005_ppo/audit_events.jsonl",
+      "sha256": "0ed93ec31d27ef73364ddbe05d4b3bf6ebbbc5a89d58c90e91894da3e11e58c1"
+    },
+    {
+      "path": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v1_matched_eval/scene1_finalpt_10x2_20260922/episodes/block006_ppo/audit_events.jsonl",
+      "sha256": "d0fcf19237996263f2e9f3899a10c832f073d98b5ee9505ebe5024048b7bc69b"
+    },
+    {
+      "path": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v1_matched_eval/scene1_finalpt_10x2_20260922/episodes/block007_ppo/audit_events.jsonl",
+      "sha256": "11b715b1a226083dce7bea8295f40cd22daf64ca94d40fc3c5a781722dff8f48"
+    },
+    {
+      "path": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v1_matched_eval/scene1_finalpt_10x2_20260922/episodes/block008_ppo/audit_events.jsonl",
+      "sha256": "c263e658b3c140f2ab93e000248bba5e64555bde18d3ea7f9edddad4724a8eac"
+    },
+    {
+      "path": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v1_matched_eval/scene1_finalpt_10x2_20260922/episodes/block009_ppo/audit_events.jsonl",
+      "sha256": "e1e673cd87c3bb7886c95ea34483a39015c2e23d2bd18ab51e547b0f916fb6d9"
+    },
+    {
+      "path": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v1_matched_eval/scene1_finalpt_10x2_20260922/episodes/block010_ppo/audit_events.jsonl",
+      "sha256": "2a5ea331646073a01bbd369a91047ddf8b4cd640a2069485d2c21b494e496d79"
+    }
+  ],
+  "started_utc": "2026-09-22T10:50:43.317832+00:00",
+  "state_filter": "正式 matched evaluation 的 PPO action 且 K>=2",
+  "states": 115,
+  "variants": {
+    "shuffle": "在状态内置乱所有节点 terrain_risk，其他输入不变；32 次/状态",
+    "state_mean": "所有节点 terrain_risk 替换为该状态节点均值",
+    "zero": "所有节点 terrain_risk 输入置为 0"
+  }
+}

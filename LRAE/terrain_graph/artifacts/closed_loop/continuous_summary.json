@@ -1,0 +1,250 @@
+{
+  "cycles": {
+    "actual_travel_distance_sum_m": 37.69649252320313,
+    "cancelled": 1,
+    "failed": 0,
+    "reached": 7,
+    "recorded": 8,
+    "records": [
+      {
+        "accepted_time": "1921.22",
+        "actual_travel_distance": "0.0002165895280009659",
+        "cancel_reason": "goal tolerance reached",
+        "execution_duration": "0.20000000000004547",
+        "finished_time": "1921.42",
+        "initial_frontier_utility": "0.7840467095375061",
+        "initial_path_distance": "2.0",
+        "initial_path_risk": "0.13657771050930023",
+        "initial_score": "0.6584629416465759",
+        "result": "REACHED",
+        "selected_time": "1921.15",
+        "target_id": "59",
+        "target_sequence": "1",
+        "target_x": "6.0",
+        "target_y": "4.0"
+      },
+      {
+        "accepted_time": "1953.22",
+        "actual_travel_distance": "2.8994014252050544",
+        "cancel_reason": "goal tolerance reached",
+        "execution_duration": "14.099999999999909",
+        "finished_time": "1967.32",
+        "initial_frontier_utility": "0.8375734090805054",
+        "initial_path_distance": "2.8284270763397217",
+        "initial_path_risk": "0.3311224579811096",
+        "initial_score": "0.6126554012298584",
+        "result": "REACHED",
+        "selected_time": "1953.139",
+        "target_id": "42",
+        "target_sequence": "2",
+        "target_x": "2.0",
+        "target_y": "6.0"
+      },
+      {
+        "accepted_time": "1968.42",
+        "actual_travel_distance": "3.6102405214046023",
+        "cancel_reason": "goal tolerance reached",
+        "execution_duration": "15.399999999999864",
+        "finished_time": "1983.82",
+        "initial_frontier_utility": "0.8299180269241333",
+        "initial_path_distance": "2.0",
+        "initial_path_risk": "0.08299319446086884",
+        "initial_score": "0.5840192437171936",
+        "result": "REACHED",
+        "selected_time": "1968.141",
+        "target_id": "88",
+        "target_sequence": "3",
+        "target_x": "2.0",
+        "target_y": "10.0"
+      },
+      {
+        "accepted_time": "1984.92",
+        "actual_travel_distance": "4.929506073957931",
+        "cancel_reason": "goal tolerance reached",
+        "execution_duration": "20.09999999999991",
+        "finished_time": "2005.02",
+        "initial_frontier_utility": "0.8603895902633667",
+        "initial_path_distance": "2.0",
+        "initial_path_risk": "0.0",
+        "initial_score": "0.7418915033340454",
+        "result": "REACHED",
+        "selected_time": "1984.145",
+        "target_id": "183",
+        "target_sequence": "4",
+        "target_x": "6.0",
+        "target_y": "12.0"
+      },
+      {
+        "accepted_time": "2006.12",
+        "actual_travel_distance": "1.005169090345908",
+        "cancel_reason": "target disappeared",
+        "execution_duration": "5.100000000000136",
+        "finished_time": "2011.22",
+        "initial_frontier_utility": "0.9885277152061462",
+        "initial_path_distance": "6.4721360206604",
+        "initial_path_risk": "0.015360774464400281",
+        "initial_score": "0.8713143467903137",
+        "result": "CANCELLED",
+        "selected_time": "2005.146",
+        "target_id": "312",
+        "target_sequence": "5",
+        "target_x": "12.0",
+        "target_y": "12.0"
+      },
+      {
+        "accepted_time": "2012.32",
+        "actual_travel_distance": "6.47971760585547",
+        "cancel_reason": "goal tolerance reached",
+        "execution_duration": "27.600000000000136",
+        "finished_time": "2039.92",
+        "initial_frontier_utility": "1.0",
+        "initial_path_distance": "2.0",
+        "initial_path_risk": "0.39047619700431824",
+        "initial_score": "0.8254135251045227",
+        "result": "REACHED",
+        "selected_time": "2012.15",
+        "target_id": "363",
+        "target_sequence": "6",
+        "target_x": "14.0",
+        "target_y": "12.0"
+      },
+      {
+        "accepted_time": "2041.02",
+        "actual_travel_distance": "14.323141993334623",
+        "cancel_reason": "goal tolerance reached",
+        "execution_duration": "66.59999999999991",
+        "finished_time": "2107.62",
+        "initial_frontier_utility": "0.919889509677887",
+        "initial_path_distance": "2.0",
+        "initial_path_risk": "0.25646257400512695",
+        "initial_score": "0.7156623005867004",
+        "result": "REACHED",
+        "selected_time": "2040.153",
+        "target_id": "187",
+        "target_sequence": "7",
+        "target_x": "2.0",
+        "target_y": "16.0"
+      },
+      {
+        "accepted_time": "2108.72",
+        "actual_travel_distance": "4.449099223571546",
+        "cancel_reason": "goal tolerance reached",
+        "execution_duration": "20.600000000000364",
+        "finished_time": "2129.32",
+        "initial_frontier_utility": "1.0",
+        "initial_path_distance": "2.0",
+        "initial_path_risk": "0.12517006695270538",
+        "initial_score": "0.8073870539665222",
+        "result": "REACHED",
+        "selected_time": "2108.153",
+        "target_id": "273",
+        "target_sequence": "8",
+        "target_x": "2.0",
+        "target_y": "20.0"
+      }
+    ]
+  },
+  "progress": {
+    "frontier_cells": {
+      "delta": 1289.0,
+      "end": 1289.0,
+      "maximum": 1742.0,
+      "minimum": 0.0,
+      "start": 0.0
+    },
+    "frontier_clusters": {
+      "delta": 36.0,
+      "end": 36.0,
+      "maximum": 41.0,
+      "minimum": 0.0,
+      "start": 0.0
+    },
+    "known_area_m2": {
+      "delta": 195.66001554966,
+      "end": 465.03003695726466,
+      "maximum": 491.5800390672691,
+      "minimum": 269.37002140760467,
+      "start": 269.37002140760467
+    },
+    "known_cells": {
+      "delta": 2174.0,
+      "end": 5167.0,
+      "maximum": 5462.0,
+      "minimum": 2993.0,
+      "start": 2993.0
+    },
+    "travelled_distance_m": {
+      "delta": 42.22886313318688,
+      "end": 42.229805248582366,
+      "maximum": 42.229805248582366,
+      "minimum": 0.000942115395486945,
+      "start": 0.000942115395486945
+    },
+    "visited_nodes": {
+      "delta": 17.0,
+      "end": 17.0,
+      "maximum": 17.0,
+      "minimum": 0.0,
+      "start": 0.0
+    }
+  },
+  "runtime_health": {
+    "fitplane_cpu": {
+      "maximum": 15.2,
+      "mean": 9.398678414096917,
+      "median": 9.3,
+      "minimum": 6.7
+    },
+    "gazebo_rtf": {
+      "maximum": 0.8075071275864383,
+      "mean": 0.7730011115131854,
+      "median": 0.7761917813125276,
+      "minimum": 0.6928142971638769
+    },
+    "greedy_hz_sim": {
+      "maximum": 1.0,
+      "mean": 1.0,
+      "median": 1.0,
+      "minimum": 1.0
+    },
+    "informative_graph_hz_sim": {
+      "maximum": 1.0,
+      "mean": 1.0,
+      "median": 1.0,
+      "minimum": 1.0
+    },
+    "local_planner_hz_sim": {
+      "maximum": 6.0,
+      "mean": 3.594713656387665,
+      "median": 4.0,
+      "minimum": 1.0
+    },
+    "plane_hz_sim": {
+      "maximum": 6.0,
+      "mean": 3.6343612334801763,
+      "median": 4.0,
+      "minimum": 2.0
+    },
+    "registered_hz_sim": {
+      "maximum": 5.0,
+      "mean": 3.6343612334801763,
+      "median": 4.0,
+      "minimum": 2.0
+    },
+    "sensor_conversion_cpu": {
+      "maximum": 103.9,
+      "mean": 102.42907488986785,
+      "median": 102.7,
+      "minimum": 96.2
+    },
+    "velodyne_hz_sim": {
+      "maximum": 11.0,
+      "mean": 10.0,
+      "median": 10.0,
+      "minimum": 9.0
+    }
+  },
+  "runtime_rows": 229,
+  "simulation_duration_s": 228.0,
+  "wall_duration_s": 295.1265449523926
+}

@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-cd /home/ni/SYX/LRAE
+cd "$(dirname "${BASH_SOURCE[0]}")/../.."
 source terrain_graph/scripts/benchmark_env.sh
 
-root=/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_coldstart_qualification/scene1_20x_seed8501_settle2
+root="${PWD}"/terrain_graph/artifacts/ppo_v22_coldstart_qualification/scene1_20x_seed8501_settle2
 mkdir -p "${root}"
 printf '%s\n' "$$" > "${root}/session_pid"
 exec >> "${root}/console.log" 2>&1

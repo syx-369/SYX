@@ -1,0 +1,6 @@
+seq: 21
+stamp: 
+  secs: 1731
+  nsecs: 426000000
+frame_id: "map"
+---

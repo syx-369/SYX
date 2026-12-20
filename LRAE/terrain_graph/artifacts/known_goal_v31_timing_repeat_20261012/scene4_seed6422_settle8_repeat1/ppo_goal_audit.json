@@ -1,0 +1,37 @@
+{
+  "checkpoint_path": "/home/ni/SYX/LRAE/terrain_graph/artifacts/known_goal_v31_heldout_scene4_20261011/frozen/v31_short.pt",
+  "policy_hash": "21914508f4a2ce465ea14e1c3e5387caaaabf7fef37c24aa6597ca99cd98ed80",
+  "ppo_reward": 0.2832881504427504,
+  "ppo_transitions": 1,
+  "reward_terms": [
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": 0.661785804909286,
+      "terrain_risk": -0.0,
+      "travel": -0.1892570509017497,
+      "unknown_risk": -0.18924060356478584
+    }
+  ],
+  "terminal_finalization": {
+    "changed": false,
+    "reward_delta": 0.0
+  },
+  "trajectory_risk": {
+    "blocked_distance_m": 0.0,
+    "distance_m": 0.9560444166628788,
+    "frame_mismatch_distance_m": 0.0,
+    "ignored_invalid_count": 0,
+    "ignored_jump_count": 0,
+    "ignored_time_count": 0,
+    "known_distance_m": 0.0,
+    "known_fraction": 0.0,
+    "max_risk": null,
+    "risk_integral_m": 0.0,
+    "risk_per_known_m": null,
+    "sample_count": 39,
+    "source": "online_plane_OccMap_sampled_at_odometry_pose",
+    "stale_map_distance_m": 0.0,
+    "unknown_distance_m": 0.9560444166628788
+  }
+}

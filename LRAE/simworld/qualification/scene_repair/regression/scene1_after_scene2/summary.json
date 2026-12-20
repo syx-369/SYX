@@ -1,0 +1,88 @@
+{
+  "dry_run_stop_is_2": true,
+  "duration_requested_sim_s": 20.0,
+  "enable_execution": false,
+  "error": null,
+  "exploration_launch": [
+    "roslaunch",
+    "terrain_graph",
+    "greedy_closed_loop.launch",
+    "enable_execution:=false",
+    "rviz:=false",
+    "goal_cycles_csv:=/home/ni/SYX/LRAE/simworld/qualification/scene_repair/regression/scene1_after_scene2/goal_cycles.csv",
+    "runtime_csv:=/home/ni/SYX/LRAE/simworld/qualification/scene_repair/regression/scene1_after_scene2/runtime.csv",
+    "terrain_metrics_csv:=/home/ni/SYX/LRAE/simworld/qualification/scene_repair/regression/scene1_after_scene2/terrain_graph_runtime.csv",
+    "informative_metrics_csv:=/home/ni/SYX/LRAE/simworld/qualification/scene_repair/regression/scene1_after_scene2/informative_runtime.csv",
+    "greedy_metrics_csv:=/home/ni/SYX/LRAE/simworld/qualification/scene_repair/regression/scene1_after_scene2/greedy_runtime.csv",
+    "ranking_jsonl:=/home/ni/SYX/LRAE/simworld/qualification/scene_repair/regression/scene1_after_scene2/candidate_rankings.jsonl"
+  ],
+  "gazebo_rtf": 0.788914466469943,
+  "gzserver_resources": [
+    {
+      "command": "/bin/sh /opt/ros/noetic/lib/gazebo_ros/gzserver -e ode /home/ni/SYX/lrae_ws/src/LRAE/simworld/worlds/map_scene_1.world __name:=gazebo __log:=/home/ni/SYX/LRAE/simworld/qualification/scene_repair/regression/scene1_after_scene2/logs/ros/4e0576ce-b3fc-11f1-a325-0b669a0beb5f/gazebo-2.log",
+      "cpu_percent": 0.0,
+      "pid": 339575,
+      "rss_bytes": 1687552
+    },
+    {
+      "command": "gzserver -e ode /home/ni/SYX/lrae_ws/src/LRAE/simworld/worlds/map_scene_1.world -s /opt/ros/noetic/lib/libgazebo_ros_paths_plugin.so -s /opt/ros/noetic/lib/libgazebo_ros_api_plugin.so __name:=gazebo __log:=/home/ni/SYX/LRAE/simworld/qualification/scene_repair/regression/scene1_after_scene2/logs/ros/4e0576ce-b3fc-11f1-a325-0b669a0beb5f/gazebo-2.log",
+      "cpu_percent": 40.0,
+      "pid": 339669,
+      "rss_bytes": 1674194944
+    }
+  ],
+  "levels": {
+    "A_gazebo": "PASS",
+    "B_robot": "FAIL",
+    "C_terrain": "PASS",
+    "D_exploration": "PASS"
+  },
+  "result": "FAIL",
+  "samples": {
+    "first_graph_metrics": {
+      "blocked_edge_count": "0",
+      "build_time_ms": "0.3641580115072429",
+      "edges": "1",
+      "map_height": "108",
+      "map_sequence": "2",
+      "map_width": "94",
+      "mean_edge_risk": "0.20153061224489796",
+      "mean_node_risk": "0.11734693877551021",
+      "nodes": "2",
+      "origin_x": "-2.316671848297119",
+      "origin_y": "-2.330726146697998",
+      "ros_timestamp": "1740.109",
+      "unknown_edge_ratio_mean": "0.4",
+      "wall_timestamp": "1789803180.3794901"
+    }
+  },
+  "scene": 1,
+  "simulation_duration_s": 21.048999999999978,
+  "simulation_launch": [
+    "roslaunch",
+    "terrain_graph",
+    "benchmark_scene.launch",
+    "scene_id:=1",
+    "spawn_x:=-14.0",
+    "spawn_y:=-14.0",
+    "spawn_z:=0.3"
+  ],
+  "spawn_xyz": [
+    -14.0,
+    -14.0,
+    0.3
+  ],
+  "timings_wall_s": {
+    "first_clock": 2.4079441140056588,
+    "first_frontier": 17.639208831009455,
+    "first_graph": 15.971291701018345,
+    "first_greedy": 18.613592898007482,
+    "first_lidar": 5.316298126010224,
+    "first_odom": 4.327679303998593,
+    "first_plane_map": 7.9664805280044675,
+    "first_registered": 6.494685189973097,
+    "world_properties": 3.1452332779881544
+  },
+  "total_wall_s": 66.16248412098503,
+  "wall_duration_s": 26.680965928011574
+}

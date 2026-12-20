@@ -1,0 +1,20 @@
+{
+  "version": "scene4_transfer_pair_v1",
+  "task": "/home/ni/SYX/LRAE/terrain_graph/config/known_goal_scene4_v1.yaml",
+  "task_sha256": "efae6f131771292b5d3b998c4fbff55831a28e01383e3de807523da7aa85a4a6",
+  "scene_claim": "Scene 4 未见平地拓扑；不代表不平地形泛化",
+  "seeds": [
+    6401,
+    6402
+  ],
+  "methods": [
+    "baseline",
+    "pre_update",
+    "post_update"
+  ],
+  "checkpoints_sha256": {
+    "pre_update": "84c02847e110c78693278c1063a7bc745c98362473396adc78f025b16434cffc",
+    "post_update": "c9b65d1fe6c1f2f88c8e0734b6aae560da03b91b787f54b3c0a11abdab802975"
+  },
+  "failure_policy": "无候选、超时、规划失败均原样记录；不自动重试或覆盖"
+}

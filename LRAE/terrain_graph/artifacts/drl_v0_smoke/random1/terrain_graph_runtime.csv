@@ -1,0 +1,1 @@
+wall_timestamp,ros_timestamp,map_sequence,nodes,edges,map_width,map_height,origin_x,origin_y,build_time_ms,mean_node_risk,mean_edge_risk,blocked_edge_count,unknown_edge_ratio_mean

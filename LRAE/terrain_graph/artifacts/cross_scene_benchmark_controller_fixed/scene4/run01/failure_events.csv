@@ -1,0 +1,6 @@
+ros_timestamp,source,event_type,failure_class,counts_as_failure,target_id,reason
+7028.149,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,5,greedy target became invalid
+7031.149,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,10,target disappeared
+7213.149,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,109,target disappeared
+7242.149,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,140,target became visited
+7249.149,goal_cycle,CANCELLED,TARGET_DISAPPEARED,True,107,target became visited

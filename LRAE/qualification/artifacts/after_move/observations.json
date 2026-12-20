@@ -1,0 +1,244 @@
+{
+  "topics": {
+    "/velodyne_points": {
+      "message_type": "sensor_msgs/PointCloud2",
+      "received": 116,
+      "wall_hz": 7.793236664916091,
+      "sim_hz": 10.003479471120308,
+      "frame_id": "velodyne",
+      "stamp": 1860.11,
+      "points": 13442,
+      "fields": [
+        "x",
+        "y",
+        "z",
+        "intensity",
+        "ring",
+        "time"
+      ],
+      "intensity_counts": {
+        "0.0": 13442
+      }
+    },
+    "/registered_point_cloud": {
+      "message_type": "sensor_msgs/PointCloud2",
+      "received": 58,
+      "wall_hz": 3.8934007135768405,
+      "sim_hz": 4.99430474020853,
+      "frame_id": "map",
+      "stamp": 1859.909,
+      "points": 22899,
+      "fields": [
+        "x",
+        "y",
+        "z"
+      ]
+    },
+    "/plane_OccMap": {
+      "message_type": "nav_msgs/OccupancyGrid",
+      "received": 60,
+      "wall_hz": 3.9851932686529605,
+      "sim_hz": 5.119305856833033,
+      "frame_id": "map",
+      "stamp": 1860.138,
+      "width": 95,
+      "height": 108,
+      "resolution": 0.30000001192092896,
+      "origin": [
+        -2.3161518573760986,
+        -2.3224399089813232,
+        0.0
+      ],
+      "origin_quaternion": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "value_counts": {
+        "-1": 9149,
+        "0": 8,
+        "1": 15,
+        "2": 16,
+        "3": 72,
+        "4": 58,
+        "5": 55,
+        "6": 46,
+        "7": 31,
+        "8": 14,
+        "9": 8,
+        "10": 12,
+        "11": 18,
+        "12": 25,
+        "13": 12,
+        "14": 17,
+        "15": 15,
+        "16": 14,
+        "17": 17,
+        "18": 17,
+        "19": 18,
+        "20": 13,
+        "21": 17,
+        "22": 12,
+        "23": 18,
+        "24": 20,
+        "25": 21,
+        "26": 21,
+        "27": 14,
+        "28": 15,
+        "29": 12,
+        "30": 11,
+        "31": 18,
+        "32": 14,
+        "33": 21,
+        "34": 16,
+        "35": 21,
+        "36": 13,
+        "37": 9,
+        "38": 8,
+        "39": 3,
+        "40": 5,
+        "41": 1,
+        "43": 3,
+        "44": 1,
+        "45": 1,
+        "47": 1,
+        "48": 1,
+        "51": 1,
+        "52": 1,
+        "54": 1,
+        "56": 2,
+        "59": 1,
+        "60": 1,
+        "62": 1,
+        "99": 179,
+        "100": 126
+      }
+    },
+    "/local_traversibility_ponit_cloud": {
+      "message_type": "sensor_msgs/PointCloud2",
+      "received": 60,
+      "wall_hz": 3.9851581815674226,
+      "sim_hz": 5.119305856833033,
+      "frame_id": "map",
+      "stamp": 0.0,
+      "points": 460,
+      "fields": [
+        "x",
+        "y",
+        "z",
+        "intensity"
+      ],
+      "intensity_counts": {
+        "0.20000000298023224": 378,
+        "1.0": 82
+      }
+    },
+    "/base_pose_ground_truth": {
+      "message_type": "nav_msgs/Odometry",
+      "received": 587,
+      "wall_hz": 38.95114615982617,
+      "sim_hz": 49.999999999999886,
+      "frame_id": "map",
+      "stamp": 1860.261,
+      "position": [
+        -13.300699847119304,
+        -14.172064985407744,
+        0.23480555451600227
+      ],
+      "quaternion": [
+        -0.00010118027471678714,
+        6.05965502612568e-05,
+        -0.023739554320273516,
+        0.9997181701115995
+      ],
+      "child_frame_id": "base_link"
+    },
+    "/laser_odom_init": {
+      "message_type": "nav_msgs/Odometry",
+      "received": 116,
+      "wall_hz": 7.831739406339391,
+      "sim_hz": 10.066526610644077,
+      "frame_id": "map",
+      "stamp": 1860.11,
+      "position": [
+        0.6991211978922873,
+        -0.17194651477779743,
+        -6.124925937642245e-05
+      ],
+      "quaternion": [
+        -2.529009215937738e-05,
+        7.070994655855656e-05,
+        -0.023897083290950256,
+        0.9997144211076983
+      ],
+      "child_frame_id": "sensor"
+    }
+  },
+  "tf": {
+    "world -> map": {
+      "translation": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "map -> sensor": {
+      "translation": [
+        0.6991211978922873,
+        -0.17194651477779743,
+        -6.124925937642245e-05
+      ],
+      "rotation": [
+        -2.529009215937738e-05,
+        7.070994655855656e-05,
+        -0.023897083290950256,
+        0.9997144211076983
+      ]
+    },
+    "sensor -> base_link": {
+      "translation": [
+        0.0,
+        0.0,
+        -0.3
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "base_link -> velodyne": {
+      "translation": [
+        0.0,
+        0.0,
+        0.39081
+      ],
+      "rotation": [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    },
+    "map -> odom": {
+      "error": "\"odom\" passed to lookupTransform argument source_frame does not exist. "
+    }
+  },
+  "wall_sample_seconds": 15.0,
+  "scout_world": {
+    "success": true,
+    "position": [
+      -13.300693222400634,
+      -14.1720653176698,
+      0.23480226734622653
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+Failure at 4844.426000000
+Exception thrown:Could not find a connection between 'map' and 'base_link' because they are not part of the same tree.Tf has two or more unconnected trees.
+The current list of frames is:
+Frame a_link exists with parent base_link.
+Frame inertial_link exists with parent base_link.
+Frame velodyne_base_link exists with parent base_link.
+Frame velodyne exists with parent velodyne_base_link.
+Frame front_left_wheel_link exists with parent base_link.
+Frame front_right_wheel_link exists with parent base_link.
+Frame rear_left_wheel_link exists with parent base_link.
+Frame rear_right_wheel_link exists with parent base_link.
+Frame sensor exists with parent map.
+
+Failure at 4844.426000000
+Exception thrown:Could not find a connection between 'map' and 'base_link' because they are not part of the same tree.Tf has two or more unconnected trees.
+The current list of frames is:
+Frame a_link exists with parent base_link.
+Frame inertial_link exists with parent base_link.
+Frame velodyne_base_link exists with parent base_link.
+Frame velodyne exists with parent velodyne_base_link.
+Frame front_left_wheel_link exists with parent base_link.
+Frame front_right_wheel_link exists with parent base_link.
+Frame rear_left_wheel_link exists with parent base_link.
+Frame rear_right_wheel_link exists with parent base_link.
+Frame sensor exists with parent map.
+
+At time 4845.400
+- Translation: [0.000, -0.004, -0.300]
+- Rotation: in Quaternion [0.000, -0.000, 0.003, 1.000]
+            in RPY (radian) [0.000, -0.000, 0.005]
+            in RPY (degree) [0.002, -0.000, 0.310]
+At time 4846.400
+- Translation: [0.001, -0.005, -0.300]
+- Rotation: in Quaternion [0.000, -0.000, 0.003, 1.000]
+            in RPY (radian) [0.000, -0.000, 0.007]
+            in RPY (degree) [0.001, -0.000, 0.378]
+At time 4847.400
+- Translation: [0.001, -0.006, -0.300]
+- Rotation: in Quaternion [0.000, -0.000, 0.004, 1.000]
+            in RPY (radian) [0.000, -0.000, 0.008]
+            in RPY (degree) [0.000, -0.000, 0.446]
+At time 4848.400
+- Translation: [0.001, -0.007, -0.300]
+- Rotation: in Quaternion [0.000, -0.000, 0.004, 1.000]
+            in RPY (radian) [0.000, -0.000, 0.009]
+            in RPY (degree) [0.002, -0.000, 0.513]

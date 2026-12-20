@@ -1,0 +1,12 @@
+{
+  "checkpoint_version": "Terrain-Graph-Goal-PPO-v1",
+  "max_decisions_per_episode": 20,
+  "max_episodes": 16,
+  "network_node_features": 7,
+  "reward": "progress+arrival-travel-actual_risk-unknown-risk-failure",
+  "rollout_gate": ">=32 transitions and >=16 K>=2 decisions",
+  "seed": 4777,
+  "target_trained_transitions": 64,
+  "task_config": "known_goal_scene1_v0.yaml",
+  "version": "Terrain-Graph-Goal-PPO-v1"
+}

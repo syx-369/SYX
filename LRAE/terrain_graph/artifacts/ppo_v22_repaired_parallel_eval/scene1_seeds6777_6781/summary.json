@@ -1,0 +1,633 @@
+{
+  "checkpoint_frozen": true,
+  "completed_utc": "2026-09-28T10:06:00.758306+00:00",
+  "means": {
+    "legal_random": {
+      "area_per_path": 4.660778315845246,
+      "failures": 5.6,
+      "known_area_gain_m2": 671.7600533866894,
+      "path_length_m": 151.17321144916002,
+      "terrain_cost_per_path": 0.1955769698730002,
+      "terrain_cost_risk_m": 28.79938156758926
+    },
+    "ppo_v1": {
+      "area_per_path": 5.6329076986971245,
+      "failures": 4.8,
+      "known_area_gain_m2": 935.4600743436828,
+      "path_length_m": 166.2756083022859,
+      "terrain_cost_per_path": 0.24042313913421628,
+      "terrain_cost_risk_m": 39.92288509938869
+    },
+    "ppo_v22": {
+      "area_per_path": 5.45838021886234,
+      "failures": 3.6,
+      "known_area_gain_m2": 896.1660712208762,
+      "path_length_m": 164.18281284030522,
+      "terrain_cost_per_path": 0.2061247944515406,
+      "terrain_cost_risk_m": 33.78122306300292
+    }
+  },
+  "protocol": {
+    "checkpoint_sha256": {
+      "ppo_v1": "4c104f914ac9582470a3184b8bfe3bab72220a37b4f0bd6dc623ccfb9fb87540",
+      "ppo_v22": "084c78db045af5e3f7ec37aff6e572fcbfaa54b5e4e5f693b29657d0aac27caa"
+    },
+    "evidence_scope": "新种子资格评估；非最终统计显著性结论",
+    "horizon": {
+      "candidate_wait_timeout_sim_s": 20.0,
+      "initial_settle_sim_s": 2.0,
+      "max_sim_time_s": 850.0,
+      "max_steps": 100,
+      "max_wall_time_s": 1500.0
+    },
+    "model_selection": "update_003 chosen from separate 2-seed pilot",
+    "reward_comparison": "v1 与 v2.2 reward 语义不同；只主比较共同物理指标",
+    "scene": 1,
+    "seeds": [
+      6777,
+      6778,
+      6779,
+      6780,
+      6781
+    ],
+    "spawn": [
+      -14.0,
+      -14.0,
+      0.3
+    ],
+    "tasks": [
+      {
+        "order": 1,
+        "policy": "ppo_v22",
+        "seed": 6777
+      },
+      {
+        "order": 2,
+        "policy": "ppo_v1",
+        "seed": 6777
+      },
+      {
+        "order": 3,
+        "policy": "legal_random",
+        "seed": 6777
+      },
+      {
+        "order": 1,
+        "policy": "ppo_v1",
+        "seed": 6778
+      },
+      {
+        "order": 2,
+        "policy": "legal_random",
+        "seed": 6778
+      },
+      {
+        "order": 3,
+        "policy": "ppo_v22",
+        "seed": 6778
+      },
+      {
+        "order": 1,
+        "policy": "legal_random",
+        "seed": 6779
+      },
+      {
+        "order": 2,
+        "policy": "ppo_v22",
+        "seed": 6779
+      },
+      {
+        "order": 3,
+        "policy": "ppo_v1",
+        "seed": 6779
+      },
+      {
+        "order": 1,
+        "policy": "ppo_v22",
+        "seed": 6780
+      },
+      {
+        "order": 2,
+        "policy": "ppo_v1",
+        "seed": 6780
+      },
+      {
+        "order": 3,
+        "policy": "legal_random",
+        "seed": 6780
+      },
+      {
+        "order": 1,
+        "policy": "ppo_v1",
+        "seed": 6781
+      },
+      {
+        "order": 2,
+        "policy": "legal_random",
+        "seed": 6781
+      },
+      {
+        "order": 3,
+        "policy": "ppo_v22",
+        "seed": 6781
+      }
+    ],
+    "training": false,
+    "v1_launch": "ppo_closed_loop_v1_repaired_long_horizon.launch",
+    "v22_launch": "ppo_closed_loop_v22_long_horizon.launch",
+    "version": "repaired-long-horizon-matched-parallel-v1",
+    "workers": [
+      [
+        11321,
+        11351
+      ],
+      [
+        11322,
+        11352
+      ]
+    ]
+  },
+  "rows": [
+    {
+      "area_per_path": 5.702232542868175,
+      "candidate_distribution": {
+        "K=0": 0,
+        "K=1": 1,
+        "K=2": 0,
+        "K=3~5": 0,
+        "K>5": 22
+      },
+      "decision_transitions": 22,
+      "failures": 4,
+      "finish_reason": "HORIZON",
+      "known_area_gain_m2": 918.9900730347648,
+      "mask_violations": 0,
+      "order": 1,
+      "path_length_m": 161.16320513518036,
+      "policy": "ppo_v22",
+      "reached": 19,
+      "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_parallel_eval/scene1_seeds6777_6781/episodes/seed6777_ppo_v22",
+      "seed": 6777,
+      "startup_attempts": [
+        {
+          "predecision_startup_failure": false,
+          "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_parallel_eval/scene1_seeds6777_6781/episodes/seed6777_ppo_v22"
+        }
+      ],
+      "success_is_known_area_proxy": true,
+      "terrain_cost_per_path": 0.19404700069450487,
+      "terrain_cost_risk_m": 31.273236578794975,
+      "transitions": 23,
+      "worker": 0
+    },
+    {
+      "area_per_path": 5.98020547309779,
+      "candidate_distribution": {
+        "K=0": 0,
+        "K=1": 1,
+        "K=2": 0,
+        "K=3~5": 0,
+        "K>5": 36
+      },
+      "decision_transitions": 36,
+      "failures": 8,
+      "finish_reason": "HORIZON",
+      "known_area_gain_m2": 944.4600750589385,
+      "mask_violations": 0,
+      "order": 2,
+      "path_length_m": 157.93104088273097,
+      "policy": "ppo_v1",
+      "reached": 28,
+      "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_parallel_eval/scene1_seeds6777_6781/episodes/seed6777_ppo_v1",
+      "seed": 6777,
+      "startup_attempts": [
+        {
+          "predecision_startup_failure": false,
+          "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_parallel_eval/scene1_seeds6777_6781/episodes/seed6777_ppo_v1"
+        }
+      ],
+      "success_is_known_area_proxy": true,
+      "terrain_cost_per_path": 0.2514460132336865,
+      "terrain_cost_risk_m": 39.71113059580905,
+      "transitions": 37,
+      "worker": 1
+    },
+    {
+      "area_per_path": 4.403348066281133,
+      "candidate_distribution": {
+        "K=0": 0,
+        "K=1": 1,
+        "K=2": 0,
+        "K=3~5": 1,
+        "K>5": 22
+      },
+      "decision_transitions": 23,
+      "failures": 9,
+      "finish_reason": "HORIZON",
+      "known_area_gain_m2": 696.1500553250324,
+      "mask_violations": 0,
+      "order": 3,
+      "path_length_m": 158.0956228865571,
+      "policy": "legal_random",
+      "reached": 14,
+      "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_parallel_eval/scene1_seeds6777_6781/episodes/seed6777_legal_random",
+      "seed": 6777,
+      "startup_attempts": [
+        {
+          "predecision_startup_failure": false,
+          "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_parallel_eval/scene1_seeds6777_6781/episodes/seed6777_legal_random"
+        }
+      ],
+      "success_is_known_area_proxy": true,
+      "terrain_cost_per_path": 0.1681072738332909,
+      "terrain_cost_risk_m": 26.57702416843515,
+      "transitions": 24,
+      "worker": 0
+    },
+    {
+      "area_per_path": 5.265592504690399,
+      "candidate_distribution": {
+        "K=0": 0,
+        "K=1": 1,
+        "K=2": 0,
+        "K=3~5": 0,
+        "K>5": 29
+      },
+      "decision_transitions": 29,
+      "failures": 4,
+      "finish_reason": "HORIZON",
+      "known_area_gain_m2": 915.3900727486625,
+      "mask_violations": 0,
+      "order": 1,
+      "path_length_m": 173.84369791875582,
+      "policy": "ppo_v1",
+      "reached": 25,
+      "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_parallel_eval/scene1_seeds6777_6781/episodes/seed6778_ppo_v1",
+      "seed": 6778,
+      "startup_attempts": [
+        {
+          "predecision_startup_failure": false,
+          "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_parallel_eval/scene1_seeds6777_6781/episodes/seed6778_ppo_v1"
+        }
+      ],
+      "success_is_known_area_proxy": true,
+      "terrain_cost_per_path": 0.22902135517868094,
+      "terrain_cost_risk_m": 39.81391928662669,
+      "transitions": 30,
+      "worker": 1
+    },
+    {
+      "area_per_path": 4.170872762089501,
+      "candidate_distribution": {
+        "K=0": 0,
+        "K=1": 1,
+        "K=2": 0,
+        "K=3~5": 0,
+        "K>5": 15
+      },
+      "decision_transitions": 15,
+      "failures": 3,
+      "finish_reason": "HORIZON",
+      "known_area_gain_m2": 713.7000567197812,
+      "mask_violations": 0,
+      "order": 2,
+      "path_length_m": 171.11527908663308,
+      "policy": "legal_random",
+      "reached": 12,
+      "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_parallel_eval/scene1_seeds6777_6781/episodes/seed6778_legal_random",
+      "seed": 6778,
+      "startup_attempts": [
+        {
+          "predecision_startup_failure": false,
+          "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_parallel_eval/scene1_seeds6777_6781/episodes/seed6778_legal_random"
+        }
+      ],
+      "success_is_known_area_proxy": true,
+      "terrain_cost_per_path": 0.19867908245502153,
+      "terrain_cost_risk_m": 33.99702664296719,
+      "transitions": 16,
+      "worker": 0
+    },
+    {
+      "area_per_path": 4.87356174842953,
+      "candidate_distribution": {
+        "K=0": 0,
+        "K=1": 1,
+        "K=2": 0,
+        "K=3~5": 0,
+        "K>5": 18
+      },
+      "decision_transitions": 18,
+      "failures": 10,
+      "finish_reason": "HORIZON",
+      "known_area_gain_m2": 761.4900605177892,
+      "mask_violations": 0,
+      "order": 3,
+      "path_length_m": 156.24918690384374,
+      "policy": "ppo_v22",
+      "reached": 8,
+      "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_parallel_eval/scene1_seeds6777_6781/episodes/seed6778_ppo_v22",
+      "seed": 6778,
+      "startup_attempts": [
+        {
+          "predecision_startup_failure": false,
+          "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_parallel_eval/scene1_seeds6777_6781/episodes/seed6778_ppo_v22"
+        }
+      ],
+      "success_is_known_area_proxy": true,
+      "terrain_cost_per_path": 0.29374979446471977,
+      "terrain_cost_risk_m": 45.89816653828368,
+      "transitions": 19,
+      "worker": 1
+    },
+    {
+      "area_per_path": 6.933966078372794,
+      "candidate_distribution": {
+        "K=0": 1,
+        "K=1": 1,
+        "K=2": 0,
+        "K=3~5": 1,
+        "K>5": 18
+      },
+      "decision_transitions": 19,
+      "failures": 7,
+      "finish_reason": "NO_CANDIDATE_TIMEOUT",
+      "known_area_gain_m2": 650.250051677228,
+      "mask_violations": 0,
+      "order": 1,
+      "path_length_m": 93.77750688821128,
+      "policy": "legal_random",
+      "reached": 13,
+      "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_parallel_eval/scene1_seeds6777_6781/episodes/seed6779_legal_random",
+      "seed": 6779,
+      "startup_attempts": [
+        {
+          "predecision_startup_failure": false,
+          "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_parallel_eval/scene1_seeds6777_6781/episodes/seed6779_legal_random"
+        }
+      ],
+      "success_is_known_area_proxy": true,
+      "terrain_cost_per_path": 0.2539158303098132,
+      "terrain_cost_risk_m": 23.811593525904392,
+      "transitions": 20,
+      "worker": 0
+    },
+    {
+      "area_per_path": 5.815392052787667,
+      "candidate_distribution": {
+        "K=0": 0,
+        "K=1": 1,
+        "K=2": 0,
+        "K=3~5": 0,
+        "K>5": 23
+      },
+      "decision_transitions": 23,
+      "failures": 1,
+      "finish_reason": "HORIZON",
+      "known_area_gain_m2": 951.8400756454482,
+      "mask_violations": 0,
+      "order": 2,
+      "path_length_m": 163.6759941557464,
+      "policy": "ppo_v22",
+      "reached": 21,
+      "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_parallel_eval/scene1_seeds6777_6781/episodes/seed6779_ppo_v22",
+      "seed": 6779,
+      "startup_attempts": [
+        {
+          "predecision_startup_failure": false,
+          "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_parallel_eval/scene1_seeds6777_6781/episodes/seed6779_ppo_v22"
+        }
+      ],
+      "success_is_known_area_proxy": true,
+      "terrain_cost_per_path": 0.20064357146716108,
+      "terrain_cost_risk_m": 32.84053603084714,
+      "transitions": 24,
+      "worker": 1
+    },
+    {
+      "area_per_path": 5.616464847474807,
+      "candidate_distribution": {
+        "K=0": 0,
+        "K=1": 1,
+        "K=2": 0,
+        "K=3~5": 0,
+        "K>5": 27
+      },
+      "decision_transitions": 27,
+      "failures": 5,
+      "finish_reason": "HORIZON",
+      "known_area_gain_m2": 926.4600736284272,
+      "mask_violations": 0,
+      "order": 3,
+      "path_length_m": 164.95430823268993,
+      "policy": "ppo_v1",
+      "reached": 22,
+      "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_parallel_eval/scene1_seeds6777_6781/episodes/seed6779_ppo_v1",
+      "seed": 6779,
+      "startup_attempts": [
+        {
+          "predecision_startup_failure": false,
+          "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_parallel_eval/scene1_seeds6777_6781/episodes/seed6779_ppo_v1"
+        }
+      ],
+      "success_is_known_area_proxy": true,
+      "terrain_cost_per_path": 0.26263925605145694,
+      "terrain_cost_risk_m": 43.3234767967164,
+      "transitions": 28,
+      "worker": 0
+    },
+    {
+      "area_per_path": 5.270813914907713,
+      "candidate_distribution": {
+        "K=0": 0,
+        "K=1": 1,
+        "K=2": 0,
+        "K=3~5": 0,
+        "K>5": 20
+      },
+      "decision_transitions": 20,
+      "failures": 0,
+      "finish_reason": "HORIZON",
+      "known_area_gain_m2": 949.3200754451767,
+      "mask_violations": 0,
+      "order": 1,
+      "path_length_m": 180.1088201501795,
+      "policy": "ppo_v22",
+      "reached": 20,
+      "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_parallel_eval/scene1_seeds6777_6781/episodes/seed6780_ppo_v22",
+      "seed": 6780,
+      "startup_attempts": [
+        {
+          "predecision_startup_failure": false,
+          "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_parallel_eval/scene1_seeds6777_6781/episodes/seed6780_ppo_v22"
+        }
+      ],
+      "success_is_known_area_proxy": true,
+      "terrain_cost_per_path": 0.20800773385852783,
+      "terrain_cost_risk_m": 37.46402752737199,
+      "transitions": 21,
+      "worker": 1
+    },
+    {
+      "area_per_path": 5.60758007444369,
+      "candidate_distribution": {
+        "K=0": 0,
+        "K=1": 1,
+        "K=2": 0,
+        "K=3~5": 0,
+        "K>5": 30
+      },
+      "decision_transitions": 30,
+      "failures": 2,
+      "finish_reason": "HORIZON",
+      "known_area_gain_m2": 948.4200753736511,
+      "mask_violations": 0,
+      "order": 2,
+      "path_length_m": 169.13179353354857,
+      "policy": "ppo_v1",
+      "reached": 27,
+      "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_parallel_eval/scene1_seeds6777_6781/episodes/seed6780_ppo_v1",
+      "seed": 6780,
+      "startup_attempts": [
+        {
+          "predecision_startup_failure": false,
+          "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_parallel_eval/scene1_seeds6777_6781/episodes/seed6780_ppo_v1"
+        }
+      ],
+      "success_is_known_area_proxy": true,
+      "terrain_cost_per_path": 0.21911242390689925,
+      "terrain_cost_risk_m": 37.05887724085706,
+      "transitions": 31,
+      "worker": 0
+    },
+    {
+      "area_per_path": 4.113872692160042,
+      "candidate_distribution": {
+        "K=0": 0,
+        "K=1": 1,
+        "K=2": 0,
+        "K=3~5": 0,
+        "K>5": 17
+      },
+      "decision_transitions": 17,
+      "failures": 5,
+      "finish_reason": "HORIZON",
+      "known_area_gain_m2": 696.0600553178798,
+      "mask_violations": 0,
+      "order": 3,
+      "path_length_m": 169.19824880443844,
+      "policy": "legal_random",
+      "reached": 12,
+      "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_parallel_eval/scene1_seeds6777_6781/episodes/seed6780_legal_random",
+      "seed": 6780,
+      "startup_attempts": [
+        {
+          "predecision_startup_failure": false,
+          "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_parallel_eval/scene1_seeds6777_6781/episodes/seed6780_legal_random"
+        }
+      ],
+      "success_is_known_area_proxy": true,
+      "terrain_cost_per_path": 0.20798171355995787,
+      "terrain_cost_risk_m": 35.1901417176912,
+      "transitions": 18,
+      "worker": 1
+    },
+    {
+      "area_per_path": 5.694695593778937,
+      "candidate_distribution": {
+        "K=0": 0,
+        "K=1": 1,
+        "K=2": 0,
+        "K=3~5": 0,
+        "K>5": 29
+      },
+      "decision_transitions": 29,
+      "failures": 5,
+      "finish_reason": "HORIZON",
+      "known_area_gain_m2": 942.5700749087348,
+      "mask_violations": 0,
+      "order": 1,
+      "path_length_m": 165.51720094370413,
+      "policy": "ppo_v1",
+      "reached": 24,
+      "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_parallel_eval/scene1_seeds6777_6781/episodes/seed6781_ppo_v1",
+      "seed": 6781,
+      "startup_attempts": [
+        {
+          "predecision_startup_failure": false,
+          "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_parallel_eval/scene1_seeds6777_6781/episodes/seed6781_ppo_v1"
+        }
+      ],
+      "success_is_known_area_proxy": true,
+      "terrain_cost_per_path": 0.23989664730035776,
+      "terrain_cost_risk_m": 39.70702157693423,
+      "transitions": 30,
+      "worker": 0
+    },
+    {
+      "area_per_path": 3.68183198032276,
+      "candidate_distribution": {
+        "K=0": 0,
+        "K=1": 1,
+        "K=2": 0,
+        "K=3~5": 0,
+        "K>5": 16
+      },
+      "decision_transitions": 16,
+      "failures": 4,
+      "finish_reason": "HORIZON",
+      "known_area_gain_m2": 602.6400478935252,
+      "mask_violations": 0,
+      "order": 2,
+      "path_length_m": 163.6793995799602,
+      "policy": "legal_random",
+      "reached": 12,
+      "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_parallel_eval/scene1_seeds6777_6781/episodes/seed6781_legal_random",
+      "seed": 6781,
+      "startup_attempts": [
+        {
+          "predecision_startup_failure": false,
+          "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_parallel_eval/scene1_seeds6777_6781/episodes/seed6781_legal_random"
+        }
+      ],
+      "success_is_known_area_proxy": true,
+      "terrain_cost_per_path": 0.14920094920691743,
+      "terrain_cost_risk_m": 24.421121782948383,
+      "transitions": 17,
+      "worker": 1
+    },
+    {
+      "area_per_path": 5.6299008353186135,
+      "candidate_distribution": {
+        "K=0": 0,
+        "K=1": 1,
+        "K=2": 0,
+        "K=3~5": 0,
+        "K>5": 18
+      },
+      "decision_transitions": 18,
+      "failures": 3,
+      "finish_reason": "HORIZON",
+      "known_area_gain_m2": 899.1900714612021,
+      "mask_violations": 0,
+      "order": 3,
+      "path_length_m": 159.71685785657613,
+      "policy": "ppo_v22",
+      "reached": 15,
+      "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_parallel_eval/scene1_seeds6777_6781/episodes/seed6781_ppo_v22",
+      "seed": 6781,
+      "startup_attempts": [
+        {
+          "predecision_startup_failure": false,
+          "run_dir": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_parallel_eval/scene1_seeds6777_6781/episodes/seed6781_ppo_v22"
+        }
+      ],
+      "success_is_known_area_proxy": true,
+      "terrain_cost_per_path": 0.13417587177278953,
+      "terrain_cost_risk_m": 21.430148639716812,
+      "transitions": 19,
+      "worker": 0
+    }
+  ],
+  "status": "COMPLETED"
+}

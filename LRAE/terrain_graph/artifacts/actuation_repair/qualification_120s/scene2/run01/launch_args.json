@@ -1,0 +1,38 @@
+{
+  "declared_start_pose_xyz": [
+    -27.0,
+    -27.0,
+    0.3
+  ],
+  "enable_execution": true,
+  "environment_dump_included": false,
+  "environment_note": "按安全要求不保存完整 env；凭据类变量在启动前已从子进程环境移除",
+  "fixed_duration_requested_sim_s": 120.0,
+  "launch_commands": {
+    "closed_loop": [
+      "roslaunch",
+      "terrain_graph",
+      "greedy_closed_loop.launch",
+      "enable_execution:=true",
+      "rviz:=false",
+      "goal_cycles_csv:=/home/ni/SYX/LRAE/terrain_graph/artifacts/actuation_repair/qualification_120s/scene2/run01/goal_cycles_raw.csv",
+      "runtime_csv:=/home/ni/SYX/LRAE/terrain_graph/artifacts/actuation_repair/qualification_120s/scene2/run01/runtime_raw.csv",
+      "terrain_metrics_csv:=/home/ni/SYX/LRAE/terrain_graph/artifacts/actuation_repair/qualification_120s/scene2/run01/terrain_graph_runtime.csv",
+      "informative_metrics_csv:=/home/ni/SYX/LRAE/terrain_graph/artifacts/actuation_repair/qualification_120s/scene2/run01/informative_runtime.csv",
+      "greedy_metrics_csv:=/home/ni/SYX/LRAE/terrain_graph/artifacts/actuation_repair/qualification_120s/scene2/run01/greedy_runtime.csv",
+      "ranking_jsonl:=/home/ni/SYX/LRAE/terrain_graph/artifacts/actuation_repair/qualification_120s/scene2/run01/candidate_rankings.jsonl"
+    ],
+    "simulation": [
+      "roslaunch",
+      "terrain_graph",
+      "benchmark_scene.launch",
+      "scene_id:=2",
+      "spawn_x:=-27.0",
+      "spawn_y:=-27.0",
+      "spawn_z:=0.3"
+    ]
+  },
+  "mode": "full",
+  "scene_id": 2,
+  "world_name": "scene_2"
+}

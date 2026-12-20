@@ -1,0 +1,185 @@
+{
+  "updates": 303,
+  "wall_duration_s": 384.1355073451996,
+  "sim_duration_s": 301.0060000000001,
+  "valid_updates": 276,
+  "invalid_updates": 27,
+  "node_range": [
+    1,
+    44
+  ],
+  "edge_range": [
+    0,
+    237
+  ],
+  "execution_safe_edge_range": [
+    0,
+    199
+  ],
+  "eligible_candidate_range": [
+    0,
+    43
+  ],
+  "reachable_candidate_range": [
+    0,
+    41
+  ],
+  "dijkstra_runtime_ms": {
+    "mean": 0.044211520884099964,
+    "max": 0.10494102025404572,
+    "p95": 0.08957099635154009
+  },
+  "score_runtime_ms": {
+    "mean": 0.3234417613429746,
+    "max": 0.7660189876332879,
+    "p95": 0.6835729582235217
+  },
+  "total_decision_runtime_ms": {
+    "mean": 0.4276344946450354,
+    "max": 0.9867089684121311,
+    "p95": 0.8750740089453757
+  },
+  "reason_counts": {
+    "no candidate": 7,
+    "all candidates unreachable": 20,
+    "selected highest terrain-aware score": 1,
+    "kept current best target": 233,
+    "switched: new target exceeded margin": 2,
+    "kept previous target by hysteresis": 39,
+    "reselected: previous target disappeared": 1
+  },
+  "hysteresis_kept_frames": 39,
+  "target_switch_count": 3,
+  "frontier_vs_terrain_different_frames": 31,
+  "distance_vs_terrain_different_frames": 11,
+  "comparison_examples": [
+    {
+      "map_sequence": 59,
+      "ros_timestamp": 1796.14,
+      "frontier_only_target_id": 40,
+      "distance_aware_target_id": 23,
+      "terrain_aware_best_id": 23,
+      "selected_target_id_after_hysteresis": 23,
+      "reason": "kept current best target",
+      "candidates": [
+        {
+          "node_id": 40,
+          "frontier_utility": 1.0,
+          "terrain_risk": 0.6020408272743225,
+          "path_distance": 4.4721360206604,
+          "normalized_distance": 0.5,
+          "path_mean_risk": 0.28501054644584656,
+          "path_max_risk": 0.6020408272743225,
+          "score": 0.7074947267770767,
+          "rank": 2
+        },
+        {
+          "node_id": 23,
+          "frontier_utility": 0.9811320900917053,
+          "terrain_risk": 0.33673468232154846,
+          "path_distance": 2.8284270763397217,
+          "normalized_distance": 0.3162277559619092,
+          "path_mean_risk": 0.2933673560619354,
+          "path_max_risk": 0.3571428656578064,
+          "score": 0.7395800852721648,
+          "rank": 1
+        }
+      ]
+    },
+    {
+      "map_sequence": 258,
+      "ros_timestamp": 1995.143,
+      "frontier_only_target_id": 312,
+      "distance_aware_target_id": 40,
+      "terrain_aware_best_id": 312,
+      "selected_target_id_after_hysteresis": 40,
+      "reason": "kept previous target by hysteresis",
+      "candidates": [
+        {
+          "node_id": 312,
+          "frontier_utility": 1.0,
+          "terrain_risk": 0.3469387888908386,
+          "path_distance": 15.785844326019287,
+          "normalized_distance": 0.7792407760236874,
+          "path_mean_risk": 0.20644433836302467,
+          "path_max_risk": 0.5102040767669678,
+          "score": 0.6630055980113816,
+          "rank": 1
+        },
+        {
+          "node_id": 40,
+          "frontier_utility": 0.8823529481887817,
+          "terrain_risk": 0.6122449040412903,
+          "path_distance": 4.4721360206604,
+          "normalized_distance": 0.22075922397631262,
+          "path_mean_risk": 0.32690852880477905,
+          "path_max_risk": 0.6122449040412903,
+          "score": 0.6526709165934984,
+          "rank": 2
+        }
+      ]
+    },
+    {
+      "map_sequence": 247,
+      "ros_timestamp": 1984.147,
+      "frontier_only_target_id": 113,
+      "distance_aware_target_id": 40,
+      "terrain_aware_best_id": 40,
+      "selected_target_id_after_hysteresis": 40,
+      "reason": "kept current best target",
+      "candidates": [
+        {
+          "node_id": 113,
+          "frontier_utility": 1.0,
+          "terrain_risk": 0.3571428656578064,
+          "path_distance": 8.9442720413208,
+          "normalized_distance": 0.4317364721262952,
+          "path_mean_risk": 0.35965152084827423,
+          "path_max_risk": 0.6122449040412903,
+          "score": 0.6906532979379744,
+          "rank": 5
+        },
+        {
+          "node_id": 40,
+          "frontier_utility": 0.9956140518188477,
+          "terrain_risk": 0.6122449040412903,
+          "path_distance": 4.4721360206604,
+          "normalized_distance": 0.2158682360631476,
+          "path_mean_risk": 0.33295539021492004,
+          "path_max_risk": 0.6122449040412903,
+          "score": 0.7643758858924433,
+          "rank": 1
+        }
+      ]
+    }
+  ],
+  "hysteresis_example": {
+    "map_sequence": 60,
+    "selected_target_id": 23,
+    "instantaneous_best_id": 40,
+    "candidates": [
+      {
+        "node_id": 23,
+        "frontier_utility": 0.9498381614685059,
+        "terrain_risk": 0.3163265287876129,
+        "path_distance": 2.8284270763397217,
+        "normalized_distance": 0.27924077602368735,
+        "path_mean_risk": 0.28947368264198303,
+        "path_max_risk": 0.3571428656578064,
+        "score": 0.7213290873404081,
+        "rank": 2
+      },
+      {
+        "node_id": 40,
+        "frontier_utility": 1.0,
+        "terrain_risk": 0.6020408272743225,
+        "path_distance": 4.4721360206604,
+        "normalized_distance": 0.44151844795262524,
+        "path_mean_risk": 0.2828993797302246,
+        "path_max_risk": 0.6020408272743225,
+        "score": 0.7260947757491001,
+        "rank": 1
+      }
+    ]
+  }
+}

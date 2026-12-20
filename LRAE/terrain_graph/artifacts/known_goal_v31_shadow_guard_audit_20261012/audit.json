@@ -1,0 +1,243 @@
+{
+  "method": "frozen_original_observation_shadow_guard",
+  "limitations": "Does not predict the trajectory after an override.",
+  "pairs": [
+    {
+      "seed": 6421,
+      "original": {
+        "run": "scene4_seed6421_v31",
+        "decision_count": 3,
+        "shadow_override_count": 0,
+        "unresolved_count": 0,
+        "first_known_area_m2": 34.200002717971856,
+        "decisions": [
+          {
+            "decision_index": 1,
+            "ppo_node_id": 5,
+            "shadow_node_id": 5,
+            "shadow_reason": "OUTSIDE_TRIGGER",
+            "would_override": false,
+            "robot_goal_distance_m": 14.560664480752436,
+            "legal_candidate_count": 1,
+            "observation_sha256": "f9dbcdb94457d575be1d7ecf19ea64d8aea1568d5ce8bc1c04c5d8e06f0ea9dc"
+          },
+          {
+            "decision_index": 2,
+            "ppo_node_id": 59,
+            "shadow_node_id": 59,
+            "shadow_reason": "OUTSIDE_TRIGGER",
+            "would_override": false,
+            "robot_goal_distance_m": 13.726094923846862,
+            "legal_candidate_count": 7,
+            "observation_sha256": "4684ecca87e465106a76078663f8c0c78d29370d651d4aa823477ea66ac69a18"
+          },
+          {
+            "decision_index": 3,
+            "ppo_node_id": 257,
+            "shadow_node_id": 257,
+            "shadow_reason": "OUTSIDE_TRIGGER",
+            "would_override": false,
+            "robot_goal_distance_m": 9.208901009055635,
+            "legal_candidate_count": 22,
+            "observation_sha256": "ad9f73d7c64efc3a4fd707ab6d561d2db22227316969c8fb771d90962459d49d"
+          }
+        ]
+      },
+      "guarded_run": "scene4_seed6421_v31_path_guard",
+      "guarded_decision_count": 5,
+      "guarded_actual_node_ids": [
+        5,
+        59,
+        218,
+        175,
+        107
+      ],
+      "guarded_override_count": 2,
+      "first_guarded_override_index": 4,
+      "guarded_replay_mismatches": [],
+      "first_actual_action_divergence_index": 3,
+      "first_observation_identical": false,
+      "first_guarded_observation_sha256": "118b7f57c3996cf9fe42fd0d0a3b0d3f4aba6cea94f2b6bff1e8819b1e03c11a",
+      "first_guarded_known_area_m2": 39.60000314712531,
+      "first_original_candidate_ids": [
+        5
+      ],
+      "first_guarded_candidate_ids": [
+        5
+      ]
+    },
+    {
+      "seed": 6422,
+      "original": {
+        "run": "scene4_seed6422_v31",
+        "decision_count": 14,
+        "shadow_override_count": 1,
+        "unresolved_count": 0,
+        "first_known_area_m2": 43.29000344038016,
+        "decisions": [
+          {
+            "decision_index": 1,
+            "ppo_node_id": 12,
+            "shadow_node_id": 12,
+            "shadow_reason": "OUTSIDE_TRIGGER",
+            "would_override": false,
+            "robot_goal_distance_m": 14.560668922237022,
+            "legal_candidate_count": 2,
+            "observation_sha256": "75f1a143bce258baa7ee6c766d94211254c5289791d67b4d896b13fe315f37e9"
+          },
+          {
+            "decision_index": 2,
+            "ppo_node_id": 111,
+            "shadow_node_id": 111,
+            "shadow_reason": "OUTSIDE_TRIGGER",
+            "would_override": false,
+            "robot_goal_distance_m": 13.256911285358404,
+            "legal_candidate_count": 13,
+            "observation_sha256": "4c32e1eb9180531ba262c81da456f05570129eea688becba3de66203e3dff3ab"
+          },
+          {
+            "decision_index": 3,
+            "ppo_node_id": 422,
+            "shadow_node_id": 175,
+            "shadow_reason": "GUARD_OVERRIDE",
+            "would_override": true,
+            "robot_goal_distance_m": 6.981188988409097,
+            "legal_candidate_count": 32,
+            "observation_sha256": "afa792b1e903b5df10c6f32e1aef3eba3b50e78d6c8b3fe989cc32bd2d7b573f"
+          },
+          {
+            "decision_index": 4,
+            "ppo_node_id": 763,
+            "shadow_node_id": 763,
+            "shadow_reason": "OUTSIDE_TRIGGER",
+            "would_override": false,
+            "robot_goal_distance_m": 11.436083420139152,
+            "legal_candidate_count": 28,
+            "observation_sha256": "5b877ed5bbe76096e194b1904d475cbb8854f370d59e486df56c1a90592eeac9"
+          },
+          {
+            "decision_index": 5,
+            "ppo_node_id": 1297,
+            "shadow_node_id": 1297,
+            "shadow_reason": "OUTSIDE_TRIGGER",
+            "would_override": false,
+            "robot_goal_distance_m": 16.911967303770002,
+            "legal_candidate_count": 34,
+            "observation_sha256": "e4c7f9202b98fd5f6d1e53a218504b0dc4b4a1ed28313f55122ca88f84908770"
+          },
+          {
+            "decision_index": 6,
+            "ppo_node_id": 1975,
+            "shadow_node_id": 1975,
+            "shadow_reason": "OUTSIDE_TRIGGER",
+            "would_override": false,
+            "robot_goal_distance_m": 21.60198400622672,
+            "legal_candidate_count": 27,
+            "observation_sha256": "877fa178e5c0be74d00e35f183b9653e85e4012382e6f53a6023fc2ec5f9727c"
+          },
+          {
+            "decision_index": 7,
+            "ppo_node_id": 2650,
+            "shadow_node_id": 2650,
+            "shadow_reason": "OUTSIDE_TRIGGER",
+            "would_override": false,
+            "robot_goal_distance_m": 30.228605435065703,
+            "legal_candidate_count": 36,
+            "observation_sha256": "a3e642c262660b2b0446a0971b9fbe31c241d0770dec99f2fe7453767e4426a1"
+          },
+          {
+            "decision_index": 8,
+            "ppo_node_id": 3264,
+            "shadow_node_id": 3264,
+            "shadow_reason": "OUTSIDE_TRIGGER",
+            "would_override": false,
+            "robot_goal_distance_m": 38.82811318198957,
+            "legal_candidate_count": 35,
+            "observation_sha256": "67e21492deed87cc9f7fe4cdbc7efa9cc5e275db199a70b0789d4cd9c249fcfb"
+          },
+          {
+            "decision_index": 9,
+            "ppo_node_id": 3948,
+            "shadow_node_id": 3948,
+            "shadow_reason": "OUTSIDE_TRIGGER_CERTAIN_CLIPPED",
+            "would_override": false,
+            "robot_goal_distance_m": null,
+            "legal_candidate_count": 29,
+            "observation_sha256": "e0bcc37512111c0f82bf757e45c410630a372fd3db153251c019e05ac5750210"
+          },
+          {
+            "decision_index": 10,
+            "ppo_node_id": 5090,
+            "shadow_node_id": 5090,
+            "shadow_reason": "OUTSIDE_TRIGGER_CERTAIN_CLIPPED",
+            "would_override": false,
+            "robot_goal_distance_m": null,
+            "legal_candidate_count": 23,
+            "observation_sha256": "da82fdcff8cc72a287a07d10c3c694df0dc2a30c227f87409b790aab4f4c123d"
+          },
+          {
+            "decision_index": 11,
+            "ppo_node_id": 6368,
+            "shadow_node_id": 6368,
+            "shadow_reason": "OUTSIDE_TRIGGER_CERTAIN_CLIPPED",
+            "would_override": false,
+            "robot_goal_distance_m": null,
+            "legal_candidate_count": 23,
+            "observation_sha256": "620d72d3def784c22922318cf9ddb139f1c331f51703c5684b94fa6ad85cfa61"
+          },
+          {
+            "decision_index": 12,
+            "ppo_node_id": 8300,
+            "shadow_node_id": 8300,
+            "shadow_reason": "OUTSIDE_TRIGGER_CERTAIN_CLIPPED",
+            "would_override": false,
+            "robot_goal_distance_m": null,
+            "legal_candidate_count": 15,
+            "observation_sha256": "d5f97b77459c68870fd3a9c72feef9d3fe6f17c15d054e25cd7932e983794221"
+          },
+          {
+            "decision_index": 13,
+            "ppo_node_id": 10209,
+            "shadow_node_id": 10209,
+            "shadow_reason": "OUTSIDE_TRIGGER_CERTAIN_CLIPPED",
+            "would_override": false,
+            "robot_goal_distance_m": null,
+            "legal_candidate_count": 24,
+            "observation_sha256": "11d0f090127c642f8c05c83ab68424a254c770791ceec9311cab9550db0bad71"
+          },
+          {
+            "decision_index": 14,
+            "ppo_node_id": 11088,
+            "shadow_node_id": 11088,
+            "shadow_reason": "OUTSIDE_TRIGGER_CERTAIN_CLIPPED",
+            "would_override": false,
+            "robot_goal_distance_m": null,
+            "legal_candidate_count": 27,
+            "observation_sha256": "cf4823a4e4782fa2f499a4afd8f7e2917ebdeb7a98327f75f8aa02043fd588ed"
+          }
+        ]
+      },
+      "guarded_run": "scene4_seed6422_v31_path_guard",
+      "guarded_decision_count": 3,
+      "guarded_actual_node_ids": [
+        5,
+        59,
+        257
+      ],
+      "guarded_override_count": 0,
+      "first_guarded_override_index": null,
+      "guarded_replay_mismatches": [],
+      "first_actual_action_divergence_index": 1,
+      "first_observation_identical": false,
+      "first_guarded_observation_sha256": "6da65a00a947b8288c82281cc0d687f4f98f7110b877fc072957a7be0affc744",
+      "first_guarded_known_area_m2": 36.63000291109091,
+      "first_original_candidate_ids": [
+        5,
+        12
+      ],
+      "first_guarded_candidate_ids": [
+        5
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "file_sha256": "4955421352b4271aaa2caadd8f149f2e69dc03784de228451369f619ff496f72",
+  "model_parameter_sha256": "e781442ced0f2901331358ff85f10f4d908e00fe2fd15933b0151b125f5fb73c",
+  "checkpoint_update_count": 72,
+  "optimizer_update_count": 72
+}

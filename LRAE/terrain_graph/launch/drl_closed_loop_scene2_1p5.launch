@@ -98,7 +98,7 @@
 
   <node pkg="terrain_graph" type="$(arg policy_script)"
         name="terrain_graph_drl_policy" output="screen" required="true"
-        launch-prefix="/home/ni/anaconda3/bin/conda run --no-capture-output -n PTV3 python">
+        launch-prefix="$(find terrain_graph)/scripts/ppo_python.sh">
     <rosparam command="load" file="$(arg config_file)"/>
     <param name="policy_mode" value="$(arg policy_mode)"/>
     <param name="training" value="$(arg training)"/>

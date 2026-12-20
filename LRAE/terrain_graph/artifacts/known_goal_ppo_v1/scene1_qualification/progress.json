@@ -1,0 +1,17 @@
+{
+  "buffer_decisions": 0,
+  "buffer_transitions": 0,
+  "checkpoint": "/home/ni/SYX/LRAE/terrain_graph/artifacts/known_goal_ppo_v1/scene1_qualification/checkpoints/latest.pt",
+  "completed_episodes": 0,
+  "current_episode": "episode001",
+  "episode_seed_rule": "base seed + episode index",
+  "error": "CalledProcessError(2, ['/usr/bin/python3', '/home/ni/SYX/LRAE/terrain_graph/scripts/run_known_goal_episode.py', '--policy', 'goal_ppo', '--training', '--seed', '4778', '--checkpoint', '/home/ni/SYX/LRAE/terrain_graph/artifacts/known_goal_ppo_v1/scene1_qualification/checkpoints/latest.pt', '--run-dir', '/home/ni/SYX/LRAE/terrain_graph/artifacts/known_goal_ppo_v1/scene1_qualification/train/episode001', '--train-max-decisions', '20', '--max-wall-time', '1500'])",
+  "finished_utc": "2026-10-09T14:57:40.454197+00:00",
+  "last_episode": null,
+  "recovered_pending_episodes": [],
+  "rollout_updates": 0,
+  "started_utc": "2026-10-09T14:57:29.284941+00:00",
+  "status": "FAILED",
+  "trained_decisions": 0,
+  "trained_transitions": 0
+}

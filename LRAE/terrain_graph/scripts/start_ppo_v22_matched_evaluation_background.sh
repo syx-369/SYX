@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-cd /home/ni/SYX/LRAE
+cd "$(dirname "${BASH_SOURCE[0]}")/../.."
 source terrain_graph/scripts/benchmark_env.sh
 
-root=/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_matched_eval/scene1_5x3_settle2_coldstart_repaired
+root="${PWD}"/terrain_graph/artifacts/ppo_v22_matched_eval/scene1_5x3_settle2_coldstart_repaired
 mkdir -p "${root}"
 if [[ -f "${root}/session_pid" ]]; then
   old_pid=$(tr -cd '0-9' < "${root}/session_pid")
@@ -18,7 +18,7 @@ exec >> "${root}/console.log" 2>&1
 echo "[$(date --iso-8601=seconds)] PPO-v2.2 three-way matched evaluation start PID=$$"
 
 set +e
-/home/ni/anaconda3/envs/PTV3/bin/python \
+terrain_graph/scripts/ppo_python.sh \
   terrain_graph/scripts/run_ppo_v2_matched_evaluation.py \
   --variant v22 \
   --root "${root}" \

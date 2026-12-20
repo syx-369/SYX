@@ -1,0 +1,4 @@
+wall_timestamp,ros_timestamp,map_sequence,nodes,edges,frontier_cells,frontier_clusters,visited_nodes,mean_raw_frontier_utility,max_raw_frontier_utility,mean_normalized_frontier_utility,max_normalized_frontier_utility,execution_safe_edges,execution_unsafe_edges,informative_graph_build_time_ms,map_exact_match
+1789979629.014802,1734.628,1,2,1,85,6,1,84.5,85.0,0.9941176470588236,1.0,1,0,4.727319930680096,True
+1789979629.0238044,1734.628,2,2,1,85,6,1,84.5,85.0,0.9941176470588236,1.0,1,0,3.77399695571512,True
+1789979630.3386216,1735.613,3,1,0,97,13,0,34.0,34.0,1.0,1.0,0,0,3.884913050569594,True

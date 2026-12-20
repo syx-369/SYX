@@ -2,10 +2,10 @@
 # 固定 Scene 1、固定 seed 的 PPO-v2 300～500 transition 短资格训练。
 set -euo pipefail
 
-cd /home/ni/SYX/LRAE
+cd "$(dirname "${BASH_SOURCE[0]}")/../.."
 source terrain_graph/scripts/benchmark_env.sh
 
-run_root=/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v2_qualification/scene1_seed4777
+run_root="${PWD}"/terrain_graph/artifacts/ppo_v2_qualification/scene1_seed4777
 initial=${run_root}/checkpoints/initial.pt
 mkdir -p "${run_root}"
 
@@ -26,7 +26,7 @@ exec >> "${run_root}/console.log" 2>&1
 echo "[$(date --iso-8601=seconds)] PPO-v2 qualification start PID=$$"
 
 set +e
-/home/ni/anaconda3/envs/PTV3/bin/python \
+terrain_graph/scripts/ppo_python.sh \
   terrain_graph/scripts/run_ppo_v2_qualification.py \
   --root "${run_root}" \
   --initial-checkpoint "${initial}" \

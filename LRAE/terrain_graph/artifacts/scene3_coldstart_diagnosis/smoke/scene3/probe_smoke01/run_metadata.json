@@ -1,0 +1,60 @@
+{
+  "baseline_name": "Greedy-Terrain-v1",
+  "declared_start_pose_xyz": [
+    -18.0,
+    -20.0,
+    0.5
+  ],
+  "error": "RuntimeError('仿真 roslaunch 在 ROS master 就绪前退出')",
+  "finished_utc": "2026-09-20T07:06:46.378560+00:00",
+  "fixed_duration_requested_sim_s": 15.0,
+  "git_commit": "77571942ab9c998f071d0745b040bf27ee6bdb34",
+  "git_worktree_status_at_start": [
+    " M terrain_graph/scripts/run_greedy_benchmark.py",
+    "?? terrain_graph/scripts/scene3_coldstart_probe.py"
+  ],
+  "launch_commands": {
+    "closed_loop": [
+      "roslaunch",
+      "terrain_graph",
+      "greedy_closed_loop.launch",
+      "enable_execution:=true",
+      "rviz:=false",
+      "goal_cycles_csv:=/home/ni/SYX/LRAE/terrain_graph/artifacts/scene3_coldstart_diagnosis/smoke/scene3/probe_smoke01/goal_cycles_raw.csv",
+      "runtime_csv:=/home/ni/SYX/LRAE/terrain_graph/artifacts/scene3_coldstart_diagnosis/smoke/scene3/probe_smoke01/runtime_raw.csv",
+      "terrain_metrics_csv:=/home/ni/SYX/LRAE/terrain_graph/artifacts/scene3_coldstart_diagnosis/smoke/scene3/probe_smoke01/terrain_graph_runtime.csv",
+      "informative_metrics_csv:=/home/ni/SYX/LRAE/terrain_graph/artifacts/scene3_coldstart_diagnosis/smoke/scene3/probe_smoke01/informative_runtime.csv",
+      "greedy_metrics_csv:=/home/ni/SYX/LRAE/terrain_graph/artifacts/scene3_coldstart_diagnosis/smoke/scene3/probe_smoke01/greedy_runtime.csv",
+      "ranking_jsonl:=/home/ni/SYX/LRAE/terrain_graph/artifacts/scene3_coldstart_diagnosis/smoke/scene3/probe_smoke01/candidate_rankings.jsonl"
+    ],
+    "simulation": [
+      "roslaunch",
+      "terrain_graph",
+      "benchmark_scene.launch",
+      "scene_id:=3",
+      "spawn_x:=-18.0",
+      "spawn_y:=-20.0",
+      "spawn_z:=0.5"
+    ]
+  },
+  "manifest_sha256": "67419089cac38c10620ae633b15c65310f5602d213f6fa02a699f7b9eaf38fc2",
+  "manifest_version": 1,
+  "mode": "smoke",
+  "process_shutdown": [
+    {
+      "already_exited": true,
+      "name": "simulation",
+      "pid": 38,
+      "returncode": 1,
+      "signal": null
+    }
+  ],
+  "random_seed": null,
+  "random_seed_supported": false,
+  "run_id": "probe_smoke01",
+  "scene_id": 3,
+  "started_utc": "2026-09-20T07:06:44.081227+00:00",
+  "status": "INVALID",
+  "termination_reason": "INFRASTRUCTURE_ERROR",
+  "world_name": "scene_3"
+}

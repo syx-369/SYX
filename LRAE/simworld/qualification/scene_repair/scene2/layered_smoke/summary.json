@@ -1,0 +1,38 @@
+{
+  "duration_requested_sim_s": 20.0,
+  "enable_execution": false,
+  "error": "IndexError('list index out of range')",
+  "exploration_launch": [
+    "roslaunch",
+    "terrain_graph",
+    "greedy_closed_loop.launch",
+    "enable_execution:=false",
+    "rviz:=false",
+    "goal_cycles_csv:=/home/ni/SYX/LRAE/simworld/qualification/scene_repair/scene2/layered_smoke/goal_cycles.csv",
+    "runtime_csv:=/home/ni/SYX/LRAE/simworld/qualification/scene_repair/scene2/layered_smoke/runtime.csv",
+    "terrain_metrics_csv:=/home/ni/SYX/LRAE/simworld/qualification/scene_repair/scene2/layered_smoke/terrain_graph_runtime.csv",
+    "informative_metrics_csv:=/home/ni/SYX/LRAE/simworld/qualification/scene_repair/scene2/layered_smoke/informative_runtime.csv",
+    "greedy_metrics_csv:=/home/ni/SYX/LRAE/simworld/qualification/scene_repair/scene2/layered_smoke/greedy_runtime.csv",
+    "ranking_jsonl:=/home/ni/SYX/LRAE/simworld/qualification/scene_repair/scene2/layered_smoke/candidate_rankings.jsonl"
+  ],
+  "levels": {},
+  "result": "FAIL",
+  "samples": {},
+  "scene": 2,
+  "simulation_launch": [
+    "roslaunch",
+    "terrain_graph",
+    "benchmark_scene.launch",
+    "scene_id:=2",
+    "spawn_x:=-27.0",
+    "spawn_y:=-27.0",
+    "spawn_z:=0.3"
+  ],
+  "spawn_xyz": [
+    -27.0,
+    -27.0,
+    0.3
+  ],
+  "timings_wall_s": {},
+  "total_wall_s": 20.50344318099087
+}

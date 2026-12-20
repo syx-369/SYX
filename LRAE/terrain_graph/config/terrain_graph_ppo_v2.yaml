@@ -30,7 +30,7 @@ ppo:
 
 v2:
   # 只用于全新 v2 初始化；v2 checkpoint 存在时不会重复导入。
-  v1_backbone_checkpoint: /home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v1_longtrain/scene1_seed4777_long/checkpoints/final.pt
+  v1_backbone_checkpoint: artifacts/ppo_v1_longtrain/scene1_seed4777_long/checkpoints/final.pt
 
 episode:
   max_steps: 16

@@ -1,0 +1,24 @@
+{
+  "checkpoint_path": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v3/offline_update_diagnostic_full_20261011/lr1e-4_epoch1_mb16_vc02.pt",
+  "policy_hash": "56c627f5d30b14b11dccd7258289c330453e71d046d5fd9f331029ce762af741",
+  "ppo_reward": 0.0,
+  "ppo_transitions": 0,
+  "reward_terms": [],
+  "trajectory_risk": {
+    "blocked_distance_m": 0.0,
+    "distance_m": 0.016451147629574486,
+    "frame_mismatch_distance_m": 0.0,
+    "ignored_invalid_count": 0,
+    "ignored_jump_count": 0,
+    "ignored_time_count": 0,
+    "known_distance_m": 0.0,
+    "known_fraction": 0.0,
+    "max_risk": null,
+    "risk_integral_m": 0.0,
+    "risk_per_known_m": null,
+    "sample_count": 199,
+    "source": "online_plane_OccMap_sampled_at_odometry_pose",
+    "stale_map_distance_m": 0.0,
+    "unknown_distance_m": 0.016451147629574486
+  }
+}

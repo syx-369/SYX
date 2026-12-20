@@ -1,0 +1,14 @@
+types: 
+  - ackermann_steering_controller/AckermannSteeringController
+  - diff_drive_controller/DiffDriveController
+  - joint_state_controller/JointStateController
+  - velocity_controllers/JointGroupVelocityController
+  - velocity_controllers/JointPositionController
+  - velocity_controllers/JointVelocityController
+base_classes: 
+  - controller_interface::ControllerBase
+  - controller_interface::ControllerBase
+  - controller_interface::ControllerBase
+  - controller_interface::ControllerBase
+  - controller_interface::ControllerBase
+  - controller_interface::ControllerBase

@@ -1,0 +1,82 @@
+scene: 1
+world: /home/ni/SYX/LRAE/simworld/worlds/map_scene_1.world
+world_size_bytes: 51845
+inline_models: 31
+includes: 0
+model_roots:
+  - simworld: /home/ni/SYX/LRAE/simworld/models
+  - supplementary: /home/ni/SYX/lrae_ws/supplementary_models
+  - osrf: /home/ni/SYX/lrae_ws/osrf_models
+  - gazebo-share: /usr/share/gazebo-11
+
+instances:
+  name=map_yewai type=inline-model uri=- duplicate=False
+  name=pine_tree_clone_4 type=inline-model uri=- duplicate=False
+  name=brick_wall_3_clone_4 type=inline-model uri=- duplicate=False
+  name=brick_wall_3_clone_4_clone type=inline-model uri=- duplicate=False
+  name=brick_wall_3_clone_4_clone_0 type=inline-model uri=- duplicate=False
+  name=brick_sphere_1 type=inline-model uri=- duplicate=False
+  name=brick_sphere_1_clone_1 type=inline-model uri=- duplicate=False
+  name=brick_wall_2 type=inline-model uri=- duplicate=False
+  name=brick_wall_2_clone type=inline-model uri=- duplicate=False
+  name=brick_wall_2_clone_0 type=inline-model uri=- duplicate=False
+  name=pine_tree_clone_clone type=inline-model uri=- duplicate=False
+  name=pine_tree_clone_4_clone type=inline-model uri=- duplicate=False
+  name=pine_tree_clone_clone_3 type=inline-model uri=- duplicate=False
+  name=brick_wall_3_clone_4_clone_0_clone_1 type=inline-model uri=- duplicate=False
+  name=brick_wall_3_clone_4_clone_0_clone_1_clone_clone type=inline-model uri=- duplicate=False
+  name=brick_wall_3_clone_4_clone_0_clone_1_clone_clone_0 type=inline-model uri=- duplicate=False
+  name=brick_wall_3_clone_4_clone_0_clone_1_clone type=inline-model uri=- duplicate=False
+  name=brick_wall_3_clone_4_clone_0_clone_1_clone_0 type=inline-model uri=- duplicate=False
+  name=brick_wall_3_clone_3_clone type=inline-model uri=- duplicate=False
+  name=brick_wall_3_clone_1_clone_0_clone_clone type=inline-model uri=- duplicate=False
+  name=pine_tree_clone_clone_3_clone type=inline-model uri=- duplicate=False
+  name=pine_tree_clone_clone_3_clone_0 type=inline-model uri=- duplicate=False
+  name=pine_tree_clone_clone_3_clone_1 type=inline-model uri=- duplicate=False
+  name=brick_wall_3_clone_1_clone_0_clone type=inline-model uri=- duplicate=False
+  name=brick_wall_3_clone_4_clone_0_clone_1_clone_0_clone_0 type=inline-model uri=- duplicate=False
+  name=brick_wall_3_clone type=inline-model uri=- duplicate=False
+  name=brick_wall_3_clone_4_clone_0_clone_1_clone_clone_clone type=inline-model uri=- duplicate=False
+  name=brick_wall_3_clone_clone type=inline-model uri=- duplicate=False
+  name=brick_wall_3_clone_2_clone_5_clone_1 type=inline-model uri=- duplicate=False
+  name=brick_wall_3_clone_2_clone_5_clone_2 type=inline-model uri=- duplicate=False
+  name=brick_wall_3_clone_2_clone_5_clone_3 type=inline-model uri=- duplicate=False
+
+assets:
+  uri=model://brick_sphere_1/brick_sphere_1.dae | resolved=/home/ni/SYX/lrae_ws/supplementary_models/brick_sphere_1/brick_sphere_1.dae | exists=True | source=supplementary | size=77905 | instances=brick_sphere_1|brick_sphere_1_clone_1 | duplicate_instance=False
+  uri=model://brick_wall_2/brick_wall_2.dae | resolved=/home/ni/SYX/lrae_ws/supplementary_models/brick_wall_2/brick_wall_2.dae | exists=True | source=supplementary | size=6712 | instances=brick_wall_2|brick_wall_2_clone|brick_wall_2_clone_0 | duplicate_instance=False
+  uri=model://brick_wall_3/brick_wall_3.dae | resolved=/home/ni/SYX/lrae_ws/supplementary_models/brick_wall_3/brick_wall_3.dae | exists=True | source=supplementary | size=6711 | instances=brick_wall_3_clone|brick_wall_3_clone_1_clone_0_clone|brick_wall_3_clone_1_clone_0_clone_clone|brick_wall_3_clone_2_clone_5_clone_1|brick_wall_3_clone_2_clone_5_clone_2|brick_wall_3_clone_2_clone_5_clone_3|brick_wall_3_clone_3_clone|brick_wall_3_clone_4|brick_wall_3_clone_4_clone|brick_wall_3_clone_4_clone_0|brick_wall_3_clone_4_clone_0_clone_1|brick_wall_3_clone_4_clone_0_clone_1_clone|brick_wall_3_clone_4_clone_0_clone_1_clone_0|brick_wall_3_clone_4_clone_0_clone_1_clone_0_clone_0|brick_wall_3_clone_4_clone_0_clone_1_clone_clone|brick_wall_3_clone_4_clone_0_clone_1_clone_clone_0|brick_wall_3_clone_4_clone_0_clone_1_clone_clone_clone|brick_wall_3_clone_clone | duplicate_instance=False
+  uri=model://map_yewai/materials/scripts/map.material | resolved=/home/ni/SYX/LRAE/simworld/models/map_yewai/materials/scripts/map.material | exists=True | source=simworld | size=168 | instances=map_yewai | duplicate_instance=False
+  uri=model://map_yewai/materials/textures/texture.jpg | resolved=/home/ni/SYX/LRAE/simworld/models/map_yewai/materials/textures/texture.jpg | exists=True | source=simworld | size=153985 | instances=map_yewai | duplicate_instance=False
+  uri=model://map_yewai/meshes/map_yewai.dae | resolved=/home/ni/SYX/LRAE/simworld/models/map_yewai/meshes/map_yewai.dae | exists=True | source=simworld | size=4707907 | instances=map_yewai | duplicate_instance=False
+  uri=model://pine_tree/materials/scripts/ | resolved=/home/ni/SYX/lrae_ws/osrf_models/pine_tree/materials/scripts | exists=True | source=osrf | size=- | instances=pine_tree_clone_4|pine_tree_clone_4_clone|pine_tree_clone_clone|pine_tree_clone_clone_3|pine_tree_clone_clone_3_clone|pine_tree_clone_clone_3_clone_0|pine_tree_clone_clone_3_clone_1 | duplicate_instance=False
+  uri=model://pine_tree/materials/textures/ | resolved=/home/ni/SYX/lrae_ws/osrf_models/pine_tree/materials/textures | exists=True | source=osrf | size=- | instances=pine_tree_clone_4|pine_tree_clone_4_clone|pine_tree_clone_clone|pine_tree_clone_clone_3|pine_tree_clone_clone_3_clone|pine_tree_clone_clone_3_clone_0|pine_tree_clone_clone_3_clone_1 | duplicate_instance=False
+  uri=model://pine_tree/meshes/pine_tree.dae | resolved=/home/ni/SYX/lrae_ws/osrf_models/pine_tree/meshes/pine_tree.dae | exists=True | source=osrf | size=90918 | instances=pine_tree_clone_4|pine_tree_clone_4_clone|pine_tree_clone_clone|pine_tree_clone_clone_3|pine_tree_clone_clone_3_clone|pine_tree_clone_clone_3_clone_0|pine_tree_clone_clone_3_clone_1 | duplicate_instance=False
+
+link_child_name_conflicts:
+  model=brick_wall_3_clone_4 link=brick _bar_3 name=brick_wall_3 types=visual+collision
+  model=brick_wall_3_clone_4_clone link=brick _bar_3 name=brick_wall_3 types=visual+collision
+  model=brick_wall_3_clone_4_clone_0 link=brick _bar_3 name=brick_wall_3 types=visual+collision
+  model=brick_sphere_1 link=brick_sphere_1 name=brick_sphere_1 types=visual+collision
+  model=brick_sphere_1_clone_1 link=brick_sphere_1 name=brick_sphere_1 types=visual+collision
+  model=brick_wall_2 link=brick _bar_2 name=brick_wall_2 types=visual+collision
+  model=brick_wall_2_clone link=brick _bar_2 name=brick_wall_2 types=visual+collision
+  model=brick_wall_2_clone_0 link=brick _bar_2 name=brick_wall_2 types=visual+collision
+  model=brick_wall_3_clone_4_clone_0_clone_1 link=brick _bar_3 name=brick_wall_3 types=visual+collision
+  model=brick_wall_3_clone_4_clone_0_clone_1_clone_clone link=brick _bar_3 name=brick_wall_3 types=visual+collision
+  model=brick_wall_3_clone_4_clone_0_clone_1_clone_clone_0 link=brick _bar_3 name=brick_wall_3 types=visual+collision
+  model=brick_wall_3_clone_4_clone_0_clone_1_clone link=brick _bar_3 name=brick_wall_3 types=visual+collision
+  model=brick_wall_3_clone_4_clone_0_clone_1_clone_0 link=brick _bar_3 name=brick_wall_3 types=visual+collision
+  model=brick_wall_3_clone_3_clone link=brick _bar_3 name=brick_wall_3 types=visual+collision
+  model=brick_wall_3_clone_1_clone_0_clone_clone link=brick _bar_3 name=brick_wall_3 types=visual+collision
+  model=brick_wall_3_clone_1_clone_0_clone link=brick _bar_3 name=brick_wall_3 types=visual+collision
+  model=brick_wall_3_clone_4_clone_0_clone_1_clone_0_clone_0 link=brick _bar_3 name=brick_wall_3 types=visual+collision
+  model=brick_wall_3_clone link=brick _bar_3 name=brick_wall_3 types=visual+collision
+  model=brick_wall_3_clone_4_clone_0_clone_1_clone_clone_clone link=brick _bar_3 name=brick_wall_3 types=visual+collision
+  model=brick_wall_3_clone_clone link=brick _bar_3 name=brick_wall_3 types=visual+collision
+  model=brick_wall_3_clone_2_clone_5_clone_1 link=brick _bar_3 name=brick_wall_3 types=visual+collision
+  model=brick_wall_3_clone_2_clone_5_clone_2 link=brick _bar_3 name=brick_wall_3 types=visual+collision
+  model=brick_wall_3_clone_2_clone_5_clone_3 link=brick _bar_3 name=brick_wall_3 types=visual+collision
+
+plugins:
+  none

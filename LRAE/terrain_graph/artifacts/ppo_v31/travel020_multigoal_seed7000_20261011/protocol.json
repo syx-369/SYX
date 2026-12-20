@@ -1,0 +1,44 @@
+{
+  "checkpoint_version": "Terrain-Graph-Goal-PPO-v3",
+  "episode_task_rule": "round_robin_by_episode_index",
+  "experiment_tag": "Goal-PPO-v3.1-travel020-multigoal",
+  "gazebo_seed_rule": "base_seed_plus_episode_index",
+  "map_fusion": "cross",
+  "map_patch": "3x32x32 live /plane_OccMap crop",
+  "max_decisions_per_episode": 20,
+  "max_episodes": 12,
+  "network_node_features": 7,
+  "reward": "progress+arrival-travel-actual_risk-unknown-risk-failure",
+  "reward_travel_per_m": 0.2,
+  "rollout_gate": ">=32 transitions and >=16 K>=2 decisions",
+  "seed": 7000,
+  "target_trained_transitions": 64,
+  "task_config": "known_goal_scene1_v0.yaml",
+  "task_configs": [
+    {
+      "path": "/home/ni/SYX/LRAE/terrain_graph/config/known_goal_scene1_v1.yaml",
+      "sha256": "a23e57c250c1db763f28c97753cc29728fa5589f1311e7a1b586e3159d83afc8"
+    },
+    {
+      "path": "/home/ni/SYX/LRAE/terrain_graph/config/known_goal_scene1_train_goal8_6_v1.yaml",
+      "sha256": "2fdd5355af2dd1378cd837a3b253c5100a2943a5b13c61cb1cb90bcc6d18d7c9"
+    },
+    {
+      "path": "/home/ni/SYX/LRAE/terrain_graph/config/known_goal_scene1_train_spawn12_v1.yaml",
+      "sha256": "1508a662ef09dfcea6dc7b600ff33c36997e018fa94e8b1ba0ca97577b09e0c5"
+    }
+  ],
+  "update_config": {
+    "learning_rate": 0.0001,
+    "minibatch_size": 16,
+    "ppo_epochs": 1,
+    "value_coef": 0.02
+  },
+  "update_gate": {
+    "max_approx_kl": 0.03,
+    "max_clip_fraction": 0.2,
+    "max_mean_categorical_kl": 0.05
+  },
+  "update_profile": "conservative",
+  "version": "Terrain-Graph-Goal-PPO-v3"
+}

@@ -1,0 +1,32 @@
+{
+  "checkpoint": "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_qualification/scene1_seed4777_400t_run3/checkpoints/update_002.pt",
+  "checkpoint_sha256": "14ea6c7daa61f579d73ae16023fb447c31ba812a7fe5ea3b5af8a1015aaffb36",
+  "consumed_episodes": [
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_qualification/scene1_seed4777_400t_run3/train/train001",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_qualification/scene1_seed4777_400t_run3/train/train002",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_qualification/scene1_seed4777_400t_run3/train/train003",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_qualification/scene1_seed4777_400t_run3/train/train004",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_qualification/scene1_seed4777_400t_run3/train/train005",
+    "/home/ni/SYX/LRAE/terrain_graph/artifacts/ppo_v22_repaired_qualification/scene1_seed4777_400t_run3/train/train006"
+  ],
+  "created_utc": "2026-09-27T09:52:53.717000+00:00",
+  "metrics": {
+    "advantage_mean": -6.621766090393066,
+    "advantage_std": 12.208230972290039,
+    "approx_kl": 0.039628459968500666,
+    "clip_fraction": 0.2361111111111111,
+    "decision_transitions": 65,
+    "entropy": 0.8980060702232243,
+    "explained_variance": 0.4438414508994788,
+    "grad_norm": 427.61028628879126,
+    "learning_rate": 0.0003,
+    "optimizer_updates": 72,
+    "path_encoder_parameter_delta_l2": 0.09307622909545898,
+    "policy_loss": -0.024808121162803017,
+    "rollout_return_mean": 46.85464859008789,
+    "rollout_updates": 2,
+    "total_loss": 34.98452477748086,
+    "transitions": 68,
+    "value_loss": 70.03662630320065
+  }
+}

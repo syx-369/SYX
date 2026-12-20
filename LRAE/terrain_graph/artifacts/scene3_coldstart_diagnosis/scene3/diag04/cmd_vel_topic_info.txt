@@ -1,0 +1,11 @@
+Type: geometry_msgs/Twist
+
+Publishers: 
+ * /pathFollower (http://localhost:37867/)
+
+Subscribers: 
+ * /scout_skid_steer_controller (http://localhost:35395/)
+ * /gazebo (http://localhost:42149/)
+ * /greedy_execution_manager (http://localhost:39317/)
+
+

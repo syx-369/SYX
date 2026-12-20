@@ -2,10 +2,10 @@
 # Scene 2/4 冻结资格验证：串行运行，避免 ROS/Gazebo 互相干扰。
 set -euo pipefail
 
-cd /home/ni/SYX/LRAE
+cd "$(dirname "${BASH_SOURCE[0]}")/../.."
 source terrain_graph/scripts/benchmark_env.sh
 
-run_root=/home/ni/SYX/LRAE/terrain_graph/artifacts/known_goal_v31_stage1_validation_20261013
+run_root="${PWD}"/terrain_graph/artifacts/known_goal_v31_stage1_validation_20261013
 if [[ ! -f "${run_root}/protocol.json" ]]; then
   echo "缺少已冻结验证协议，拒绝启动" >&2
   exit 2

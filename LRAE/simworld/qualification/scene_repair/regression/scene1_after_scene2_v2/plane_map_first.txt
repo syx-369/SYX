@@ -1,0 +1,17 @@
+map_load_time: 
+  secs: 0
+  nsecs:         0
+resolution: 0.30000001192092896
+width: 94
+height: 108
+origin: 
+  position: 
+    x: -2.315941095352173
+    y: -2.323141574859619
+    z: 0.0
+  orientation: 
+    x: 0.0
+    y: 0.0
+    z: 0.0
+    w: 0.0
+---

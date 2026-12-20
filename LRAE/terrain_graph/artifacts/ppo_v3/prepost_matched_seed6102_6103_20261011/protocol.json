@@ -1,0 +1,37 @@
+{
+  "checkpoint_sha256": {
+    "initial": "84c02847e110c78693278c1063a7bc745c98362473396adc78f025b16434cffc",
+    "updated": "27ee01ed79cd32298ad8e3cc11d2a81086e3d28e383a47a7b4fca876c83de03a"
+  },
+  "formal_eligible": false,
+  "gui": false,
+  "max_wall_time_s": 1600,
+  "note": "目标几何状态仍为 PROVISIONAL；仅诊断更新前后模型，不作论文正式结果",
+  "rviz": false,
+  "seeds": [
+    6102,
+    6103
+  ],
+  "task": "/home/ni/SYX/LRAE/terrain_graph/config/known_goal_scene1_v0.yaml",
+  "task_sha256": "d348742274365542807461b0b7ee8faa812601834cfe2076d421a83b6aa20535",
+  "tasks": [
+    {
+      "policy": "initial",
+      "seed": 6102
+    },
+    {
+      "policy": "updated",
+      "seed": 6102
+    },
+    {
+      "policy": "updated",
+      "seed": 6103
+    },
+    {
+      "policy": "initial",
+      "seed": 6103
+    }
+  ],
+  "training": false,
+  "version": "goal-ppo-v3-prepost-matched-diagnostic-v1"
+}

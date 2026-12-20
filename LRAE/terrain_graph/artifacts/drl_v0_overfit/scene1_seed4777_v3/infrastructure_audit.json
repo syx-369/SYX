@@ -1,0 +1,545 @@
+{
+  "passed": true,
+  "episodes": [
+    {
+      "run_id": "eval01",
+      "phase": "eval",
+      "passed": true,
+      "controllers": {
+        "scout_motor_fl_controller": "running",
+        "scout_motor_fr_controller": "running",
+        "scout_motor_rl_controller": "running",
+        "scout_motor_rr_controller": "running",
+        "scout_state_controller": "running"
+      },
+      "max_observed_topic_rates": {
+        "velodyne_hz_sim": 10.0,
+        "registered_hz_sim": 5.0,
+        "plane_hz_sim": 5.0,
+        "informative_graph_hz_sim": 1.0,
+        "local_planner_hz_sim": 5.0
+      },
+      "stale_reasons": [],
+      "live_process_failures": [],
+      "spawn_status": [
+        "[INFO] [1789983536.499131, 1730.815000]: Spawn status: SpawnModel: Successfully spawned entity",
+        "[INFO] [1789983536.499131, 1730.815000]: Spawn status: SpawnModel: Successfully spawned entity"
+      ],
+      "final_episode_reason": "ENV_DONE",
+      "execution_reasons": {
+        "target disappeared": 2
+      },
+      "elapsed_sim_time": 8.807000000000016
+    },
+    {
+      "run_id": "eval02",
+      "phase": "eval",
+      "passed": true,
+      "controllers": {
+        "scout_motor_fl_controller": "running",
+        "scout_motor_fr_controller": "running",
+        "scout_motor_rl_controller": "running",
+        "scout_motor_rr_controller": "running",
+        "scout_state_controller": "running"
+      },
+      "max_observed_topic_rates": {
+        "velodyne_hz_sim": 10.010010010009774,
+        "registered_hz_sim": 5.005005005004887,
+        "plane_hz_sim": 5.005005005004887,
+        "informative_graph_hz_sim": 1.0010010010009773,
+        "local_planner_hz_sim": 4.0
+      },
+      "stale_reasons": [],
+      "live_process_failures": [],
+      "spawn_status": [
+        "[INFO] [1789983579.070256, 0.000000]: Spawn status: SpawnModel: Successfully spawned entity",
+        "[INFO] [1789983579.070256, 0.000000]: Spawn status: SpawnModel: Successfully spawned entity"
+      ],
+      "final_episode_reason": "ENV_DONE",
+      "execution_reasons": {
+        "target disappeared": 2,
+        "goal tolerance reached": 1
+      },
+      "elapsed_sim_time": 15.60200000000009
+    },
+    {
+      "run_id": "eval03",
+      "phase": "eval",
+      "passed": true,
+      "controllers": {
+        "scout_motor_fl_controller": "running",
+        "scout_motor_fr_controller": "running",
+        "scout_motor_rl_controller": "running",
+        "scout_motor_rr_controller": "running",
+        "scout_state_controller": "running"
+      },
+      "max_observed_topic_rates": {
+        "velodyne_hz_sim": 10.010010010009774,
+        "registered_hz_sim": 5.005005005004887,
+        "plane_hz_sim": 6.0060060060058635,
+        "informative_graph_hz_sim": 1.0010010010009773,
+        "local_planner_hz_sim": 5.005005005004887
+      },
+      "stale_reasons": [],
+      "live_process_failures": [],
+      "spawn_status": [
+        "[INFO] [1789983629.949340, 0.000000]: Spawn status: SpawnModel: Successfully spawned entity",
+        "[INFO] [1789983629.949340, 0.000000]: Spawn status: SpawnModel: Successfully spawned entity"
+      ],
+      "final_episode_reason": "ENV_DONE",
+      "execution_reasons": {
+        "goal tolerance reached": 2
+      },
+      "elapsed_sim_time": 39.402000000000044
+    },
+    {
+      "run_id": "random01",
+      "phase": "random",
+      "passed": true,
+      "controllers": {
+        "scout_motor_fl_controller": "running",
+        "scout_motor_fr_controller": "running",
+        "scout_motor_rl_controller": "running",
+        "scout_motor_rr_controller": "running",
+        "scout_state_controller": "running"
+      },
+      "max_observed_topic_rates": {
+        "velodyne_hz_sim": 10.0,
+        "registered_hz_sim": 5.0,
+        "plane_hz_sim": 5.0,
+        "informative_graph_hz_sim": 2.0,
+        "local_planner_hz_sim": 5.0
+      },
+      "stale_reasons": [],
+      "live_process_failures": [],
+      "spawn_status": [
+        "[INFO] [1789982735.597198, 1730.811000]: Spawn status: SpawnModel: Successfully spawned entity",
+        "[INFO] [1789982735.597198, 1730.811000]: Spawn status: SpawnModel: Successfully spawned entity"
+      ],
+      "final_episode_reason": "ENV_DONE",
+      "execution_reasons": {
+        "target became visited": 1,
+        "goal tolerance reached": 1
+      },
+      "elapsed_sim_time": 41.80100000000016
+    },
+    {
+      "run_id": "random02",
+      "phase": "random",
+      "passed": true,
+      "controllers": {
+        "scout_motor_fl_controller": "running",
+        "scout_motor_fr_controller": "running",
+        "scout_motor_rl_controller": "running",
+        "scout_motor_rr_controller": "running",
+        "scout_state_controller": "running"
+      },
+      "max_observed_topic_rates": {
+        "velodyne_hz_sim": 10.0,
+        "registered_hz_sim": 5.0,
+        "plane_hz_sim": 5.0,
+        "informative_graph_hz_sim": 2.0,
+        "local_planner_hz_sim": 5.0
+      },
+      "stale_reasons": [],
+      "live_process_failures": [],
+      "spawn_status": [
+        "[INFO] [1789982821.132379, 1730.807000]: Spawn status: SpawnModel: Successfully spawned entity",
+        "[INFO] [1789982821.132379, 1730.807000]: Spawn status: SpawnModel: Successfully spawned entity"
+      ],
+      "final_episode_reason": "NO_CANDIDATE_TIMEOUT",
+      "execution_reasons": {},
+      "elapsed_sim_time": 5.0
+    },
+    {
+      "run_id": "random03",
+      "phase": "random",
+      "passed": true,
+      "controllers": {
+        "scout_motor_fl_controller": "running",
+        "scout_motor_fr_controller": "running",
+        "scout_motor_rl_controller": "running",
+        "scout_motor_rr_controller": "running",
+        "scout_state_controller": "running"
+      },
+      "max_observed_topic_rates": {
+        "velodyne_hz_sim": 11.0,
+        "registered_hz_sim": 5.0,
+        "plane_hz_sim": 5.0,
+        "informative_graph_hz_sim": 1.0,
+        "local_planner_hz_sim": 4.0
+      },
+      "stale_reasons": [],
+      "live_process_failures": [],
+      "spawn_status": [
+        "[INFO] [1789982859.544088, 1730.801000]: Spawn status: SpawnModel: Successfully spawned entity",
+        "[INFO] [1789982859.544088, 1730.801000]: Spawn status: SpawnModel: Successfully spawned entity"
+      ],
+      "final_episode_reason": "NO_CANDIDATE_TIMEOUT",
+      "execution_reasons": {},
+      "elapsed_sim_time": 5.0
+    },
+    {
+      "run_id": "train01",
+      "phase": "train",
+      "passed": true,
+      "controllers": {
+        "scout_motor_fl_controller": "running",
+        "scout_motor_fr_controller": "running",
+        "scout_motor_rl_controller": "running",
+        "scout_motor_rr_controller": "running",
+        "scout_state_controller": "running"
+      },
+      "max_observed_topic_rates": {
+        "velodyne_hz_sim": 10.0,
+        "registered_hz_sim": 6.0,
+        "plane_hz_sim": 5.0,
+        "informative_graph_hz_sim": 1.0,
+        "local_planner_hz_sim": 4.0
+      },
+      "stale_reasons": [],
+      "live_process_failures": [],
+      "spawn_status": [
+        "[INFO] [1789982895.625500, 1730.606000]: Spawn status: SpawnModel: Entity pushed to spawn queue, but spawn service timed out waiting for entity to appear in simulation under the name scout/",
+        "[INFO] [1789982895.625500, 1730.606000]: Spawn status: SpawnModel: Entity pushed to spawn queue, but spawn service timed out waiting for entity to appear in simulation under the name scout/"
+      ],
+      "final_episode_reason": "ENV_DONE",
+      "execution_reasons": {
+        "target disappeared": 4
+      },
+      "elapsed_sim_time": 20.826000000000022
+    },
+    {
+      "run_id": "train02",
+      "phase": "train",
+      "passed": true,
+      "controllers": {
+        "scout_motor_fl_controller": "running",
+        "scout_motor_fr_controller": "running",
+        "scout_motor_rl_controller": "running",
+        "scout_motor_rr_controller": "running",
+        "scout_state_controller": "running"
+      },
+      "max_observed_topic_rates": {
+        "velodyne_hz_sim": 10.0,
+        "registered_hz_sim": 5.0,
+        "plane_hz_sim": 5.0,
+        "informative_graph_hz_sim": 1.0,
+        "local_planner_hz_sim": 5.0
+      },
+      "stale_reasons": [],
+      "live_process_failures": [],
+      "spawn_status": [
+        "[INFO] [1789982955.897698, 1730.813000]: Spawn status: SpawnModel: Successfully spawned entity",
+        "[INFO] [1789982955.897698, 1730.813000]: Spawn status: SpawnModel: Successfully spawned entity"
+      ],
+      "final_episode_reason": "ENV_DONE",
+      "execution_reasons": {
+        "target disappeared": 1,
+        "goal tolerance reached": 1
+      },
+      "elapsed_sim_time": 13.23700000000008
+    },
+    {
+      "run_id": "train03",
+      "phase": "train",
+      "passed": true,
+      "controllers": {
+        "scout_motor_fl_controller": "running",
+        "scout_motor_fr_controller": "running",
+        "scout_motor_rl_controller": "running",
+        "scout_motor_rr_controller": "running",
+        "scout_state_controller": "running"
+      },
+      "max_observed_topic_rates": {
+        "velodyne_hz_sim": 10.0,
+        "registered_hz_sim": 5.0,
+        "plane_hz_sim": 6.0,
+        "informative_graph_hz_sim": 1.0,
+        "local_planner_hz_sim": 6.0
+      },
+      "stale_reasons": [],
+      "live_process_failures": [],
+      "spawn_status": [
+        "[INFO] [1789983002.670996, 0.000000]: Spawn status: SpawnModel: Entity pushed to spawn queue, but spawn service timed out waiting for entity to appear in simulation under the name scout/",
+        "[INFO] [1789983002.670996, 0.000000]: Spawn status: SpawnModel: Entity pushed to spawn queue, but spawn service timed out waiting for entity to appear in simulation under the name scout/"
+      ],
+      "final_episode_reason": "ENV_DONE",
+      "execution_reasons": {
+        "target became visited": 1,
+        "goal tolerance reached": 1
+      },
+      "elapsed_sim_time": 37.05099999999993
+    },
+    {
+      "run_id": "train04",
+      "phase": "train",
+      "passed": true,
+      "controllers": {
+        "scout_motor_fl_controller": "running",
+        "scout_motor_fr_controller": "running",
+        "scout_motor_rl_controller": "running",
+        "scout_motor_rr_controller": "running",
+        "scout_state_controller": "running"
+      },
+      "max_observed_topic_rates": {
+        "velodyne_hz_sim": 10.0,
+        "registered_hz_sim": 5.0,
+        "plane_hz_sim": 7.0,
+        "informative_graph_hz_sim": 2.0,
+        "local_planner_hz_sim": 6.0
+      },
+      "stale_reasons": [],
+      "live_process_failures": [],
+      "spawn_status": [
+        "[INFO] [1789983084.407499, 1730.801000]: Spawn status: SpawnModel: Successfully spawned entity",
+        "[INFO] [1789983084.407499, 1730.801000]: Spawn status: SpawnModel: Successfully spawned entity"
+      ],
+      "final_episode_reason": "ENV_DONE",
+      "execution_reasons": {
+        "goal tolerance reached": 2
+      },
+      "elapsed_sim_time": 35.069999999999936
+    },
+    {
+      "run_id": "train05",
+      "phase": "train",
+      "passed": true,
+      "controllers": {
+        "scout_motor_fl_controller": "running",
+        "scout_motor_fr_controller": "running",
+        "scout_motor_rl_controller": "running",
+        "scout_motor_rr_controller": "running",
+        "scout_state_controller": "running"
+      },
+      "max_observed_topic_rates": {
+        "velodyne_hz_sim": 10.0,
+        "registered_hz_sim": 5.0,
+        "plane_hz_sim": 5.0,
+        "informative_graph_hz_sim": 1.0,
+        "local_planner_hz_sim": 4.0
+      },
+      "stale_reasons": [],
+      "live_process_failures": [],
+      "spawn_status": [
+        "[INFO] [1789983161.126735, 1730.606000]: Spawn status: SpawnModel: Entity pushed to spawn queue, but spawn service timed out waiting for entity to appear in simulation under the name scout/",
+        "[INFO] [1789983161.126735, 1730.606000]: Spawn status: SpawnModel: Entity pushed to spawn queue, but spawn service timed out waiting for entity to appear in simulation under the name scout/"
+      ],
+      "final_episode_reason": "ENV_DONE",
+      "execution_reasons": {
+        "execution-safe path disappeared": 1,
+        "goal tolerance reached": 1
+      },
+      "elapsed_sim_time": 14.04600000000005
+    },
+    {
+      "run_id": "train06",
+      "phase": "train",
+      "passed": true,
+      "controllers": {
+        "scout_motor_fl_controller": "running",
+        "scout_motor_fr_controller": "running",
+        "scout_motor_rl_controller": "running",
+        "scout_motor_rr_controller": "running",
+        "scout_state_controller": "running"
+      },
+      "max_observed_topic_rates": {
+        "velodyne_hz_sim": 10.0,
+        "registered_hz_sim": 5.0,
+        "plane_hz_sim": 5.0,
+        "informative_graph_hz_sim": 1.0,
+        "local_planner_hz_sim": 5.0
+      },
+      "stale_reasons": [],
+      "live_process_failures": [],
+      "spawn_status": [
+        "[INFO] [1789983212.982361, 0.000000]: Spawn status: SpawnModel: Successfully spawned entity",
+        "[INFO] [1789983212.982361, 0.000000]: Spawn status: SpawnModel: Successfully spawned entity"
+      ],
+      "final_episode_reason": "NO_CANDIDATE_TIMEOUT",
+      "execution_reasons": {},
+      "elapsed_sim_time": 5.004000000000133
+    },
+    {
+      "run_id": "train07",
+      "phase": "train",
+      "passed": true,
+      "controllers": {
+        "scout_motor_fl_controller": "running",
+        "scout_motor_fr_controller": "running",
+        "scout_motor_rl_controller": "running",
+        "scout_motor_rr_controller": "running",
+        "scout_state_controller": "running"
+      },
+      "max_observed_topic_rates": {
+        "velodyne_hz_sim": 10.0,
+        "registered_hz_sim": 5.0,
+        "plane_hz_sim": 6.0,
+        "informative_graph_hz_sim": 333.3333333412156,
+        "local_planner_hz_sim": 4.0
+      },
+      "stale_reasons": [],
+      "live_process_failures": [],
+      "spawn_status": [
+        "[INFO] [1789983249.129798, 1730.605000]: Spawn status: SpawnModel: Entity pushed to spawn queue, but spawn service timed out waiting for entity to appear in simulation under the name scout/",
+        "[INFO] [1789983249.129798, 1730.605000]: Spawn status: SpawnModel: Entity pushed to spawn queue, but spawn service timed out waiting for entity to appear in simulation under the name scout/"
+      ],
+      "final_episode_reason": "ENV_DONE",
+      "execution_reasons": {
+        "target disappeared": 1,
+        "goal tolerance reached": 1
+      },
+      "elapsed_sim_time": 15.064999999999827
+    },
+    {
+      "run_id": "train08",
+      "phase": "train",
+      "passed": true,
+      "controllers": {
+        "scout_motor_fl_controller": "running",
+        "scout_motor_fr_controller": "running",
+        "scout_motor_rl_controller": "running",
+        "scout_motor_rr_controller": "running",
+        "scout_state_controller": "running"
+      },
+      "max_observed_topic_rates": {
+        "velodyne_hz_sim": 10.0,
+        "registered_hz_sim": 5.0,
+        "plane_hz_sim": 6.0,
+        "informative_graph_hz_sim": 333.3333333412156,
+        "local_planner_hz_sim": 5.0
+      },
+      "stale_reasons": [],
+      "live_process_failures": [],
+      "spawn_status": [
+        "[INFO] [1789983300.139229, 1730.605000]: Spawn status: SpawnModel: Entity pushed to spawn queue, but spawn service timed out waiting for entity to appear in simulation under the name scout/",
+        "[INFO] [1789983300.139229, 1730.605000]: Spawn status: SpawnModel: Entity pushed to spawn queue, but spawn service timed out waiting for entity to appear in simulation under the name scout/"
+      ],
+      "final_episode_reason": "ENV_DONE",
+      "execution_reasons": {
+        "execution-safe path disappeared": 1,
+        "target disappeared": 1,
+        "goal tolerance reached": 1
+      },
+      "elapsed_sim_time": 30.039999999999964
+    },
+    {
+      "run_id": "train09",
+      "phase": "train",
+      "passed": true,
+      "controllers": {
+        "scout_motor_fl_controller": "running",
+        "scout_motor_fr_controller": "running",
+        "scout_motor_rl_controller": "running",
+        "scout_motor_rr_controller": "running",
+        "scout_state_controller": "running"
+      },
+      "max_observed_topic_rates": {
+        "velodyne_hz_sim": 10.0,
+        "registered_hz_sim": 5.0,
+        "plane_hz_sim": 5.0,
+        "informative_graph_hz_sim": 1.0,
+        "local_planner_hz_sim": 3.0
+      },
+      "stale_reasons": [],
+      "live_process_failures": [],
+      "spawn_status": [
+        "[INFO] [1789983371.326911, 1730.605000]: Spawn status: SpawnModel: Entity pushed to spawn queue, but spawn service timed out waiting for entity to appear in simulation under the name scout/",
+        "[INFO] [1789983371.326911, 1730.605000]: Spawn status: SpawnModel: Entity pushed to spawn queue, but spawn service timed out waiting for entity to appear in simulation under the name scout/"
+      ],
+      "final_episode_reason": "ENV_DONE",
+      "execution_reasons": {
+        "target disappeared": 2
+      },
+      "elapsed_sim_time": 8.853000000000065
+    },
+    {
+      "run_id": "train10",
+      "phase": "train",
+      "passed": true,
+      "controllers": {
+        "scout_motor_fl_controller": "running",
+        "scout_motor_fr_controller": "running",
+        "scout_motor_rl_controller": "running",
+        "scout_motor_rr_controller": "running",
+        "scout_state_controller": "running"
+      },
+      "max_observed_topic_rates": {
+        "velodyne_hz_sim": 10.0,
+        "registered_hz_sim": 5.0,
+        "plane_hz_sim": 5.0,
+        "informative_graph_hz_sim": 2.0,
+        "local_planner_hz_sim": 4.0
+      },
+      "stale_reasons": [],
+      "live_process_failures": [],
+      "spawn_status": [
+        "[INFO] [1789983415.173708, 1730.812000]: Spawn status: SpawnModel: Successfully spawned entity",
+        "[INFO] [1789983415.173708, 1730.812000]: Spawn status: SpawnModel: Successfully spawned entity"
+      ],
+      "final_episode_reason": "NO_CANDIDATE_TIMEOUT",
+      "execution_reasons": {},
+      "elapsed_sim_time": 5.014999999999873
+    },
+    {
+      "run_id": "train11",
+      "phase": "train",
+      "passed": true,
+      "controllers": {
+        "scout_motor_fl_controller": "running",
+        "scout_motor_fr_controller": "running",
+        "scout_motor_rl_controller": "running",
+        "scout_motor_rr_controller": "running",
+        "scout_state_controller": "running"
+      },
+      "max_observed_topic_rates": {
+        "velodyne_hz_sim": 10.0,
+        "registered_hz_sim": 5.0,
+        "plane_hz_sim": 5.0,
+        "informative_graph_hz_sim": 1.0,
+        "local_planner_hz_sim": 3.0
+      },
+      "stale_reasons": [],
+      "live_process_failures": [],
+      "spawn_status": [
+        "[INFO] [1789983452.971571, 1730.815000]: Spawn status: SpawnModel: Successfully spawned entity",
+        "[INFO] [1789983452.971571, 1730.815000]: Spawn status: SpawnModel: Successfully spawned entity"
+      ],
+      "final_episode_reason": "ENV_DONE",
+      "execution_reasons": {
+        "goal tolerance reached": 1,
+        "target disappeared": 1
+      },
+      "elapsed_sim_time": 10.867999999999938
+    },
+    {
+      "run_id": "train12",
+      "phase": "train",
+      "passed": true,
+      "controllers": {
+        "scout_motor_fl_controller": "running",
+        "scout_motor_fr_controller": "running",
+        "scout_motor_rl_controller": "running",
+        "scout_motor_rr_controller": "running",
+        "scout_state_controller": "running"
+      },
+      "max_observed_topic_rates": {
+        "velodyne_hz_sim": 10.0,
+        "registered_hz_sim": 5.0,
+        "plane_hz_sim": 5.0,
+        "informative_graph_hz_sim": 2.0,
+        "local_planner_hz_sim": 3.0
+      },
+      "stale_reasons": [],
+      "live_process_failures": [],
+      "spawn_status": [
+        "[INFO] [1789983498.954237, 1730.811000]: Spawn status: SpawnModel: Successfully spawned entity",
+        "[INFO] [1789983498.954237, 1730.811000]: Spawn status: SpawnModel: Successfully spawned entity"
+      ],
+      "final_episode_reason": "NO_CANDIDATE_TIMEOUT",
+      "execution_reasons": {},
+      "elapsed_sim_time": 5.005000000000109
+    }
+  ],
+  "interpretation": "使用控制器 ready 状态、运行期 topic 频率、执行原因及非零进程退出交叉核验。仿真关闭后的服务断开不计运行期策略失败；spawn 服务超时如发生则保留原始行并结合控制器/传感器后续就绪判断。"
+}

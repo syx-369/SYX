@@ -1,0 +1,132 @@
+{
+  "checkpoint": "/home/ni/SYX/LRAE/terrain_graph/artifacts/drl_v0_overfit/scene1_seed4777_v3/checkpoints/terrain_graph_drl_v0.pt",
+  "controller_states_at_ready": {
+    "scout_motor_fl_controller": "running",
+    "scout_motor_fr_controller": "running",
+    "scout_motor_rl_controller": "running",
+    "scout_motor_rr_controller": "running",
+    "scout_state_controller": "running"
+  },
+  "deterministic": true,
+  "episode_index": 16,
+  "episode_summary": {
+    "action_mask_checks": 2,
+    "action_mask_violations": 0,
+    "audit_end": {
+      "checkpoint_update_count": 168,
+      "model_parameter_sha256": "83f19106e06ac20d1b7d51618099c41fc6520ee5a2dff021adda845f0316d01f",
+      "optimizer_update_count": 0
+    },
+    "audit_start": {
+      "checkpoint_update_count": 168,
+      "model_parameter_sha256": "83f19106e06ac20d1b7d51618099c41fc6520ee5a2dff021adda845f0316d01f",
+      "optimizer_update_count": 0
+    },
+    "checkpoint_path": "/home/ni/SYX/LRAE/terrain_graph/artifacts/drl_v0_overfit/scene1_seed4777_v3/checkpoints/terrain_graph_drl_v0.pt",
+    "checkpoint_updates": 168,
+    "deterministic": true,
+    "episode_index": 16,
+    "episode_reward": 19.296548135783382,
+    "episode_sim_duration_s": 8.807000000000016,
+    "episode_steps": 2,
+    "error": null,
+    "exploration_ratio": 1.0,
+    "failure_count": 0,
+    "finish_reason": "ENV_DONE",
+    "known_area_end_m2": 171.0000135898593,
+    "known_area_gain_m2": 150.2100119376185,
+    "known_area_start_m2": 20.790001652240786,
+    "path_length_m": 1.6501936586106842,
+    "policy_mode": "terrain_graph_drl",
+    "seed": 4777,
+    "success": true,
+    "terminal": {
+      "no_candidate": false,
+      "step_limit": false,
+      "success": true,
+      "time_limit": false
+    },
+    "terrain_cost_risk_m": 0.4650392920283092,
+    "training": false,
+    "version": "Terrain-Graph-DRL-v0",
+    "wall_duration_s": 12.274571418762207
+  },
+  "finished_utc": "2026-09-21T09:39:31.363989+00:00",
+  "git_commit": "57c501d653cc451148295369a0fed08aac6a6b92",
+  "git_worktree_status_at_start": [
+    " M terrain_graph/CMakeLists.txt",
+    "?? TERRAIN_GRAPH_DRL_V0.md",
+    "?? terrain_graph/config/terrain_graph_drl_v0.yaml",
+    "?? terrain_graph/launch/drl_closed_loop.launch",
+    "?? terrain_graph/scripts/audit_drl_v3.py",
+    "?? terrain_graph/scripts/drl_policy_node.py",
+    "?? terrain_graph/scripts/run_drl_episode.py",
+    "?? terrain_graph/scripts/run_drl_overfit.py",
+    "?? terrain_graph/src/terrain_graph/drl_environment.py",
+    "?? terrain_graph/src/terrain_graph/drl_model.py",
+    "?? terrain_graph/src/terrain_graph/drl_observation.py",
+    "?? terrain_graph/src/terrain_graph/drl_training.py",
+    "?? terrain_graph/test/test_drl_environment.py",
+    "?? terrain_graph/test/test_drl_model.py"
+  ],
+  "launch_commands": {
+    "closed_loop": [
+      "roslaunch",
+      "terrain_graph",
+      "drl_closed_loop.launch",
+      "policy_mode:=terrain_graph_drl",
+      "training:=false",
+      "deterministic:=true",
+      "seed:=4777",
+      "episode_index:=16",
+      "checkpoint_path:=/home/ni/SYX/LRAE/terrain_graph/artifacts/drl_v0_overfit/scene1_seed4777_v3/checkpoints/terrain_graph_drl_v0.pt",
+      "output_dir:=/home/ni/SYX/LRAE/terrain_graph/artifacts/drl_v0_overfit/scene1_seed4777_v3/eval/eval01",
+      "max_episode_steps:=4",
+      "max_episode_sim_time:=120.0",
+      "success_known_area_gain:=150.0",
+      "enable_execution:=true",
+      "rviz:=false"
+    ],
+    "simulation": [
+      "roslaunch",
+      "terrain_graph",
+      "benchmark_scene.launch",
+      "scene_id:=1",
+      "spawn_x:=-14.0",
+      "spawn_y:=-14.0",
+      "spawn_z:=0.3"
+    ]
+  },
+  "max_sim_time_s": 120.0,
+  "max_steps": 4,
+  "policy_mode": "terrain_graph_drl",
+  "process_shutdown": [
+    {
+      "already_exited": false,
+      "name": "closed_loop",
+      "pid": 280184,
+      "returncode": 0,
+      "signal": "SIGINT"
+    },
+    {
+      "already_exited": false,
+      "name": "simulation",
+      "pid": 279791,
+      "returncode": 0,
+      "signal": "SIGINT"
+    }
+  ],
+  "scene_id": 1,
+  "seed": 4777,
+  "spawn_xyz": [
+    -14.0,
+    -14.0,
+    0.3
+  ],
+  "started_utc": "2026-09-21T09:38:53.302168+00:00",
+  "status": "VALID",
+  "success_known_area_gain_m2": 150.0,
+  "termination_reason": "ENV_DONE",
+  "training": false,
+  "version": "Terrain-Graph-DRL-v0"
+}

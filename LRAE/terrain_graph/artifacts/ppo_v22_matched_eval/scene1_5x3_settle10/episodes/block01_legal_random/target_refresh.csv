@@ -1,0 +1,3 @@
+step,node_id,stamp,state,active_target_id,x,y
+1,5,1744.35,WAITING_FOR_VALID_TARGET,,0.0,2.0
+1,5,1744.55,EXECUTING,5,0.0,2.0

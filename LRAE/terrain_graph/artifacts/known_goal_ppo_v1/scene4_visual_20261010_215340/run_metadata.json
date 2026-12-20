@@ -1,0 +1,120 @@
+{
+  "checkpoint": "/home/ni/SYX/LRAE/terrain_graph/artifacts/known_goal_ppo_v1/scene1_warmstart_ppo_short_rosenvfix_20261010/checkpoints/latest.pt",
+  "controller_states_at_ready": {
+    "scout_motor_fl_controller": "running",
+    "scout_motor_fr_controller": "running",
+    "scout_motor_rl_controller": "running",
+    "scout_motor_rr_controller": "running",
+    "scout_state_controller": "running"
+  },
+  "episode_summary": {
+    "episode_sim_duration_s": 66.40099999999984,
+    "episode_steps": 3,
+    "error": null,
+    "failure_count": 0,
+    "finish_reason": "GOAL_REACHED",
+    "first_arrival_sim_time_s": 7095.345,
+    "goal_map_xy": [
+      13.999113639508398,
+      4.001475977281313
+    ],
+    "goal_world_xy": [
+      14.0,
+      4.0
+    ],
+    "path_length_m": 14.700638435544777,
+    "policy_mode": "goal_guided_subgoal",
+    "success": true,
+    "success_is_known_area_proxy": false,
+    "version": "Known-Goal-Frontier-v0",
+    "wall_duration_s": 120.7483880519867
+  },
+  "finished_utc": "2026-10-10T13:56:10.092752+00:00",
+  "formal_eligible": false,
+  "goal_monitor": {
+    "error": null,
+    "first_arrival_from_first_pose_s": 67.30000000000018,
+    "first_arrival_sim_time_s": 7095.345,
+    "first_pose_sim_time_s": 7028.045,
+    "goal_dwell_sim_s": 2.0,
+    "goal_radius_m": 1.5,
+    "goal_world_xy": [
+      14.0,
+      4.0
+    ],
+    "last_goal_error_m": 1.0599149686305094,
+    "last_path_length_m": 14.700638435544777,
+    "last_pose_sim_time_s": 7097.525,
+    "pose_count": 3475,
+    "status": "REACHED"
+  },
+  "goal_validation_status": "PROVISIONAL_VISUAL_ONLY",
+  "goal_world_xy": [
+    14.0,
+    4.0
+  ],
+  "launch_commands": {
+    "closed_loop": [
+      "roslaunch",
+      "terrain_graph",
+      "known_goal_closed_loop.launch",
+      "output_dir:=/home/ni/SYX/LRAE/terrain_graph/artifacts/known_goal_ppo_v1/scene4_visual_20261010_215340",
+      "policy_script:=known_goal_ppo_policy_node.py",
+      "checkpoint_path:=/home/ni/SYX/LRAE/terrain_graph/artifacts/known_goal_ppo_v1/scene1_warmstart_ppo_short_rosenvfix_20261010/checkpoints/latest.pt",
+      "training:=false",
+      "seed:=8804",
+      "goal_world_x:=14.0",
+      "goal_world_y:=4.0",
+      "spawn_world_x:=0.0",
+      "spawn_world_y:=0.0",
+      "goal_radius_m:=1.5",
+      "goal_dwell_sim_s:=2.0",
+      "max_subgoal_decisions:=80",
+      "max_sim_time_s:=500.0",
+      "rviz:=false"
+    ],
+    "simulation": [
+      "roslaunch",
+      "terrain_graph",
+      "benchmark_scene.launch",
+      "scene_id:=4",
+      "spawn_x:=0.0",
+      "spawn_y:=0.0",
+      "spawn_z:=0.5",
+      "gui:=true",
+      "headless:=false"
+    ]
+  },
+  "map_prior": "none",
+  "policy": "goal_ppo",
+  "process_shutdown": [
+    {
+      "already_exited": false,
+      "name": "closed_loop",
+      "pid": 3625721,
+      "returncode": 0,
+      "signal": "SIGINT"
+    },
+    {
+      "already_exited": false,
+      "name": "simulation",
+      "pid": 3625037,
+      "returncode": 0,
+      "signal": "SIGINT"
+    }
+  ],
+  "seed": 8804,
+  "smoke_max_decisions": null,
+  "spawn_world_xyz": [
+    0.0,
+    0.0,
+    0.5
+  ],
+  "started_utc": "2026-10-10T13:53:40.970470+00:00",
+  "status": "VALID",
+  "task_config": "/home/ni/SYX/LRAE/terrain_graph/config/known_goal_scene4_visual.yaml",
+  "task_sha256": "de3616519715511310e26aad3e16eb818bb10e2778d6b67f5a09a55bf926b4c6",
+  "train_max_decisions": null,
+  "training": false,
+  "version": "Terrain-Graph-Goal-PPO-v1"
+}

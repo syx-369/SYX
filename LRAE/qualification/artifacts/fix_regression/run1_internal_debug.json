@@ -1,0 +1,239 @@
+{
+  "sample_count": 13,
+  "samples": {
+    "map_0": {
+      "x": -1.86785,
+      "y": -1.87825,
+      "center": [
+        -1.83785,
+        -1.85825,
+        -0.623019
+      ],
+      "angle_deg": 0.0,
+      "flatness_m2": 0.0,
+      "traversability": 0.0,
+      "pre_cost": 0,
+      "published_cost": 99,
+      "expected_traversability": 0.0,
+      "formula_abs_error": 0.0,
+      "expected_pre_cost": 0,
+      "pre_cost_exact": true
+    },
+    "map_1": {
+      "x": -1.56785,
+      "y": -1.87825,
+      "center": [
+        -1.55356,
+        -1.84968,
+        -0.623019
+      ],
+      "angle_deg": 0.0,
+      "flatness_m2": 0.0,
+      "traversability": 0.0,
+      "pre_cost": 0,
+      "published_cost": 99,
+      "expected_traversability": 0.0,
+      "formula_abs_error": 0.0,
+      "expected_pre_cost": 0,
+      "pre_cost_exact": true
+    },
+    "map_2": {
+      "x": -0.667847,
+      "y": -1.87825,
+      "center": [
+        -0.661597,
+        -1.8595,
+        -0.623019
+      ],
+      "angle_deg": 0.0,
+      "flatness_m2": 0.0,
+      "traversability": 0.0,
+      "pre_cost": 0,
+      "published_cost": 99,
+      "expected_traversability": 0.0,
+      "formula_abs_error": 0.0,
+      "expected_pre_cost": 0,
+      "pre_cost_exact": true
+    },
+    "map_3": {
+      "x": -0.367847,
+      "y": -1.87825,
+      "center": [
+        -0.380347,
+        -1.847,
+        -0.623019
+      ],
+      "angle_deg": 0.0,
+      "flatness_m2": 0.0,
+      "traversability": 0.0,
+      "pre_cost": 0,
+      "published_cost": 99,
+      "expected_traversability": 0.0,
+      "formula_abs_error": 0.0,
+      "expected_pre_cost": 0,
+      "pre_cost_exact": true
+    },
+    "map_4": {
+      "x": -0.0678473,
+      "y": -1.87825,
+      "center": [
+        -0.0678475,
+        -1.85825,
+        -0.623019
+      ],
+      "angle_deg": 0.0,
+      "flatness_m2": 0.0,
+      "traversability": 0.0,
+      "pre_cost": 0,
+      "published_cost": 99,
+      "expected_traversability": 0.0,
+      "formula_abs_error": 0.0,
+      "expected_pre_cost": 0,
+      "pre_cost_exact": true
+    },
+    "map_5": {
+      "x": -2.16785,
+      "y": -2.17825,
+      "center": [
+        -2.18264,
+        -2.2367,
+        0.00303693
+      ],
+      "angle_deg": 82.4722,
+      "flatness_m2": 0.00922584,
+      "traversability": 1.0,
+      "pre_cost": 100,
+      "published_cost": 100,
+      "expected_traversability": 1.0,
+      "formula_abs_error": 0.0,
+      "expected_pre_cost": 100,
+      "pre_cost_exact": true
+    },
+    "map_6": {
+      "x": -1.56785,
+      "y": -2.17825,
+      "center": [
+        -1.56873,
+        -2.31188,
+        -0.136294
+      ],
+      "angle_deg": 85.3321,
+      "flatness_m2": 0.00617813,
+      "traversability": 1.0,
+      "pre_cost": 100,
+      "published_cost": 100,
+      "expected_traversability": 1.0,
+      "formula_abs_error": 0.0,
+      "expected_pre_cost": 100,
+      "pre_cost_exact": true
+    },
+    "map_7": {
+      "x": -1.26785,
+      "y": -2.17825,
+      "center": [
+        -1.28972,
+        -2.30637,
+        -0.0563527
+      ],
+      "angle_deg": 85.9326,
+      "flatness_m2": 0.00349105,
+      "traversability": 1.0,
+      "pre_cost": 100,
+      "published_cost": 100,
+      "expected_traversability": 1.0,
+      "formula_abs_error": 0.0,
+      "expected_pre_cost": 100,
+      "pre_cost_exact": true
+    },
+    "map_8": {
+      "x": -0.967847,
+      "y": -2.17825,
+      "center": [
+        -0.986965,
+        -2.23119,
+        -0.0641959
+      ],
+      "angle_deg": 86.74,
+      "flatness_m2": 0.00425806,
+      "traversability": 1.0,
+      "pre_cost": 100,
+      "published_cost": 100,
+      "expected_traversability": 1.0,
+      "formula_abs_error": 0.0,
+      "expected_pre_cost": 100,
+      "pre_cost_exact": true
+    },
+    "map_9": {
+      "x": -0.667847,
+      "y": -2.17825,
+      "center": [
+        -0.631139,
+        -2.2466,
+        -0.0369435
+      ],
+      "angle_deg": 89.7995,
+      "flatness_m2": 0.00457951,
+      "traversability": 1.0,
+      "pre_cost": 100,
+      "published_cost": 100,
+      "expected_traversability": 1.0,
+      "formula_abs_error": 0.0,
+      "expected_pre_cost": 100,
+      "pre_cost_exact": true
+    },
+    "A_flat": {
+      "x": -0.667847,
+      "y": -1.57825,
+      "center": [
+        -0.658324,
+        -1.56396,
+        -0.623019
+      ],
+      "angle_deg": 0.0,
+      "flatness_m2": 0.0,
+      "traversability": 0.0,
+      "pre_cost": 0,
+      "published_cost": 0,
+      "expected_traversability": 0.0,
+      "formula_abs_error": 0.0,
+      "expected_pre_cost": 0,
+      "pre_cost_exact": true
+    },
+    "C_obstacle": {
+      "x": 0.832153,
+      "y": 6.52175,
+      "center": [
+        0.840261,
+        6.50824,
+        -0.187884
+      ],
+      "angle_deg": 87.6296,
+      "flatness_m2": 0.00110667,
+      "traversability": 1.0,
+      "pre_cost": 100,
+      "published_cost": 100,
+      "expected_traversability": 1.0,
+      "formula_abs_error": 0.0,
+      "expected_pre_cost": 100,
+      "pre_cost_exact": true
+    },
+    "B_slope": {
+      "x": 2.33215,
+      "y": 2.02175,
+      "center": [
+        2.36549,
+        2.07175,
+        -1.07302
+      ],
+      "angle_deg": 28.3788,
+      "flatness_m2": 0.000696114,
+      "traversability": 0.581499,
+      "pre_cost": 58,
+      "published_cost": 58,
+      "expected_traversability": 0.58149828,
+      "formula_abs_error": 7.199999999540907e-07,
+      "expected_pre_cost": 58,
+      "pre_cost_exact": true
+    }
+  }
+}

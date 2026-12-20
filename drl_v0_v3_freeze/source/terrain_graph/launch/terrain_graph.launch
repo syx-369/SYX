@@ -1,0 +1,23 @@
+<launch>
+  <arg name="node_resolution" default="2.0"/>
+  <arg name="edge_radius" default="4.5"/>
+  <arg name="neighborhood_radius" default="0.9"/>
+  <arg name="sample_step" default="0.15"/>
+  <arg name="update_rate" default="1.0"/>
+  <arg name="max_execution_unknown_ratio" default="0.3"/>
+  <arg name="metrics_csv" default="$(find terrain_graph)/artifacts/runtime_metrics.csv"/>
+
+  <node pkg="terrain_graph" type="terrain_graph_node.py" name="terrain_graph" output="screen">
+    <param name="node_resolution" value="$(arg node_resolution)"/>
+    <param name="edge_radius" value="$(arg edge_radius)"/>
+    <param name="neighborhood_radius" value="$(arg neighborhood_radius)"/>
+    <param name="sample_step" value="$(arg sample_step)"/>
+    <param name="update_rate" value="$(arg update_rate)"/>
+    <param name="max_execution_unknown_ratio" value="$(arg max_execution_unknown_ratio)"/>
+    <param name="metrics_csv" value="$(arg metrics_csv)"/>
+    <remap from="graph" to="/terrain_graph/graph"/>
+    <remap from="nodes" to="/terrain_graph/nodes"/>
+    <remap from="edges" to="/terrain_graph/edges"/>
+    <remap from="metrics" to="/terrain_graph/metrics"/>
+  </node>
+</launch>

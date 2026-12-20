@@ -1,0 +1,52 @@
+Panels:
+  - Class: rviz/Displays
+    Name: Displays
+Visualization Manager:
+  Class: ""
+  Global Options:
+    Fixed Frame: map
+    Background Color: 48; 48; 48
+  Displays:
+    - Class: rviz/Grid
+      Name: Metric grid
+      Enabled: true
+      Cell Size: 1
+      Plane Cell Count: 50
+    - Class: rviz/Map
+      Name: Terrain risk (white low - black high - gray unknown)
+      Enabled: true
+      Topic: /plane_OccMap
+      Alpha: 0.85
+      Color Scheme: map
+      Draw Behind: false
+    - Class: rviz/PointCloud2
+      Name: Registered LiDAR (height)
+      Enabled: true
+      Topic: /registered_point_cloud
+      Queue Size: 2
+      Style: Points
+      Size (Pixels): 2
+      Color Transformer: AxisColor
+      Axis: Z
+      Use Fixed Frame: true
+      Position Transformer: XYZ
+      Alpha: 0.5
+    - Class: rviz/TF
+      Name: TF
+      Enabled: true
+      Show Arrows: true
+      Show Axes: true
+      Show Names: true
+  Views:
+    Current:
+      Class: rviz/Orbit
+      Distance: 24
+      Pitch: 1.1
+      Yaw: 0.8
+      Focal Point:
+        X: 4
+        Y: 4
+        Z: 0
+Window Geometry:
+  Width: 1400
+  Height: 900

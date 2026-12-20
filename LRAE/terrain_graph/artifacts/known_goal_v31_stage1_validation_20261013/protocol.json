@@ -1,0 +1,37 @@
+{
+  "checkpoint_sha256": {
+    "after": "7f137508fd2464a083613b684422c40cabb9e212e6354b8445fef8ccdef16ae9",
+    "before": "5d672e48434d85b881b1a4b5e92726e6e8b3d38115ce5c6c90e96fa154b63ce3"
+  },
+  "failure_policy": "无候选、超时、规划失败照实记录，不自动重试或覆盖",
+  "initial_settle_sim_s": null,
+  "methods": [
+    "baseline",
+    "before",
+    "after"
+  ],
+  "qualification_only": true,
+  "reward_travel_per_m": 0.2,
+  "scope_note": "Scene 2 使用专用 1.5 m 图且目标仍是既有可视化资格任务；Scene 4 已参加 PPO 训练。两者均不称严格未见场景盲测。",
+  "tasks": [
+    {
+      "name": "scene2",
+      "path": "/home/ni/SYX/LRAE/terrain_graph/config/known_goal_scene2_visual.yaml",
+      "seeds": [
+        7311,
+        7312
+      ],
+      "sha256": "b19e1dbee2be76a3c9f21506e907359dd3c2f348b33062f0fd4918adc5475d20"
+    },
+    {
+      "name": "scene4",
+      "path": "/home/ni/SYX/LRAE/terrain_graph/config/known_goal_scene4_v1.yaml",
+      "seeds": [
+        7301,
+        7302
+      ],
+      "sha256": "efae6f131771292b5d3b998c4fbff55831a28e01383e3de807523da7aa85a4a6"
+    }
+  ],
+  "version": "known_goal_v31_stage1_validation_v1"
+}

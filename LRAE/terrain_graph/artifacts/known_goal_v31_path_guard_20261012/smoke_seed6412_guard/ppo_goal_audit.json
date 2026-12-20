@@ -1,0 +1,141 @@
+{
+  "checkpoint_path": "/home/ni/SYX/LRAE/terrain_graph/artifacts/known_goal_v31_heldout_scene4_20261011/frozen/v31_short.pt",
+  "policy_hash": "21914508f4a2ce465ea14e1c3e5387caaaabf7fef37c24aa6597ca99cd98ed80",
+  "ppo_reward": -69.55020754166586,
+  "ppo_transitions": 14,
+  "reward_terms": [
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": 0.6303067902166983,
+      "terrain_risk": -0.0,
+      "travel": -0.1741545948012112,
+      "unknown_risk": -0.1741545948012112
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": 4.745992783115028,
+      "terrain_risk": -0.12114016816183401,
+      "travel": -1.0409664258366498,
+      "unknown_risk": -0.09624717689475558
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": 2.482134249918597,
+      "terrain_risk": -0.18490851689900978,
+      "travel": -1.444929320611213,
+      "unknown_risk": -0.0
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": 2.48071728855877,
+      "terrain_risk": -0.09997291374389838,
+      "travel": -0.7824823100437549,
+      "unknown_risk": -0.0
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": 1.0601454520017013,
+      "terrain_risk": -0.042104136890393884,
+      "travel": -0.32960722669683806,
+      "unknown_risk": -0.0
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": -13.683104614118971,
+      "terrain_risk": -0.43678433217473417,
+      "travel": -3.4178076305446616,
+      "unknown_risk": -0.0
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": -2.7138390420252456,
+      "terrain_risk": -0.29265094492167487,
+      "travel": -2.2944169766045364,
+      "unknown_risk": -0.0
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": -6.250245322520502,
+      "terrain_risk": -0.25306371380480797,
+      "travel": -2.004694663628644,
+      "unknown_risk": -0.020641786840026512
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": -7.759412588670539,
+      "terrain_risk": -0.25103208672174104,
+      "travel": -2.0288686554258972,
+      "unknown_risk": -0.06074319969174922
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": -7.849036764376272,
+      "terrain_risk": -0.26349379147048246,
+      "travel": -2.1754325486228767,
+      "unknown_risk": -0.10964122349429362
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": -11.445999917056568,
+      "terrain_risk": -0.3049923068636655,
+      "travel": -2.431192633277769,
+      "unknown_risk": -0.040052947466617986
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": 5.061057166646371,
+      "terrain_risk": -0.3201616939189007,
+      "travel": -2.5462891557276124,
+      "unknown_risk": -0.036221475403448625
+    },
+    {
+      "arrival": 0.0,
+      "failure": 0.0,
+      "progress": -3.9591165270496305,
+      "terrain_risk": -0.2536489159341482,
+      "travel": -2.0125957037414253,
+      "unknown_risk": -0.023988202817713324
+    },
+    {
+      "arrival": 0.0,
+      "failure": -2.0,
+      "progress": -3.384056369210448,
+      "terrain_risk": -0.09593893020051336,
+      "travel": -0.7764452175940818,
+      "unknown_risk": -0.024284004822044472
+    }
+  ],
+  "terminal_finalization": {
+    "changed": false,
+    "reward_delta": 0.0
+  },
+  "trajectory_risk": {
+    "blocked_distance_m": 0.0,
+    "distance_m": 117.70541170181666,
+    "frame_mismatch_distance_m": 0.0,
+    "ignored_invalid_count": 0,
+    "ignored_jump_count": 0,
+    "ignored_time_count": 0,
+    "known_distance_m": 114.71657366103989,
+    "known_fraction": 0.974607471334042,
+    "max_risk": 0.05102040816326531,
+    "risk_integral_m": 5.85288641127755,
+    "risk_per_known_m": 0.05102040816326534,
+    "sample_count": 2870,
+    "source": "online_plane_OccMap_sampled_at_odometry_pose",
+    "stale_map_distance_m": 0.0,
+    "unknown_distance_m": 2.9888380407767294
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "passed": true,
+  "history": [
+    {
+      "iteration": 0,
+      "probability_B": 0.3337690234184265,
+      "update": {
+        "policy_loss": -0.07221671845763922,
+        "value_loss": 0.1276180648638956,
+        "entropy": 1.0851286556571722,
+        "approx_kl": 0.016544098500162363,
+        "clip_fraction": 0.1953125,
+        "total_loss": -0.019258973421528935,
+        "grad_norm": 0.5409503178671002,
+        "explained_variance": 0.0,
+        "learning_rate": 0.0003,
+        "rollout_return_mean": 0.453125,
+        "advantage_mean": 0.4227450489997864,
+        "advantage_std": 0.4977978765964508,
+        "transitions": 64,
+        "decision_transitions": 64,
+        "optimizer_updates": 32,
+        "rollout_updates": 1
+      }
+    },
+    {
+      "iteration": 1,
+      "probability_B": 0.5790227055549622,
+      "update": {
+        "policy_loss": -0.18763424758799374,
+        "value_loss": 0.1298984805616783,
+        "entropy": 0.6849737837910652,
+        "approx_kl": 0.12205660564359277,
+        "clip_fraction": 0.87890625,
+        "total_loss": -0.12953474675305188,
+        "grad_norm": 1.2679053482133895,
+        "explained_variance": 0.0,
+        "learning_rate": 0.0003,
+        "rollout_return_mean": 0.546875,
+        "advantage_mean": 0.02371044084429741,
+        "advantage_std": 0.4977978765964508,
+        "transitions": 64,
+        "decision_transitions": 64,
+        "optimizer_updates": 64,
+        "rollout_updates": 2
+      }
+    },
+    {
+      "iteration": 2,
+      "probability_B": 0.7871506810188293,
+      "update": {
+        "policy_loss": -0.16293145902454853,
+        "value_loss": 0.11032099579927035,
+        "entropy": 0.16783995367586613,
+        "approx_kl": 0.37699375092051923,
+        "clip_fraction": 0.85546875,
+        "total_loss": -0.1094493584241718,
+        "grad_norm": 1.2893325563054532,
+        "explained_variance": 0.0,
+        "learning_rate": 0.0003,
+        "rollout_return_mean": 0.765625,
+        "advantage_mean": 0.22471852600574493,
+        "advantage_std": 0.42360755801200867,
+        "transitions": 64,
+        "decision_transitions": 64,
+        "optimizer_updates": 96,
+        "rollout_updates": 3
+      }
+    },
+    {
+      "iteration": 3,
+      "probability_B": 0.9919556379318237
+    }
+  ]
+}

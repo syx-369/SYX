@@ -1,0 +1,32 @@
+{
+  "baseline_name": "Greedy-Terrain-v1",
+  "full_run_duration_sim_s": 120.0,
+  "smoke_duration_sim_s": 20.0,
+  "termination_policy": "地图、里程计、Graph、Greedy 与 local planner 就绪后开始计时；达到固定仿真时长记 TIME_LIMIT，不将仍在执行的目标伪记为取消或失败。",
+  "scene_order": [1, 2, 3, 4],
+  "execution_policy": "严格串行；每个 run 独立重启 roscore、Gazebo 和所有 ROS 节点。",
+  "repeat_policy": "通过 smoke 的场景至少 3 次完整运行；未通过 smoke 的场景保留基础设施失败证据且不进入闭环长测。",
+  "random_seed": {
+    "supported": false,
+    "value": null,
+    "note": "上游 launch 未暴露 Gazebo random_seed；以独立进程重启作为重复试验，不声称固定随机种子。"
+  },
+  "validity_checks": {
+    "velodyne_mean_hz_sim_min": 5.0,
+    "plane_mean_hz_sim_min": 1.0,
+    "informative_graph_mean_hz_sim_min": 0.5,
+    "greedy_mean_hz_sim_min": 0.5,
+    "gazebo_rtf_mean_min": 0.2,
+    "requires_local_planner_path": true,
+    "requires_pathFollower_as_cmd_vel_publisher": true,
+    "requires_no_safe_stop": true,
+    "requires_at_least_one_valid_target": true,
+    "requires_frozen_parameter_match": true
+  },
+  "time_basis": {
+    "experiment_horizon": "ROS simulation time",
+    "runtime_cost": "wall time",
+    "known_area_rate": "simulation time"
+  },
+  "coverage_policy": "没有 ground-truth 可探索面积，不报告 coverage 百分比；只报告 known terrain area 的起点、终点、净增量与峰值。"
+}
